@@ -315,10 +315,10 @@ function stockPage(p, peers) {
       <div class="sp-score-k">Dhan-X Quality Score</div>
       <div class="sp-score-row">
         <div class="sp-score-circle" aria-hidden="true">?<small>/10</small></div>
-        <p>Six checks: value, profitability, growth, balance sheet, cash flow and reinvestment. For members.</p>
+        <p>Six checks: value, profitability, growth, balance sheet, cash flow and reinvestment. Part of Dhan-X Pro.</p>
       </div>
-      <a class="sp-btn" href="${addHref}">See ${esc(p.name)}’s score, free</a>
-      <div class="sp-fine">Free account · no card needed</div>
+      <a class="sp-btn" href="${addHref}">Get 90 days of Pro free</a>
+      <div class="sp-fine">No credit card · see ${esc(p.name)}’s score straight away</div>
     </aside>
   </section>
 
@@ -352,7 +352,7 @@ function stockPage(p, peers) {
 
   <section class="sp-members">
     <h2>Is ${esc(p.name)} a quality business at this price?</h2>
-    <p>Dhan-X members see the full picture on ${esc(p.name)} and on stocks listed anywhere in the world.</p>
+    <p>Dhan-X Pro shows the full picture on ${esc(p.name)} and on stocks listed anywhere in the world. Your first 90 days are free, with no credit card.</p>
     <div class="sp-locked">
       ${[['Quality Score and verdict', 'Our 10-point score with a plain-English explanation.'],
          ['Six-check breakdown', `Where ${p.name} is strong and where it is not.`],
@@ -361,8 +361,8 @@ function stockPage(p, peers) {
         .map(([t, d]) => `<div class="sp-lock"><div class="sp-lock-t"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>${esc(t)}</div><span class="sp-ph" aria-hidden="true"></span><span class="sp-ph sp-ph2" aria-hidden="true"></span><p>${esc(d)}</p></div>`).join('\n      ')}
     </div>
     <div class="sp-cta-row">
-      <a class="sp-btn sp-btn-lg" href="${addHref}">Sign up free and add ${esc(p.name)} to your watchlist</a>
-      <span class="sp-fine">Free account. Upgrade to Pro only if you want more.</span>
+      <a class="sp-btn sp-btn-lg" href="${addHref}">Start 90 days of Pro free</a>
+      <span class="sp-fine">No credit card needed. ${esc(p.name)} goes straight onto your watchlist.</span>
     </div>
   </section>
 
@@ -415,9 +415,9 @@ function indexPage(byMarket, asOf) {
   ${table(byMarket.US, 'us', 'Top 20 US stocks', 'Largest first, by market value. Prices in US dollars.')}
   ${table(byMarket.IN, 'india', 'Top 20 Indian stocks', 'Largest first, by market value. NSE prices in rupees; market value in crore and lakh crore.')}
   <section class="sp-members sp-members-index">
-    <h2>Want the Dhan-X Quality Score on any of these?</h2>
-    <p>Members see a 10-point quality score, the full financial statements and alerts on big moves, for stocks listed anywhere in the world.</p>
-    <div class="sp-cta-row"><a class="sp-btn sp-btn-lg" href="${APP}">Sign up free</a></div>
+    <h2>See the Dhan-X Quality Score on any of these</h2>
+    <p>Dhan-X Pro adds a 10-point quality score, the full financial statements and alerts on big moves, for stocks listed anywhere in the world. Your first 90 days are free, with no credit card.</p>
+    <div class="sp-cta-row"><a class="sp-btn sp-btn-lg" href="${APP}">Start 90 days of Pro free</a><span class="sp-fine">No credit card needed.</span></div>
   </section>
   <p class="sp-disclaimer">Market data by <a href="https://twelvedata.com" rel="noopener" target="_blank">Twelve Data</a>. Financial figures from company filings. For information only: Dhan-X does not give investment advice or recommend buying or selling any security.</p>
 </main>
