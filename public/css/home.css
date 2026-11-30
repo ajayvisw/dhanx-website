@@ -66,6 +66,14 @@
 .hp-ai h3 { font-size: 28px; }
 .hp-ai p { font-size: 18px; line-height: 1.6; color: #b8c4d1; margin-top: 8px; }
 
+/* Free stock pages: the open door into the Discover module. */
+.hp-free-stocks { margin-top: 20px; padding: 20px 24px; border: 1px solid var(--teal-border); border-radius: 18px; background: rgba(0,212,170,0.05); display: flex; flex-direction: column; gap: 14px; }
+.hp-free-stocks-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 16px; color: #dfe6ee; }
+.hp-free-stocks-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.hp-free-stocks-links a { border: 1px solid var(--border2); border-radius: 999px; padding: 7px 14px; font-size: 15px; color: var(--text); text-decoration: none; }
+.hp-free-stocks-links a:hover { border-color: var(--teal); color: var(--teal); }
+.hp-free-stocks .hp-link { font-size: 16px; }
+
 /* 3. Questions that open. <details> so it works without script and every
    answer stays in the HTML for search engines and assistants. */
 .hp-questions { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 80px; align-items: start; padding: 120px 0 40px; }

@@ -23,6 +23,7 @@ https://app.dhan-x.com/llms.txt
 - [About](https://dhan-x.com/about): Why it exists, who builds it, and the privacy stance.
 - [Use Dhan-X in Claude or ChatGPT](https://dhan-x.com/ai-assistant): How to connect Dhan-X to an AI assistant over MCP — read-only, with the user's sign-in and consent.
 - [Warren Buffett & Charlie Munger quotes](https://dhan-x.com/buffett-munger-quotes): 75 quotes, each checked word for word against the Berkshire Hathaway shareholder letter or Munger talk it comes from, with a link to that source.
+- [Popular stocks](https://dhan-x.com/stocks/): Price, valuation, four years of revenue and profit, and plain-English explanations for the 20 most-searched US and 20 most-searched Indian stocks, updated every night.
 - [Blogs & Media](https://dhan-x.com/blog): Written companions to the API TO ROI video archive — explainers on investing, markets and personal finance.
 
 ## What the product does

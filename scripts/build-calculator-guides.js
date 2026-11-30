@@ -174,6 +174,7 @@ const NAV = (active) => `<nav>
   </button>
   <div class="nav-links" id="nav-links">
     <a class="nav-link${active === 'calculators' ? ' active' : ''}" href="/calculators/">Free calculators</a>
+    <a class="nav-link" href="/stocks/">Stocks</a>
     <a class="nav-link" href="/#pricing">Pricing</a>
     <a class="nav-link" href="/blog">Blogs &amp; Media</a>
     <a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a>
