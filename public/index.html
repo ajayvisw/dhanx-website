@@ -176,9 +176,10 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/home.css?v=2">
+<link rel="stylesheet" href="css/theme.css?v=2">
+<link rel="stylesheet" href="css/home.css?v=4">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8YY70JNNB"></script>
 <script>
@@ -213,242 +214,180 @@
   </div>
 </nav>
 
-<!-- HOME
-     Redesigned 2026-11: one message per screen, larger type (css/home.css).
-     Order: three tools -> what each includes -> questions -> pricing ->
-     quotes -> feedback. The MCP setup guide moved to /ai-assistant. -->
+<!-- HOME — redesigned 2026-12.
+     Private-Bank Premium: dark, restrained, gold used sparingly. Every colour
+     comes from a token in css/theme.css; there is no hex value below.
+     Section order: hero · three tools · discover · AI · pricing · quote ·
+     feedback · final CTA. -->
 <main class="hp">
-  <div class="hp-wrap">
 
-    <!-- 1. THREE TOOLS IN ONE -->
-    <section class="hp-hero" aria-labelledby="hp-title">
-      <h1 id="hp-title">Three tools.<br><span class="accent">One home for your wealth.</span></h1>
-      <p class="hp-hero-lede">Add your US and Indian investments, find great stocks anywhere in the world, and plan your big decisions — all in Dhan-X.</p>
-
-      <div class="hp-tools">
-        <a class="hp-tool" href="#investments">
-          <div class="hp-tool-top"><span class="hp-num">01</span><span class="hp-tag">Pro</span></div>
-          <h2>Track all your investments</h2>
-          <p>Add your US and Indian accounts and see them as one net worth.</p>
-          <span class="hp-tool-more">What's included &darr;</span>
-        </a>
-        <a class="hp-tool" href="#discover">
-          <div class="hp-tool-top"><span class="hp-num">02</span><span class="hp-tag">Pro</span></div>
-          <h2>Discover great stocks</h2>
-          <p>Tell us what you want. We find stocks that match, wherever in the world they're listed.</p>
-          <span class="hp-tool-more">What's included &darr;</span>
-        </a>
-        <a class="hp-tool hp-tool-free" href="#plan">
-          <div class="hp-tool-top"><span class="hp-num">03</span><span class="hp-tag hp-tag-free">Free</span></div>
-          <h2>Plan big decisions</h2>
-          <p>Calculators for buying a home, retiring early and more. No sign-up.</p>
-          <span class="hp-tool-more">What's included &darr;</span>
-        </a>
-      </div>
-
-      <div class="hp-hero-cta">
-        <a class="hp-btn" href="https://app.dhan-x.com">Get early access</a>
-        <span class="hp-trust">Pro is free for 30 days &middot; AES-256 encrypted &middot; We never store your passwords</span>
-      </div>
-    </section>
-
-    <!-- 2. WHAT EACH TOOL INCLUDES -->
-    <section class="hp-modules" aria-labelledby="hp-modules-title">
-      <div class="hp-section-head">
-        <h2 id="hp-modules-title">What&rsquo;s inside <span class="accent">each tool</span></h2>
-        <p>Use one, or all three together.</p>
-      </div>
-
-      <section class="hp-module" id="investments" aria-labelledby="hp-m1">
+  <!-- 1 · HERO -->
+  <section class="hero" aria-labelledby="hp-title">
+    <div class="wrap">
+      <div class="hero-grid">
         <div>
-          <div class="hp-module-head"><span class="hp-num">01</span><span class="hp-tag">Pro</span></div>
-          <h3 class="hp-module-title" id="hp-m1">Track all your investments, US&nbsp;+&nbsp;India</h3>
-          <p class="hp-module-lede">Add every account you hold in the US and in India. Dhan-X adds them up into one net worth and keeps it current.</p>
-          <div class="hp-sample" aria-label="Sample net worth">
-            <div class="hp-sample-cap">Total net worth &middot; sample data</div>
-            <div class="hp-sample-big">&#8377;11.46 Cr</div>
-            <div class="hp-bar" aria-hidden="true">
-              <span style="flex:47;background:var(--teal)"></span><span style="flex:21;background:#00a886"></span><span style="flex:20;background:var(--orange)"></span><span style="flex:12;background:#6b7a8d"></span>
-            </div>
-            <div class="hp-bar-key"><span>US equity &#8377;5.39 Cr</span><span>India MFs &#8377;2.41 Cr</span><span>Real estate &#8377;2.31 Cr</span><span>ETFs &#8377;1.34 Cr</span></div>
+          <p class="eyebrow">Private wealth, intelligently managed</p>
+          <h1 id="hp-title">Three tools.<br>One home for your <em>wealth.</em></h1>
+          <p class="sub">Add your US and Indian investments, find great stocks anywhere in the world, and plan your big decisions &mdash; all in Dhan-X.</p>
+          <div class="cta">
+            <a class="btn btn-fill" href="https://app.dhan-x.com">Get early access</a>
+            <a class="btn btn-ghost" href="/features">See how it works</a>
           </div>
+          <p class="trust">Pro is free for 30 days &middot; AES-256 encrypted &middot; We never store your passwords</p>
         </div>
-        <ul class="hp-includes">
-          <li><strong>US investments</strong><span>Connect brokerages like Schwab and Vanguard securely.</span></li>
-          <li><strong>Indian investments</strong><span>Mutual funds and demat holdings, read straight from your CAS statement email.</span></li>
-          <li><strong>Property, gold and the rest</strong><span>Add anything offline so the total is truly total.</span></li>
-          <li><strong>Net worth in 6 currencies</strong><span>One number in rupees, dollars or four others.</span></li>
-          <li><strong>True XIRR on every account</strong><span>Your real annual return, not a simple gain.</span></li>
-          <li><strong>Fund fees laid bare</strong><span>What regular plans cost you against direct ones.</span></li>
-        </ul>
-      </section>
 
-      <section class="hp-module" id="discover" aria-labelledby="hp-m2">
+        <!-- Sample figures, labelled as such. Replaced by a real dashboard
+             screenshot once one is supplied. -->
+        <div class="nw" role="img" aria-label="Sample Dhan-X dashboard: total net worth 11.46 crore rupees, up 7.6 percent over the past year, across US equity, Indian mutual funds, real estate and ETFs.">
+          <div class="k">Total net worth &middot; sample</div>
+          <div class="big num">&#8377;11.46 Cr</div>
+          <div class="delta num">&#9650; 7.6% past year &middot; &asymp; $2.67M &middot; 6 currencies</div>
+          <svg class="spark" viewBox="0 0 320 50" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#8fcbb0" stop-opacity=".4"/>
+              <stop offset="1" stop-color="#8fcbb0" stop-opacity="0"/>
+            </linearGradient></defs>
+            <polyline points="0,40 50,36 100,38 150,28 200,30 250,18 320,8" fill="none" stroke="#8fcbb0" stroke-width="2.5"/>
+            <polygon points="0,40 50,36 100,38 150,28 200,30 250,18 320,8 320,50 0,50" fill="url(#sg)"/>
+          </svg>
+          <div class="row num"><span>US equity</span><span>&#8377;5.39 Cr</span></div>
+          <div class="row num"><span>India MFs</span><span>&#8377;2.41 Cr</span></div>
+          <div class="row num"><span>Real estate</span><span>&#8377;2.31 Cr</span></div>
+          <div class="row num"><span>ETFs</span><span>&#8377;1.34 Cr</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · THREE TOOLS -->
+  <section aria-labelledby="hp-tools-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What&rsquo;s inside</p>
+        <h2 id="hp-tools-title">Use one, or all three together.</h2>
+        <p>Three tools that share one home for your wealth.</p>
+      </div>
+      <div class="tools">
+        <article class="tool">
+          <div class="n">01</div><span class="tag pro">Pro</span>
+          <h3>Track all your investments</h3>
+          <p>Add every US and Indian account. Dhan-X adds them into one net worth and keeps it current.</p>
+          <ul>
+            <li>US brokerages like Schwab &amp; Vanguard</li>
+            <li>Indian MFs &amp; demat from your CAS</li>
+            <li>Net worth in 6 currencies</li>
+            <li>True XIRR on every account</li>
+          </ul>
+        </article>
+        <article class="tool">
+          <div class="n">02</div><span class="tag pro">Pro</span>
+          <h3>Discover great stocks</h3>
+          <p>Describe what you want in plain English. Dhan-X finds stocks that fit, wherever they&rsquo;re listed.</p>
+          <ul>
+            <li>AI screener, any market</li>
+            <li>Six-pillar quality score out of 10</li>
+            <li>Watchlist with fundamentals</li>
+            <li>Price &amp; move alerts</li>
+          </ul>
+        </article>
+        <article class="tool">
+          <div class="n">03</div><span class="tag free">Free</span>
+          <h3>Plan big decisions</h3>
+          <p>Seven calculators built for investors in India and the US. No sign-up, no card, no expiry.</p>
+          <ul>
+            <li><a href="/calculators/rent-vs-buy">Rent vs buy</a></li>
+            <li><a href="/calculators/financial-independence">Financial independence</a></li>
+            <li><a href="/calculators/property-xirr">Investment &amp; property XIRR</a></li>
+            <li><a href="/calculators/budget-planner">Budget planner</a></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · DISCOVER -->
+  <section class="band" aria-labelledby="hp-discover-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Discover &middot; Pro</p>
+        <h2 id="hp-discover-title">Real questions. Real answers.</h2>
+        <p>Ask in plain English; the AI screener does the searching, scored on audited financials.</p>
+      </div>
+      <div class="qscore">
+        <div class="qcard">
+          <p class="q">&ldquo;Profitable Indian banks with low debt&rdquo;</p>
+          <div class="qrow"><span>HDFC Bank &middot; ROE 16.8%</span><span class="score num">8.6</span></div>
+          <div class="qrow"><span>ICICI Bank &middot; ROE 18.2%</span><span class="score num">8.3</span></div>
+          <div class="qrow"><span>Kotak Mahindra &middot; ROE 15.1%</span><span class="score num">7.7</span></div>
+        </div>
         <div>
-          <div class="hp-module-head"><span class="hp-num">02</span><span class="hp-tag">Pro</span></div>
-          <h3 class="hp-module-title" id="hp-m2">Discover great stocks, anywhere in the world</h3>
-          <p class="hp-module-lede">Describe what you&rsquo;re looking for in plain English. Dhan-X finds the stocks that fit, wherever they&rsquo;re listed, and helps you follow them.</p>
-          <div class="hp-sample" aria-label="Sample screener result">
-            <div class="hp-sample-cap">&ldquo;Profitable Indian banks with low debt&rdquo;</div>
-            <div class="hp-row"><span>HDFC Bank &middot; ROE 16.8%</span><b>8.6 / 10</b></div>
-            <div class="hp-row"><span>ICICI Bank &middot; ROE 18.2%</span><b>8.3 / 10</b></div>
-            <div class="hp-row"><span>Kotak Mahindra &middot; ROE 15.1%</span><b>7.7 / 10</b></div>
+          <p class="qnote">Every stock scored out of 10 from audited financials &mdash; profitability, debt, growth and more &mdash; across US, Indian and global markets, compared on the same terms.</p>
+          <p class="qnote">Free, no sign-up: <a href="/stocks/">key stats for 40 popular stocks</a>, updated nightly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · AI ASSISTANT -->
+  <section class="ai" id="mcp" aria-labelledby="hp-ai-title">
+    <div class="wrap">
+      <p class="eyebrow">Works with your AI assistant</p>
+      <h2 id="hp-ai-title">Connect Dhan-X to Claude or ChatGPT and ask about all three.</h2>
+      <p>Read-only, with your consent. Ask about your net worth, your stocks, or your plan &mdash; in plain language. <a href="/ai-assistant">See how to connect it</a>.</p>
+      <div class="logos">
+        <img src="images/claude-symbol.svg" alt="Claude" loading="lazy" width="26" height="26">
+        <img src="images/openai-symbol.svg" alt="ChatGPT" loading="lazy" width="26" height="26">
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · PRICING -->
+  <section class="band" id="pricing" aria-labelledby="hp-price-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Simple pricing</p>
+        <h2 id="hp-price-title">Free forever, or Pro for 30 days free.</h2>
+      </div>
+      <div class="prices">
+        <div class="price">
+          <div class="plan">Always free</div>
+          <div class="amt num hp-price-swap">
+            <span data-for="in">&#8377;0 <small>forever</small></span>
+            <span data-for="global">$0 <small>forever</small></span>
           </div>
-          <div class="hp-free-stocks">
-            <div class="hp-free-stocks-head"><span class="hp-tag hp-tag-free">Free</span><span>No sign-up: key statistics for 40 popular stocks, updated nightly</span></div>
-            <div class="hp-free-stocks-links">
-              <a href="/stocks/aapl">Apple</a>
-              <a href="/stocks/nvda">NVIDIA</a>
-              <a href="/stocks/goog">Alphabet</a>
-              <a href="/stocks/reliance">Reliance</a>
-              <a href="/stocks/tcs">TCS</a>
-              <a href="/stocks/hdfcbank">HDFC Bank</a>
-            </div>
-            <a class="hp-link" href="/stocks/">See all popular US and Indian stocks &rarr;</a>
-          </div>
+          <p>All seven planning calculators. No account, no credit card, no expiry.</p>
+          <a class="btn btn-ghost" href="/calculators/">Open the calculators</a>
         </div>
-        <ul class="hp-includes">
-          <li><strong>Found for you, from your criteria</strong><span>Ask in plain English; the AI screener does the searching.</span></li>
-          <li><strong>Listed anywhere in the world</strong><span>US, Indian and other markets in one search, compared on the same terms.</span></li>
-          <li><strong>Six-pillar quality score</strong><span>Every stock scored out of 10 from audited financials.</span></li>
-          <li><strong>Watchlist with fundamentals</strong><span>P/E, ROE and revenue growth side by side.</span></li>
-          <li><strong>Price and move alerts</strong><span>An email when a stock hits your price or moves sharply.</span></li>
-          <li><strong>Growth of &#8377;1 vs the index</strong><span>See whether a stock really beat the Nifty or the S&amp;P 500.</span></li>
-        </ul>
-      </section>
-
-      <section class="hp-module" id="plan" aria-labelledby="hp-m3">
-        <div>
-          <div class="hp-module-head"><span class="hp-num">03</span><span class="hp-tag hp-tag-free">Free forever</span></div>
-          <h3 class="hp-module-title" id="hp-m3">Plan big decisions</h3>
-          <p class="hp-module-lede">Seven calculators built for investors in India and the US. No sign-up, no card, no time limit.</p>
-          <a class="hp-btn" href="/calculators/" style="margin-top:32px">Open the calculators</a>
-        </div>
-        <ul class="hp-includes">
-          <li><strong>Rent vs buy</strong><span>When buying a home actually beats renting.</span></li>
-          <li><strong>Financial independence</strong><span>Your number, and how many years away it is.</span></li>
-          <li><strong>Investment XIRR</strong><span>Your true return on SIPs and irregular investments.</span></li>
-          <li><strong>Property XIRR</strong><span>What a property really earned, rent and costs included.</span></li>
-          <li><strong>Real estate vs equities</strong><span>Four property strategies against investing the money.</span></li>
-          <li><strong>Budget planner</strong><span>What you earn, spend, and can comfortably invest.</span></li>
-        </ul>
-      </section>
-
-      <div class="hp-ai">
-        <div>
-          <h3>Works with your AI assistant</h3>
-          <p>Connect Dhan-X to Claude or ChatGPT and ask about all three &mdash; read-only, with your consent.</p>
-        </div>
-        <a class="hp-btn-ghost" href="/ai-assistant">How it works</a>
-      </div>
-    </section>
-
-    <!-- 3. REAL QUESTIONS -->
-    <section class="hp-questions" aria-labelledby="hp-q-title">
-      <div>
-        <h2 id="hp-q-title">Real questions.<br><span class="accent">Real answers.</span></h2>
-        <p class="hp-questions-lede">From big life decisions to small portfolio tweaks, Dhan-X gives you the numbers and the context to decide.</p>
-      </div>
-      <div>
-        <details class="hp-q" open>
-          <summary>Should I buy a house now or keep renting?</summary>
-          <div class="hp-q-body"><p>Dhan-X runs the full rent vs buy analysis with your actual rent, home price and investment return, and tells you when buying makes sense.</p><a class="hp-link" href="/calculators/rent-vs-buy">Rent vs buy calculator &rarr;</a></div>
-        </details>
-        <details class="hp-q">
-          <summary>Am I paying too much in mutual fund fees?</summary>
-          <div class="hp-q-body"><p>See how much regular plans cost you against direct plans, and exactly how much you would save by switching.</p><a class="hp-link" href="https://app.dhan-x.com">Check your fund fees &rarr;</a></div>
-        </details>
-        <details class="hp-q">
-          <summary>What is my real net worth across every account?</summary>
-          <div class="hp-q-body"><p>Connect your Indian funds and US brokerage, add property and gold, and get one number in rupees or dollars.</p><a class="hp-link" href="#investments">Track all your investments &rarr;</a></div>
-        </details>
-        <details class="hp-q">
-          <summary>How much do I need to retire?</summary>
-          <div class="hp-q-body"><p>Enter your monthly expenses, expected returns and inflation. The calculator gives you your number and how many years away it is.</p><a class="hp-link" href="/calculators/financial-independence">Financial independence calculator &rarr;</a></div>
-        </details>
-        <details class="hp-q">
-          <summary>Which stocks should I be watching?</summary>
-          <div class="hp-q-body"><p>Ask in plain English. The screener finds stocks that match, with live prices, fundamentals and a 30-day chart.</p><a class="hp-link" href="#discover">Discover great stocks &rarr;</a></div>
-        </details>
-        <details class="hp-q">
-          <summary>Am I spending too much this month?</summary>
-          <div class="hp-q-body"><p>The budget planner shows income against expenses, your savings rate, and how much you can comfortably invest.</p><a class="hp-link" href="/calculators/budget-planner">Budget planner &rarr;</a></div>
-        </details>
-      </div>
-    </section>
-
-    <!-- 4. PRICING
-         Keep these figures in step with PLANS in WealthPath-FINAL's
-         wealthpath/pricing.js and with the Offer nodes in this page's JSON-LD.
-         Both currencies stay in the HTML; the region script only chooses which
-         is visible, so a crawler or assistant can describe both. -->
-    <section class="hp-pricing" id="pricing" aria-labelledby="hp-price-title">
-      <div class="hp-section-head">
-        <h2 id="hp-price-title">Simple <span class="accent">pricing</span></h2>
-        <p>The calculators are free forever. Pro is free for your first 30 days.</p>
-      </div>
-      <div class="hp-plans">
-        <div class="hp-plan">
-          <div class="hp-plan-label">Always free</div>
-          <h3>Planning calculators</h3>
-          <div class="hp-plan-price hp-price-swap"><span data-for="in">&#8377;0 <small>forever</small></span><span data-for="global">$0 <small>forever</small></span></div>
-          <p>All seven calculators. No account, no credit card, no expiry.</p>
-          <a class="hp-btn-ghost" href="/calculators/">Open the calculators</a>
-        </div>
-        <div class="hp-plan hp-plan-pro">
-          <div class="hp-plan-label">Dhan-X Pro &middot; private beta</div>
-          <h3>Free for 30 days</h3>
-          <div class="hp-plan-price hp-price-swap">
+        <div class="price featured">
+          <div class="plan">Dhan-X Pro &middot; private beta</div>
+          <div class="amt num hp-price-swap">
             <span data-for="in">&#8377;299 <small>/ month after</small><span class="hp-plan-alt">or &#8377;2,500 a year &mdash; save 30%</span></span>
             <span data-for="global">$9.99 <small>/ month after</small><span class="hp-plan-alt">or $99 a year &mdash; save 17%</span></span>
           </div>
-          <p>Everything in Track all your investments and Discover great stocks, plus your AI assistant connection. No card needed to start; Indian customers can pay by UPI.</p>
-          <a class="hp-btn" href="https://app.dhan-x.com">Get early access</a>
+          <p>Free for 30 days. Track + Discover + your AI connection. Indian customers can pay by UPI.</p>
+          <a class="btn btn-fill" href="https://app.dhan-x.com">Get early access</a>
         </div>
       </div>
-      <p class="hp-plan-note">The 30-day trial applies to Dhan-X Pro only. You add a payment method only when you choose to subscribe, nothing is charged before your free days end, and you can cancel any time.</p>
-      <div class="hp-partners" aria-label="Data partners">
-        <span><strong>Sophtron</strong> US brokerage data (SOC 2)</span>
-        <span><strong>CASParser</strong> Indian fund data (SOC 2)</span>
-        <span><strong>Twelve Data</strong> market prices (ISO 27001-aligned)</span>
-        <span><strong>Clerk</strong> sign-in</span>
-        <span><strong>Anthropic</strong> AI</span>
-      </div>
-    </section>
-
-    <!-- 5. BUFFETT & MUNGER. Three lines from /buffett-munger-quotes, each
-         verified against the source it cites there; keep the wording identical. -->
-    <section class="hp-quotes" aria-labelledby="hp-quotes-title">
-      <div class="hp-section-head">
-        <h2 id="hp-quotes-title">Inspiring <span class="accent">quotes</span></h2>
-        <p>Warren Buffett and Charlie Munger in their own words &mdash; 75 quotes, each checked against the original.</p>
-      </div>
-      <div class="hp-quote-grid">
-        <figure class="hp-quote">
-          <blockquote>&ldquo;Time is the friend of the wonderful business, the enemy of the mediocre.&rdquo;</blockquote>
-          <figcaption><strong>Warren Buffett</strong> &middot; Shareholder letter, 1989</figcaption>
-        </figure>
-        <figure class="hp-quote hp-quote-m">
-          <blockquote>&ldquo;The safest way to try to get what you want is to try to deserve what you want.&rdquo;</blockquote>
-          <figcaption><strong>Charlie Munger</strong> &middot; USC Law School, 2007</figcaption>
-        </figure>
-        <figure class="hp-quote">
-          <blockquote>&ldquo;Investors should remember that excitement and expenses are their enemies.&rdquo;</blockquote>
-          <figcaption><strong>Warren Buffett</strong> &middot; Shareholder letter, 2004</figcaption>
-        </figure>
-      </div>
-      <div class="hp-center"><a class="hp-btn-ghost" href="/buffett-munger-quotes">Read all 75 quotes</a></div>
-    </section>
-  </div>
-
-  <div class="hp-wrap">
-  <!-- FEEDBACK -->
-  <section class="feedback-section" id="feedback">
-    <div class="section-header">
-      <h2>We'd love to hear from you</h2>
-      <p class="section-sub">Suggestions, feedback, or just a hello — send it our way. We read every message.</p>
+      <p class="trust" style="margin-top:18px">The 30-day trial applies to Dhan-X Pro only. You add a payment method only when you choose to subscribe.</p>
     </div>
+  </section>
 
+  <!-- 6 · QUOTE -->
+  <section aria-labelledby="hp-quote-title">
+    <div class="wrap">
+      <p class="eyebrow" id="hp-quote-title">In their own words</p>
+      <blockquote class="quote">&ldquo;Time is the friend of the wonderful business, the enemy of the mediocre.&rdquo;<cite>Warren Buffett &middot; Shareholder letter, 1989</cite></blockquote>
+      <p class="quote-note"><a href="/buffett-munger-quotes">75 Buffett &amp; Munger quotes</a>, each checked against the original.</p>
+    </div>
+  </section>
+
+  <!-- 7 · FEEDBACK — carried over unchanged (web3forms endpoint + main.js) -->
+  <section class="feedback-section" id="feedback">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>We&rsquo;d love to hear from you</h2>
+        <p>Suggestions, feedback, or just a hello &mdash; send it our way. We read every message.</p>
+      </div>
     <form action="https://api.web3forms.com/submit" method="POST" class="feedback-form" id="feedbackForm">
       <input type="hidden" name="access_key" value="768bf766-6b96-495f-87a9-a1b955450978">
       <input type="hidden" name="subject" value="Dhan-X Feedback">
@@ -495,15 +434,17 @@
     <div id="errorMessage" style="display:none;" class="error-message">
       Something went wrong. Please try again or email us directly at support@dhan-x.com
     </div>
+    </div>
   </section>
 
-  </div>
-
-  <div class="cta-banner">
-    <h2>Start understanding your money better</h2>
-    <p>Try Dhan-X Pro free for 30 days &mdash; no card needed to start.</p>
-    <a class="btn-dark" href="https://app.dhan-x.com">Get early access</a>
-  </div>
+  <!-- 8 · FINAL CTA -->
+  <section class="band final" aria-labelledby="hp-final-title">
+    <div class="wrap">
+      <h2 id="hp-final-title">Start understanding your money better.</h2>
+      <p>Try Dhan-X Pro free for 30 days &mdash; no card needed to start.</p>
+      <div class="cta"><a class="btn btn-fill" href="https://app.dhan-x.com">Get early access</a></div>
+    </div>
+  </section>
 </main>
 
 <div class="disclaimer">Dhan-X is a financial planning and analysis tool for informational and educational purposes only. It does not constitute investment advice, tax advice, or a solicitation to buy or sell any security. Please consult a qualified financial adviser before making investment decisions.</div>

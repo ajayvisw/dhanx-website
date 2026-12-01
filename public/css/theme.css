@@ -1,0 +1,88 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   theme.css — the three Dhan-X marketing themes.
+
+   WHY THIS FILE EXISTS, AND WHY IT REDEFINES NAMES styles.css ALREADY USES
+
+   styles.css carries the old palette under --bg, --teal, --text, --border and
+   friends, and every shared component — the nav, the footer, the buttons — is
+   built from those names. This file is loaded ONLY by the home page, after
+   styles.css, and deliberately redefines the same names per theme.
+
+   That is what makes the nav and footer follow the theme without touching a
+   single rule in styles.css, and it is why the other 107 pages are completely
+   unaffected: they never load this file, so they keep Syne and the old palette
+   exactly as they are today.
+
+   Two groups per theme below:
+     · the new tokens the home page is built from (--fg, --surface, --line …)
+     · the legacy names remapped onto them, so shared components come along
+
+   Never hardcode a hex value in a component. Every colour on the home page
+   resolves through one of these.
+
+   ONE THEME. An earlier draft carried three, switchable by a data-theme
+   attribute. That was cut deliberately: a marketing site is an argument, and
+   three palettes is three arguments made weakly. What remains is Direction B
+   — Private-Bank Premium — and it is simply the palette now.
+   ────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Brand palette — identical in all three themes. */
+  --brand-ink: #0b1f1c;
+  --brand-paper: #f6f3ec;
+  --brand-teal: #1d875c;
+  --brand-teal-deep: #0f5a3c;
+  --brand-teal-soft: #8fcbb0;
+  --brand-gold: #c6a35c;
+  /* muted text inside the always-dark net-worth card */
+  --brand-ink-muted: #aab8b1;
+  --font-fraunces: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-inter: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* ── Private-Bank Premium ──────────────────────────────
+   Dark, restrained, gold used sparingly: on the eyebrow, the emphasised word
+   in a headline, and large figures. Hairline dividers rather than boxed
+   cards wherever the content allows it.
+
+   The legacy names below are what carry the theme into the shared nav and
+   footer without editing a single rule in styles.css. */
+:root {
+  --bg: #0b1f1c;
+  --surface: #10241f;
+  --surface-2: #081815;
+  --fg: #f6f3ec;
+  --muted: #9fb0a8;
+  --faint: #7f968c;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.22);
+  --accent: #c6a35c;
+  --accent-ink: #1a1203;
+  --accent-2: #1d875c;
+  --chart: #8fcbb0;
+  --font-head: var(--font-fraunces);
+  --head-weight: 300;
+  --radius: 4px;
+  color-scheme: dark;
+
+  /* legacy names, so styles.css components follow the theme */
+  --bg2: var(--surface);
+  --bg3: #13302a;
+  --teal: var(--accent);
+  --teal-dim: rgba(198, 163, 92, 0.12);
+  --teal-border: rgba(198, 163, 92, 0.30);
+  --orange: var(--accent);
+  --text: var(--fg);
+  --text2: var(--muted);
+  --text3: var(--faint);
+  --border: var(--line);
+  --border2: var(--line-strong);
+  --radius-lg: 8px;
+  --font-body: var(--font-inter);
+  --amber: var(--accent);
+  --amber-dim: rgba(198, 163, 92, 0.10);
+  --purple: var(--chart);
+  --purple-dim: rgba(143, 203, 176, 0.10);
+}
+
+
