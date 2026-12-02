@@ -82,7 +82,7 @@
   text-decoration: none;
   white-space: nowrap;
   background: var(--teal, #00d4aa);
-  color: #04120e;
+  color: var(--on-accent-2);
   transition: transform 0.12s ease, filter 0.12s ease;
 }
 .guide-cta-btn:hover { filter: brightness(1.07); transform: translateY(-1px); }
@@ -115,7 +115,7 @@
    Tinted and ruled so a reader scanning for "what does this look like with
    real numbers" finds it without reading the prose around it. */
 .calc-eg {
-  background: rgba(0, 212, 170, 0.07);
+  background: rgba(var(--accent-2-rgb), 0.07);
   border-left: 3px solid var(--teal, #00d4aa);
   border-radius: 0 10px 10px 0;
   padding: 22px 24px 8px;
@@ -145,7 +145,7 @@
   font-weight: 600;
 }
 .calc-eg-verdict {
-  border-top: 1px solid rgba(0, 212, 170, 0.28);
+  border-top: 1px solid rgba(var(--accent-2-rgb), 0.28);
   padding-top: 15px;
   margin: 0 0 16px;
 }

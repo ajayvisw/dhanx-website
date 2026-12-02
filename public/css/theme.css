@@ -36,6 +36,18 @@
   --brand-gold: #c6a35c;
   /* muted text inside the always-dark net-worth card */
   --brand-ink-muted: #aab8b1;
+
+  /* rgb triples, for the rgba() tints scattered through styles.css */
+  --bg-rgb: 11, 31, 28;
+  --accent-rgb: 198, 163, 92;
+  --accent-2-rgb: 29, 135, 92;
+  --fg-rgb: 246, 243, 236;
+  --chart-rgb: 143, 203, 176;
+  /* Gain and loss are not the accent. Gold is the brand; a stock that fell
+     must not wear it. */
+  --gain: #1d875c;
+  --loss: #c2614a;
+  --loss-rgb: 194, 97, 74;
   --font-fraunces: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-inter: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
@@ -59,6 +71,9 @@
   --accent: #c6a35c;
   --accent-ink: #1a1203;
   --accent-2: #1d875c;
+  /* text on an --accent-2 fill. Defined here and not only in styles.css, so
+     theme.css stands on its own rather than borrowing that file's fallback. */
+  --on-accent-2: #0a0c0f;
   --chart: #8fcbb0;
   --font-head: var(--font-fraunces);
   --head-weight: 300;
@@ -68,9 +83,14 @@
   /* legacy names, so styles.css components follow the theme */
   --bg2: var(--surface);
   --bg3: #13302a;
-  --teal: var(--accent);
-  --teal-dim: rgba(198, 163, 92, 0.12);
-  --teal-border: rgba(198, 163, 92, 0.30);
+  /* --teal is used 104 times across the site: links, hovers, borders, chips.
+     It maps to the TEAL, not the gold. Gold is the accent of a private bank
+     precisely because it is rationed — routed through every link on 108 pages
+     it would stop reading as an accent at all. The home page reaches for
+     --accent directly where gold is wanted. */
+  --teal: var(--accent-2);
+  --teal-dim: rgba(var(--accent-2-rgb), 0.12);
+  --teal-border: rgba(var(--accent-2-rgb), 0.30);
   --orange: var(--accent);
   --text: var(--fg);
   --text2: var(--muted);
