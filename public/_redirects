@@ -1,0 +1,6 @@
+# Cloudflare Workers Static Assets reads this file from the assets directory.
+#
+# The Buffett tribute was published at /blogs/warren-buffett-tribute and
+# renamed to read as what it is. The old path was live, in sitemap.xml and
+# already pushed to IndexNow, so it has to keep answering rather than 404.
+/blogs/warren-buffett-tribute /blogs/tribute-to-warren-buffett 301
