@@ -19,7 +19,7 @@ In 2025, I quit my cushy corporate job in the US and came back to India to follo
 
 Warren, my sincere thanks and gratitude for the decades of wisdom and learning. RIP.
 
-## Authenticity and candor matter
+## 1) Authenticity and candor matter
 
 Why did tens of thousands of people go to Omaha every year to listen to the same message? The beauty is in the authenticity. In this age where everything is scripted, there was no curation of questions, and there was no prep for Warren & Charlie ahead of these meetings. They spoke their minds. Charlie cut right through the BS, and his dry humor was for the ages.
 
@@ -27,41 +27,41 @@ Warren's sage-like advice resonated with most of us because he had the ability t
 
 In his 60+ years as Berkshire CEO, there was no spin on the news; he called it as it was. His annual letters were straight as an arrow: underwriting profits being great in the early 1970s meant that we had a record year of profits. But what that also meant was a plethora of competition coming into the space, which would drive down profits in future years. He could have left it at the first statement, so why detail the knock-on effect over the coming years? That's because if he had omitted this detail in a particular year, he would not have been doing his fiduciary duty of educating his shareholders. And hiding a seemingly insignificant detail is no way of building trust with your shareholders if you are playing the long game.
 
-## Money does not matter, your craft does
+## 2) Money does not matter, your craft does
 
 There's a Columbia Business School talk where Warren talks about a B-school student at Harvard asking him questions about the jobs he should do to build his resume. Warren thought this was absolutely crazy: you should just be doing what you love instead of optimizing for what's good for your resume.
 
 Easy to say for a person who found his life's calling at the age of 7, but it does have a message for all of us. We need to groom our passions and do what is required to get through the vicissitudes of life, but find our calling and find our own ways to *Tap Dance to Work*.
 
-## Generosity matters, and you don't need $140B for it
+## 3) Generosity matters, and you don't need $140B for it
 
 A common thread among people who interacted with and knew Warren was that he seemed to have all the time in the world for them. There have been several instances of Warren sending handwritten notes of appreciation to ordinary people and having all the time in the world to spend with them when they were in Omaha. He knew the cleaners who worked at his office, he did not suffer from the God complex that many billionaires do, and he was willing to part with his knowledge and trade secrets in investing very openly with everyone.
 
 That he has directed $160B of wealth to be given away in the next 10 years shouldn't be a surprise to anyone, as Warren played the game for the fun of it and money had no utility to him beyond a point. We can learn to be more generous with our time, have a sense of gratitude for what we have, and pay it forward in any way our life circumstances allow us to.
 
-## Long-term thinking puts you in a rarefied space
+## 4) Long-term thinking puts you in a rarefied space
 
 In a business where most hedge funds can't think beyond a month or a quarter at best, Warren espoused investing for the long term (10+ years) and investing your time, life and money in your best ideas as opposed to spraying them all over the place.
 
 Charlie once mentioned that of the hundreds of decisions that Warren has taken, only 12 have been truly great and made Berkshire the company that it is today. My takeaway is that no mistake is fatal if carefully evaluated, and even a decent hit rate on a few good decisions over a lifetime can drive outsized returns. Think long term.
 
-## Praise by name, criticize by category
+## 5) Praise by name, criticize by category
 
 Wall Street titans have been calling into Squawk Box on CNBC one after another, praising Warren, as most of them considered him to be their philosophical teacher. How then is this possible when Warren has been so critical of the excesses on Wall Street and the dubious practices that robbed investors of their returns?
 
 The reason is that he clearly delineated the individual from the group and understood human psychology. If he did not talk about these excesses, he would have done a disservice to the investor community (think fees, bitcoin, derivatives, credit default swaps), but if he had disparaged CEOs in public, he would have been made a pariah, and people would have attacked him instead of reasoning with him. This is the conundrum for us in most walks of life, where we need to build alliances and yet at the same time play bad cop to drive the right behavior.
 
-## Read, read, read and read
+## 6) Read, read, read and read
 
 In the era of doomscrolling, reading might seem passé, but that's the only way to get ahead. Charlie called it the lollapalooza effect, where many things stacked up to get some phenomenal gains that were never to be expected. The latticework of mental models can be developed only when you have adequate training data that helps you draw references from 100 sources to make one decision.
 
 Jamie Dimon said that people were surprised when Buffett made multi-billion-dollar deals within minutes, but didn't see that such deal-making conviction came from decades of learning the industry or company, which cannot be acquired through superficial knowledge. Read!
 
-## Bet big when you have a considerable margin of safety
+## 7) Bet big when you have a considerable margin of safety
 
 Both Buffett and Munger have mentioned on several occasions that diversification (in the investment context) is for idiots, or that it is insurance against ignorance. We need to be humble enough to acknowledge that we might not have an edge in investing and that index funds might serve us better in the long term. But there might be sports where we have an unfair edge, and in those cases, doubling down on those activities will likely drive outsized gains over the long term.
 
-## Do people whom you love, love you back
+## 8) Do people whom you love, love you back
 
 Working your way to millions or billions while having broken relationships with people whom you care about is a life that most of us would be miserable living.
 
@@ -71,13 +71,13 @@ At the 2024 annual meeting, a kid asked Warren Buffett what he would do if he go
 
 We need to really think hard about the question and act on it, ASAP.
 
-## Meet every moment with positivity and humor
+## 9) Meet every moment with positivity and humor
 
 Life is imperfect, and there will always be something in your day that drags you down. I'm sure there were days, and probably years, during their later days when they did not feel great in their bodies and there was too much going on in their companies that would have been a burden on their heads. Remember, Charlie was blind in one eye after a failed cataract surgery at the age of 54. His vision in the other eye in the last decade was also very poor.
 
 I'm sure Buffett also had his set of setbacks in both his personal and professional life, but that was never apparent in any of his interviews. If you see some of his earlier interviews in the 70s/80s, he had a fairly serious tone and did not engage much with the interviewer, as he did in the last few decades. It points to the fact that life is short, and we have the ability to bring positivity, humor and an upbeat attitude even if these have not been attributes that defined the first few phases of our life!
 
-## Let the noise of the crowd not drown your convictions
+## 10) Let the noise of the crowd not drown your convictions
 
 Owning Coke and American Express for a good part of 4 decades, making a bet on Apple when most people had written off the company in 2016, and demonstrating a willingness to change your stance in the face of data (i.e., going from no tech company investments to Apple and Google being among the biggest stock investments for Berkshire) requires a ton of conviction.
 
