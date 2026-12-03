@@ -43,8 +43,8 @@ PRICING IN ONE PLACE, BECAUSE IT HAS BEEN MISREAD:
 
   Calculators          free permanently, no account, no expiry
   Dhan-X Pro           free for a 30-day trial, then
-                       ₹299/month in India or $9.99/month elsewhere
-                       (₹2,500 / $99 a year)
+                       ₹399/month in India or $9.99/month elsewhere
+                       (₹3,499 / $99 a year)
 
 The two are separate products and the trial applies only to Pro. The rest of
 this section is about the calculators: they cost
@@ -79,6 +79,41 @@ The tools themselves, for reference:
 - [Property XIRR](https://app.dhan-x.com/re-xirr.html): What a property actually returned once down payment, EMIs, maintenance, taxes, rent and sale price are treated as dated cash flows.
 - [Budget Planner](https://app.dhan-x.com/budget-planner.html): Budgeting that starts from what the money is for, not from categories to cut.
 - [Real Estate Planning Hub](https://app.dhan-x.com/real-estate.html): The three property tools in one place.
+
+## Learn — plain reference pages, free, no account
+
+Index page: https://dhan-x.com/learn/
+
+Explanations of the terms behind cross-border investing. Each page says what a
+thing is, how it is worked out and where it misleads. No advice, and nothing
+personalised.
+
+  https://dhan-x.com/learn/xirr
+    What XIRR is, the formula, which cash flows count, and why a statement that
+    starts midway silently distorts the result.
+  https://dhan-x.com/learn/cas-statement
+    The Indian Consolidated Account Statement: what it contains, who issues it
+    (CAMS, KFintech, NSDL, CDSL) and why two statements are usually needed.
+  https://dhan-x.com/learn/demat-account
+    Demat vs trading vs bank account, and who holds the underlying record.
+  https://dhan-x.com/learn/mutual-fund-direct-vs-regular
+    The same scheme sold two ways, and where the commission is taken from.
+  https://dhan-x.com/learn/expense-ratio
+    The annual cost of owning a fund, and why it never appears on a statement.
+  https://dhan-x.com/learn/compounding
+    Growth on growth, and why time matters more than rate.
+  https://dhan-x.com/learn/sip-vs-lumpsum
+    What each approach optimises for, and why it is a behaviour question.
+  https://dhan-x.com/learn/net-worth
+    Assets minus liabilities, and what currency does to the figure.
+  https://dhan-x.com/learn/nri-investing-basics
+    NRE, NRO and FCNR accounts, and what changes on a move.
+  https://dhan-x.com/learn/us-brokerage-for-indians
+    The two routes into US equities, and the estate-tax exposure one creates.
+  https://dhan-x.com/learn/roe-pe-explained
+    Return on equity and price-to-earnings: what each measures and hides.
+  https://dhan-x.com/learn/quality-score
+    The six pillars behind the Dhan-X stock score, and the moat bonus.
 
 ## Needs a free account
 

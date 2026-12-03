@@ -41,11 +41,23 @@ function readKeyFile() {
   return fs.readFileSync(path.join(dir, f), 'utf8').trim();
 }
 
-/** Every <loc> in a sitemap file. */
+/**
+ * Every page <loc> in a sitemap file, following a sitemap index into its
+ * children.
+ *
+ * sitemap.xml became an INDEX when it was split by section, and an index's
+ * <loc> elements are the child sitemaps, not pages. Without this, a run would
+ * cheerfully submit four sitemap URLs to IndexNow and report success, having
+ * told the search engines nothing about the 120 pages — a failure that looks
+ * exactly like a working run.
+ */
 function urlsFromSitemap(file) {
   if (!fs.existsSync(file)) return [];
   const s = fs.readFileSync(file, 'utf8');
-  return [...s.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1]);
+  const locs = [...s.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => m[1]);
+  if (!/<sitemapindex/i.test(s)) return locs;
+  const dir = path.dirname(file);
+  return locs.flatMap((loc) => urlsFromSitemap(path.join(dir, path.basename(loc))));
 }
 
 function post(body) {
