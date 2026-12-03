@@ -193,7 +193,11 @@ nav { position: sticky; top: 0; z-index: 100; background: rgba(var(--bg-rgb), 0.
 .page-intro .section-title { font-size: 40px; }
 .page-intro .intro-sub { font-size: 16px; color: var(--text2); max-width: 500px; margin: 0 auto; line-height: 1.7; }
 
-/* EARLY ACCESS */
+/* ORPHANED — these styled the old early-access / waitlist page, which was
+   retired when Dhan-X went generally available. Nothing served uses them
+   any more (.access-grid, .access-heading, .access-lede, .benefit-*); the one
+   remaining consumer is the archived mockup in /design-explorations, which is
+   outside the deploy root. Safe to delete. */
 .access-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 860px; margin: 0 auto; align-items: start; }
 .access-heading { font-family: var(--font-head); font-size: 28px; font-weight: 700; color: var(--text); margin-bottom: 14px; line-height: 1.2; }
 .access-lede { font-size: 15px; color: var(--text2); line-height: 1.7; margin-bottom: 8px; }

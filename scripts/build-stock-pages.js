@@ -122,7 +122,7 @@ function head(p) {
     <a class="nav-link" href="/blog">Blogs &amp; Media</a>
     <a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a>
     <a class="nav-link" href="/about">About</a>
-    <a class="nav-cta" href="${APP}">Get early access</a>
+    <a class="nav-cta" href="${APP}">Sign up free</a>
   </div>
 </nav>
 `;

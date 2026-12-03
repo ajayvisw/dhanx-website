@@ -179,7 +179,7 @@ const NAV = (active) => `<nav>
     <a class="nav-link" href="/blog">Blogs &amp; Media</a>
     <a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a>
     <a class="nav-link" href="/about">About</a>
-    <a class="nav-cta" href="/early-access">Get early access</a>
+    <a class="nav-cta" href="https://app.dhan-x.com">Sign up free</a>
   </div>
 </nav>`;
 
@@ -195,7 +195,7 @@ const FOOTER = `<footer>
       <a href="/calculators/">Free calculators</a>
       <a href="/features">Features</a>
       <a href="/pricing">Pricing</a>
-      <a href="/early-access">Early access</a>
+      <a href="https://app.dhan-x.com">Sign up free</a>
     </div>
     <div class="footer-col">
       <h4>Calculators</h4>
