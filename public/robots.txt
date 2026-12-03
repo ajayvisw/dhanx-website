@@ -41,6 +41,15 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+# Retired Anthropic tokens. Named because an old crawler build may still send
+# one, and a request that finds no matching group is the case this file exists
+# to avoid.
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: Claude-SearchBot
 Allow: /
 
@@ -114,7 +123,18 @@ Allow: /
 # ── Everyone else ──
 User-agent: *
 Allow: /
+# There is no /api/ on this host — it 404s, because wrangler.jsonc sets the
+# deploy root to public/ and the repo's functions/ directory is outside it.
+# The rule is precautionary: wrangler has already once tried to auto-configure
+# this project as Pages-with-Functions, which would have served functions/api.
+# Costs nothing today and covers that if it ever happens. The app's own API
+# lives on app.dhan-x.com, which has its own robots.txt.
+Disallow: /api/
 
+# sitemap.xml is a sitemap INDEX, pointing at sitemap-blog.xml,
+# sitemap-stocks.xml, sitemap-learn.xml and sitemap-pages.xml. Search engines
+# follow the index, so this stays one line and needs no change when a section
+# is added.
 Sitemap: https://dhan-x.com/sitemap.xml
 
 # Plain-text index written for language models rather than ranking engines.
