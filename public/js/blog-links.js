@@ -32,18 +32,26 @@
       // full blog" promises something that is not on the other side. Presence
       // in article-titles.js is exactly the test: the generator lists only
       // videos that have one.
-      if (!titles[id]) return;
+      const entry = titles[id];
+      if (!entry) return;
+
+      // article-titles.js now stores [title, slug]. The slug is the readable
+      // URL; the id is the YouTube video id and is NOT the path any more.
+      // Tolerate the old string-only shape so a stale cached copy of that file
+      // degrades to the previous behaviour instead of throwing.
+      const title = Array.isArray(entry) ? entry[0] : entry;
+      const slug = Array.isArray(entry) ? entry[1] : id;
 
       // No .html: Cloudflare serves these extension-less and 307s the
       // .html form, so linking to it sent every reader through a redirect.
-      const href = `/blogs/${id}`;
+      const href = `/blogs/${slug}`;
       const thumb = card.querySelector('.research-thumb');
       if (thumb) thumb.href = href;
       watch.href = href;
       watch.textContent = 'Read the full blog →';
 
       const heading = card.querySelector('h2');
-      if (heading) heading.textContent = titles[id];
+      if (heading) heading.textContent = title;
     });
   }
 

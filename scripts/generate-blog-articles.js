@@ -178,8 +178,42 @@ function readArticle(id) {
   return Object.assign(render(md), { draft, toc, lede });
 }
 
+/**
+ * The URL a post lives at.
+ *
+ * Prefers the slug stored in the row. Falls back to deriving one from the
+ * article's own headline, so a row that scripts/sync-youtube.py prepends
+ * tonight — which writes six fields and knows nothing about slugs — still gets
+ * a readable URL the moment it has an article, instead of reverting to an
+ * eleven-character video id. Last resort is the id itself, which is correct
+ * for a shell with no article behind it.
+ */
+function slugFor(row) {
+  if (row[6]) return row[6];
+  // An id that is not an eleven-character YouTube video id was already chosen
+  // as a URL by hand — the Buffett tribute is /blogs/tribute-to-warren-buffett
+  // because someone decided it should read that way. Deriving a slug from its
+  // headline would silently move a live, deliberately named page.
+  if (!/^[A-Za-z0-9_-]{11}$/.test(row[0])) return row[0];
+  const a = readArticle(row[0]);
+  const from = (a && a.title) || '';
+  const s = from.toLowerCase()
+    .replace(/&amp;|&/g, ' and ')
+    .replace(/[\u2019'`]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+  if (!s) return row[0];
+  return s.length > 60 ? s.slice(0, 60).replace(/-[^-]*$/, '') : s;
+}
+
 function article(row) {
+  // `id` is the YouTube video id and stays that way: the thumbnail and the
+  // watch link are built from it. `slug` is what the URL reads as. They were
+  // the same thing until the posts were given readable URLs, and conflating
+  // them again would break every thumbnail on the site.
   const [id, date, topic, format, title, summary] = row;
+  const slug = slugFor(row);
   const full = readArticle(id);
   // Two different titles, and the page needs both.
   //
@@ -216,7 +250,7 @@ function article(row) {
   // form, so a canonical ending in .html names a URL that is not the one
   // served — and the www host is a second copy of the whole site competing
   // with this one. Both were true of every article this generator wrote.
-  const canonical = `https://dhan-x.com/blogs/${id}`;
+  const canonical = `https://dhan-x.com/blogs/${slug}`;
 
   // Body, contents list and the figures the structured data needs.
   const body = full
@@ -250,7 +284,7 @@ function article(row) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(headline)} | Blogs & Media | Dhan-X</title><meta name="description" content="${esc(metaDesc)}">${robots}<link rel="canonical" href="${canonical}"><meta property="og:type" content="article"><meta property="og:title" content="${esc(headline)} | Dhan-X"><meta property="og:description" content="${esc(metaDesc)}"><meta property="og:url" content="${canonical}"><meta property="article:published_time" content="${date}T12:00:00Z"><link rel="icon" href="../favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/theme.css?v=2"><link rel="stylesheet" href="../css/article.css"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"${canonical}#article","headline":"${esc(headline)}","description":"${esc(metaDesc)}","datePublished":"${date}","dateModified":"${date}","wordCount":${words},"timeRequired":"PT${minutes}M","inLanguage":"en","author":{"@type":"Organization","name":"Dhan-X","url":"https://dhan-x.com/"},"publisher":{"@type":"Organization","name":"Dhan-X","url":"https://dhan-x.com/"},"mainEntityOfPage":"${canonical}"${isVideo ? `,"image":"${thumb}"` : ''},"articleSection":"${esc(topic)}"}${isVideo ? `,{"@type":"VideoObject","name":"${esc(videoTitle)}","description":"${esc(metaDesc)}","thumbnailUrl":"${thumb}","contentUrl":"https://www.youtube.com/watch?v=${id}","embedUrl":"https://www.youtube.com/embed/${id}","uploadDate":"${date}"}` : ''},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Blogs & Media","item":"https://dhan-x.com/blog"},{"@type":"ListItem","position":2,"name":"${esc(headline)}","item":"${canonical}"}]}]}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-F8YY70JNNB"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8YY70JNNB');</script></head><body><nav><a href="/" class="nav-logo"><img src="../images/dhanx-logo-nav.png" alt="Dhan-X"></a><div class="nav-links"><a class="nav-link" href="/calculators/">Free calculators</a><a class="nav-link" href="/stocks/">Stocks</a><a class="nav-link" href="/#pricing">Pricing</a><a class="nav-link active" href="/blog">Blogs &amp; Media</a><a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a><a class="nav-link" href="/about">About</a><a class="nav-cta" href="https://app.dhan-x.com">Sign up free</a></div></nav><main class="article"><a class="article-back" href="../blog.html">← All Blogs &amp; Media</a><p class="article-meta">${esc(topic)} · ${esc(format)} · <time datetime="${date}">${prettyDate(date)}</time>${full ? ` · ${minutes} min read` : ''}</p><h1>${esc(headline)}</h1>${(full && full.lede === false) ? '' : `<p class="article-lede">${esc(summary)}</p>`}${isVideo ? `<img class="article-image" src="${thumb}" alt="${esc(videoTitle)}" loading="lazy">` : ''}${toc}<article>${full ? '' : `<p>${esc(summary)}</p>`}${body}${isVideo ? `<h2>Watch the original analysis</h2><p><a class="btn-primary" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube →</a></p>` : ''}</article><p class="article-disclaimer">For educational purposes only. This is not investment, tax or legal advice. Dhan-X is not registered with SEBI, the SEC or any other financial regulator, and no security can be bought or sold through it. <a href="/disclaimer">Full disclaimer</a>.</p></main><script src="../js/main.js"></script></body></html>`;
 }
 const out = path.join(root, 'blogs'); fs.mkdirSync(out, { recursive: true });
-rows.forEach(row => fs.writeFileSync(path.join(out, `${row[0]}.html`), article(row)));
+rows.forEach(row => fs.writeFileSync(path.join(out, `${slugFor(row)}.html`), article(row)));
 // Index only public, canonical pages. Pricing and early-access are deliberately
 // noindex pages and should not be offered to search engines here.
 const SITE = 'https://dhan-x.com';
@@ -307,6 +341,20 @@ function lastmod(src) {
   }
 }
 
+/** The /learn/ hub and every reference page under it. */
+function learnPageUrls() {
+  const dir = path.resolve(__dirname, '..', 'content', 'learn');
+  try {
+    const slugs = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, ''));
+    if (!slugs.length) return [];
+    // Dated from the markdown each page is built from, not the generated HTML,
+    // so a rebuild that changes nothing does not advertise a fresh lastmod.
+    return [[`${SITE}/learn/`, 'content/learn']].concat(
+      slugs.map((s) => [`${SITE}/learn/${s}`, `content/learn/${s}.md`])
+    );
+  } catch (_e) { return []; }
+}
+
 function stockPageUrls() {
   const src = 'content/stocks/stocks.json';
   try {
@@ -335,6 +383,11 @@ const urls = [
   // content/stocks/stocks.json. Listed here for the same reason as the
   // calculator guides below: this script rewrites sitemap.xml wholesale.
   // Dated from the data file, which really does change every trading day.
+  // The /learn/ reference hub. Listed here for the same reason as the stock
+  // pages and the calculator guides below — this script rewrites sitemap.xml
+  // wholesale, so anything not in this list is deleted from it on the next
+  // nightly run.
+  ...learnPageUrls(),
   ...stockPageUrls(),
   // The calculator guides. THESE HAVE TO BE LISTED HERE, not appended to
   // sitemap.xml by hand: this script REWRITES that file wholesale on every
@@ -355,21 +408,70 @@ const urls = [
   // everything else the sitemap says. It joins the sitemap on the run after
   // its Markdown lands.
   ...rows.filter(r => { const a = readArticle(r[0]); return a && !a.draft; })
-         .map(r => [`${SITE}/blogs/${r[0]}`, `content/blog/${r[0]}.md`])
+         .map(r => [`${SITE}/blogs/${slugFor(r)}`, `content/blog/${r[0]}.md`])
 ];
-const xml = [
+// ── sitemap index + child sitemaps ────────────────────────────────────────
+//
+// Split by section so Search Console reports indexation per type: it will say
+// "41 of 41 stock pages indexed, 6 of 12 learn pages indexed" instead of one
+// number for the whole domain, which is the only way to notice a section
+// failing to get picked up.
+//
+// sitemap.xml ITSELF becomes the index rather than adding a sitemap-index.xml
+// beside it. That URL is already in robots.txt and already submitted to the
+// search engines; a sitemap index is valid at any path, so reusing it keeps
+// every existing reference working and needs nothing re-submitted.
+const SECTIONS = [
+  ['blog',   (u) => u.includes('/blogs/')],
+  ['stocks', (u) => u.includes('/stocks/')],
+  ['learn',  (u) => u.includes('/learn/')],
+  // Everything not claimed above: home, about, features, the calculator
+  // guides, the blog index. Last so it cannot swallow another section.
+  ['pages',  () => true]
+];
+
+function urlsetXml(rows) {
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...rows.map(([u, src]) => {
+      const d = lastmod(src);
+      return `  <url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`;
+    }),
+    '</urlset>',
+    ''
+  ].join('\n');
+}
+
+const remaining = urls.slice();
+const children = [];
+for (const [name, match] of SECTIONS) {
+  const rows = [];
+  for (let i = remaining.length - 1; i >= 0; i--) {
+    if (match(remaining[i][0])) rows.unshift(remaining.splice(i, 1)[0]);
+  }
+  if (!rows.length) continue;
+  const file = `sitemap-${name}.xml`;
+  fs.writeFileSync(path.join(root, file), urlsetXml(rows));
+  // The index's lastmod for a child is the newest page inside it.
+  const newest = rows.map(([, src]) => lastmod(src)).filter(Boolean).sort().pop() || '';
+  children.push([file, newest, rows.length]);
+}
+
+const indexXml = [
   '<?xml version="1.0" encoding="UTF-8"?>',
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...urls.map(([u, src]) => {
-    const d = lastmod(src);
-    return `  <url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`;
-  }),
-  '</urlset>',
+  '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...children.map(([file, d]) =>
+    `  <sitemap><loc>${SITE}/${file}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</sitemap>`),
+  '</sitemapindex>',
   ''
 ].join('\n');
+
 const undated = urls.filter(([, src]) => !lastmod(src));
 if (undated.length) console.warn(`  warning: no date for ${undated.length} URL(s): ${undated.slice(0, 3).map(u => u[0]).join(', ')}`);
-fs.writeFileSync(path.join(root, 'sitemap.xml'), xml);
+fs.writeFileSync(path.join(root, 'sitemap.xml'), indexXml);
+console.log(`Sitemap index -> ${children.length} child sitemaps, ${urls.length} URLs`);
+children.forEach(([f, d, n]) => console.log(`  ${f.padEnd(22)} ${String(n).padStart(3)} urls   lastmod ${d || '(none)'}`));
 
 // Article headlines, for the blog index.
 //
@@ -384,7 +486,10 @@ fs.writeFileSync(path.join(root, 'sitemap.xml'), xml);
 // one keeps its YouTube title on the card, which is the honest thing to show
 // for a page that is only a shell.
 const titles = {};
-rows.forEach((r) => { const a = readArticle(r[0]); if (a && a.title) titles[r[0]] = a.title; });
+// [title, slug] per video id. The slug has to be published here because the
+// browser cannot derive it: blog.js carries the YouTube title, not the article
+// headline the slug is built from.
+rows.forEach((r) => { const a = readArticle(r[0]); if (a && a.title) titles[r[0]] = [a.title, slugFor(r)]; });
 fs.writeFileSync(
   path.join(root, 'js', 'article-titles.js'),
   '/* GENERATED by scripts/generate-blog-articles.js - do not edit. */\n' +
