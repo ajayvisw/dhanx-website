@@ -138,11 +138,19 @@ function prettyDate(value) { return new Intl.DateTimeFormat('en', { day: 'numeri
  * The article for one video, or null if it has none.
  *
  * Optional YAML-ish front matter is stripped before rendering - without this
- * the "---" and "status: draft" lines come out as body paragraphs. Only
- * `status` is read. A draft renders in full but is not offered to search:
- * scripts/draft-article.js writes drafts when DRAFT=1, for articles a person
- * has not read yet. Promote one by changing status to published, or by
- * deleting the front matter block.
+ * the "---" and "status: draft" lines come out as body paragraphs. Two keys
+ * are read:
+ *
+ *   status: draft   renders in full but is not offered to search.
+ *                   scripts/draft-article.js writes drafts when DRAFT=1, for
+ *                   articles a person has not read yet. Promote one by
+ *                   changing status to published, or by deleting the block.
+ *
+ *   toc: false      suppresses the on-page contents list. It earns its place
+ *                   on a reference piece a reader scans, but on an essay read
+ *                   start to finish it just restates the headings before the
+ *                   first paragraph. Per article, because that depends on the
+ *                   piece rather than on its length.
  */
 function readArticle(id) {
   const f = path.join(__dirname, '..', 'content', 'blog', id + '.md');
@@ -151,13 +159,15 @@ function readArticle(id) {
   if (!md) return null;
 
   let draft = false;
+  let toc = true;
   const fm = md.match(/^---\n([\s\S]*?)\n---\s*/);
   if (fm) {
     draft = /^status:\s*draft\s*$/m.test(fm[1]);
+    if (/^toc:\s*false\s*$/m.test(fm[1])) toc = false;
     md = md.slice(fm[0].length).trim();
     if (!md) return null;
   }
-  return Object.assign(render(md), { draft });
+  return Object.assign(render(md), { draft, toc });
 }
 
 function article(row) {
@@ -218,7 +228,7 @@ function article(row) {
 
   // On-page contents. Useful to a reader on a 1,000-word piece, and it gives
   // Google anchored jump links for the section headings.
-  const toc = (full && full.headings.length >= 3)
+  const toc = (full && full.toc !== false && full.headings.length >= 3)
     ? `<nav class="article-toc" aria-label="On this page"><p class="article-toc-title">On this page</p><ol>${
         full.headings.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')
       }</ol></nav>`

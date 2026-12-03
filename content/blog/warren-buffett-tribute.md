@@ -1,3 +1,7 @@
+---
+toc: false
+---
+
 # Warren Buffett: An Ode to My Hero, My Mentor, My Teacher
 
 My first adult memory of Warren Buffett was when we discussed his investment style in a certification course that I took as a 20-year-old at the Bombay Stock Exchange, circa 2005. Admittedly, I did not know much about Warren Buffett, Berkshire Hathaway, Charlie Munger, or Warren's history at that point. The one lasting memory was how pretty much every instructor, including the Director of BSE, Bhagirat Merchant, reminded all of us that we are human and no Buffett when it comes to investing.
