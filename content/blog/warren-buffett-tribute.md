@@ -1,5 +1,6 @@
 ---
 toc: false
+lede: false
 ---
 
 # Warren Buffett: An Ode to My Hero, My Mentor, My Teacher
