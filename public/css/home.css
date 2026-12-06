@@ -211,3 +211,10 @@ button:focus-visible {
   * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important;
       transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
 }
+
+/* The sample dashboard carries both currencies and shows one. A visitor in
+   the US was being shown a portfolio in crores of rupees, which is the
+   wrong product demo for them entirely. */
+.nw [data-for] { display: none; }
+[data-region="in"]     .nw [data-for="in"]     { display: inline; }
+[data-region="global"] .nw [data-for="global"] { display: inline; }
