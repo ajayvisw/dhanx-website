@@ -160,7 +160,7 @@ function foot() {
     <a href="/disclaimer">Read the full disclaimer</a>.
   </div>
   <div class="footer-bottom">
-    <p>&#169; ${new Date().getUTCFullYear()} Dhan-X. All rights reserved.</p>
+    <p>&#169; ${new Date().getUTCFullYear()} Dhan-X, a product of 2UNDER2 VENTURES LLC. All rights reserved.</p>
     <p>dhan-x.com</p>
   </div>
 </footer>

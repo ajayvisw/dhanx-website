@@ -992,3 +992,13 @@ footer { box-shadow: 0 0 0 100vmax var(--bg2); border-top: none; }
   .shots { gap: 14px; }
   .shot-row { font-size: 12.5px; }
 }
+
+/* The registered entity behind the brand. People look for this on an About
+   page when deciding whether to hand over money or bank data, and a payment
+   processor expects to find it somewhere public. */
+.about-entity { max-width: 760px; margin: 48px auto 0; padding: 22px 24px;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--bg2); }
+.about-entity h2 { font-size: 20px; margin: 0 0 12px; }
+.about-entity p { color: var(--text2); font-size: 14.5px; line-height: 1.65; margin: 0 0 10px; }
+.about-entity p:last-child { margin-bottom: 0; }
