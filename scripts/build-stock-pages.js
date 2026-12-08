@@ -38,6 +38,24 @@ const data = JSON.parse(fs.readFileSync(SRC, 'utf8'));
 const pages = (data.pages || []).filter((p) => p && p.ok && p.slug);
 if (!pages.length) { console.log('build-stock-pages: payload has no pages.'); process.exit(0); }
 
+// Sector reports each stock appears in (scripts/build-sector-reports.js), so a
+// stock page can link to the wider picture. Absent until the first quarterly
+// build reaches the site; the pages simply omit the links until then.
+const SECTORS_SRC = path.join(ROOT, 'content', 'sector-reports', 'reports.json');
+const sectorReports = [];
+const sectorsBySymbol = new Map();
+try {
+  for (const r of JSON.parse(fs.readFileSync(SECTORS_SRC, 'utf8')).reports || []) {
+    if (!r || !r.def || !r.def.slug) continue;
+    sectorReports.push(r.def);
+    for (const c of (r.data && r.data.companies) || []) {
+      const k = String(c.symbol || '').toUpperCase();
+      if (!sectorsBySymbol.has(k)) sectorsBySymbol.set(k, []);
+      sectorsBySymbol.get(k).push(r.def);
+    }
+  }
+} catch (_e) { /* no sector reports yet */ }
+
 // ── formatting ──────────────────────────────────────────────────────────────
 function esc(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
@@ -140,7 +158,7 @@ function foot() {
     <div class="footer-col">
       <h4>Product</h4>
       <a href="/calculators/">Free calculators</a>
-      <a href="/stocks/">Stocks</a>
+      <a href="/stocks/">Stocks</a>${sectorReports.length ? '\n      <a href="/sector-reports/">Sector reports</a>' : ''}
       <a href="/#pricing">Pricing</a>
       <a href="/ai-assistant">Use with Claude or ChatGPT</a>
     </div>
@@ -373,7 +391,13 @@ function stockPage(p, peers) {
     </div>
   </section>
 
-  <section class="sp-sec">
+  ${(sectorsBySymbol.get(String(p.symbol).toUpperCase()) || []).length ? `<section class="sp-sec">
+    <h2 class="sp-h3">${esc(p.name)} in our sector reports</h2>
+    <p class="sp-note">How ${esc(p.name)} compares with the rest of its sector on margins, growth and valuation. Updated every quarter.</p>
+    <div class="sp-peers">${sectorsBySymbol.get(String(p.symbol).toUpperCase()).map((d) => `<a href="/sector-reports/${d.slug}">${esc(d.title)}</a>`).join('')}</div>
+  </section>
+
+  ` : ''}<section class="sp-sec">
     <h2 class="sp-h3">Other popular stocks</h2>
     <div class="sp-peers">${otherPeers.map((x) => `<a href="/stocks/${x.slug}">${esc(x.name)}</a>`).join('')}</div>
   </section>
@@ -438,7 +462,13 @@ function indexPage(byMarket, asOf) {
   </section>
   ${table(byMarket.US, 'us', 'Top 20 US stocks', 'Largest first, by market value. Prices in US dollars.')}
   ${table(byMarket.IN, 'india', 'Top 20 Indian stocks', 'Largest first, by market value. NSE prices in rupees; market value in crore and lakh crore.')}
-  <section class="sp-members sp-members-index">
+  ${sectorReports.length ? `<section class="sp-sec" id="sectors">
+    <h2>Sector reports</h2>
+    <p class="sp-note">Themed groups of stocks compared side by side, with interactive charts: who makes the money, what the market pays for it, and how every company stacks up. Updated every quarter.</p>
+    <div class="sp-peers">${sectorReports.map((d) => `<a href="/sector-reports/${d.slug}">${esc(d.title)}${d.country === 'IN' ? ' (India)' : ''}</a>`).join('')}</div>
+    <p><a href="/sector-reports/">See all sector reports →</a></p>
+  </section>
+  ` : ''}<section class="sp-members sp-members-index">
     <h2>See the Dhan-X Quality Score on any of these</h2>
     <p>Dhan-X Pro adds a 10-point quality score, the full financial statements and alerts on big moves, for stocks listed anywhere in the world. Your first 30 days are free, with no card needed to start.</p>
     <div class="sp-cta-row"><a class="sp-btn sp-btn-lg" href="${APP}">Start 30 days of Pro free</a><span class="sp-fine">No card needed to start.</span></div>

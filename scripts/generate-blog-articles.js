@@ -365,6 +365,16 @@ function stockPageUrls() {
   } catch (_e) { return []; }
 }
 
+function sectorReportUrls() {
+  const src = 'content/sector-reports/reports.json';
+  try {
+    const d = JSON.parse(fs.readFileSync(path.resolve(__dirname, '..', src), 'utf8'));
+    const slugs = (d.reports || []).filter((r) => r && r.def && r.def.slug).map((r) => r.def.slug);
+    if (!slugs.length) return [];
+    return [[`${SITE}/sector-reports/`, src]].concat(slugs.map((s) => [`${SITE}/sector-reports/${s}`, src]));
+  } catch (_e) { return []; }
+}
+
 // Each entry pairs the public URL with the file it is generated from.
 const urls = [
   [`${SITE}/`, 'public/index.html'],
@@ -389,6 +399,9 @@ const urls = [
   // nightly run.
   ...learnPageUrls(),
   ...stockPageUrls(),
+  // Public sector reports, built by scripts/build-sector-reports.js from
+  // content/sector-reports/reports.json, which changes once a quarter.
+  ...sectorReportUrls(),
   // The calculator guides. THESE HAVE TO BE LISTED HERE, not appended to
   // sitemap.xml by hand: this script REWRITES that file wholesale on every
   // run, and the nightly YouTube sync workflow runs this script. Adding them
@@ -424,6 +437,7 @@ const urls = [
 const SECTIONS = [
   ['blog',   (u) => u.includes('/blogs/')],
   ['stocks', (u) => u.includes('/stocks/')],
+  ['sectors', (u) => u.includes('/sector-reports/')],
   ['learn',  (u) => u.includes('/learn/')],
   // Everything not claimed above: home, about, features, the calculator
   // guides, the blog index. Last so it cannot swallow another section.
