@@ -84,7 +84,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T10:33:31.419Z",
+    "asOf": "2026-12-09T09:08:53.277Z",
     "companies": [
      {
       "symbol": "V",
@@ -95,7 +95,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 808936270545,
+       "marketCap": 816231548748,
        "revenue": 45902999552,
        "grossMargin": null,
        "opMargin": 66.3,
@@ -112,13 +112,13 @@
        "evEbitda": 25.2,
        "divYield": 0.7,
        "payout": 21.8,
-       "change52w": null,
+       "change52w": 34.3,
        "beta": 0.77,
        "debtEquity": 64,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:26:26.450Z"
+      "asOf": "2026-12-09T09:01:39.799Z"
      },
      {
       "symbol": "MA",
@@ -129,7 +129,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 587651838986,
+       "marketCap": 590160826195,
        "revenue": 36288000000,
        "grossMargin": null,
        "opMargin": 60.1,
@@ -146,13 +146,13 @@
        "evEbitda": 26.1,
        "divYield": 0.5,
        "payout": 17.6,
-       "change52w": null,
+       "change52w": 25.7,
        "beta": 0.75,
        "debtEquity": 355,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:26:56.796Z"
+      "asOf": "2026-12-09T09:02:10.856Z"
      },
      {
       "symbol": "AXP",
@@ -163,7 +163,7 @@
       "lends": true,
       "foreign": false,
       "metrics": {
-       "marketCap": 206818352206,
+       "marketCap": 207790659337,
        "revenue": 72851996672,
        "grossMargin": null,
        "opMargin": 19.4,
@@ -180,13 +180,13 @@
        "evEbitda": null,
        "divYield": 1.2,
        "payout": 15.3,
-       "change52w": null,
+       "change52w": -17.5,
        "beta": 1.07,
        "debtEquity": 168,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:27:27.169Z"
+      "asOf": "2026-12-09T09:02:41.937Z"
      },
      {
       "symbol": "PYPL",
@@ -197,7 +197,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 48045275956,
+       "marketCap": 47438895398,
        "revenue": 34294999040,
        "grossMargin": null,
        "opMargin": 17.7,
@@ -214,13 +214,13 @@
        "evEbitda": 8,
        "divYield": 1,
        "payout": 10.7,
-       "change52w": null,
+       "change52w": -6.6,
        "beta": 1.28,
        "debtEquity": 73,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:27:57.526Z"
+      "asOf": "2026-12-09T09:03:12.961Z"
      },
      {
       "symbol": "XYZ",
@@ -231,7 +231,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 47074128140,
+       "marketCap": 47055992480,
        "revenue": 25646370816,
        "grossMargin": 48.1,
        "opMargin": 4.9,
@@ -248,13 +248,13 @@
        "evEbitda": 29,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 23,
        "beta": 2.52,
        "debtEquity": 33,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:28:27.897Z"
+      "asOf": "2026-12-09T09:03:44.004Z"
      },
      {
       "symbol": "FISV",
@@ -265,7 +265,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 29215140000,
+       "marketCap": 27944220000,
        "revenue": 21193000000,
        "grossMargin": 53.1,
        "opMargin": 27.3,
@@ -277,18 +277,18 @@
        "earnGrowth": -1.3,
        "pe": 9.6,
        "fpe": 6.8,
-       "ps": 1.38,
-       "pb": 1.38,
-       "evEbitda": 6.5,
+       "ps": 1.32,
+       "pb": 1.32,
+       "evEbitda": 6.4,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": -21.4,
        "beta": null,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:28:58.259Z"
+      "asOf": "2026-12-09T09:04:15.065Z"
      },
      {
       "symbol": "GPN",
@@ -299,7 +299,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 24809607187,
+       "marketCap": 24687874714,
        "revenue": 11493521408,
        "grossMargin": 60.8,
        "opMargin": 17.2,
@@ -316,13 +316,13 @@
        "evEbitda": 8.9,
        "divYield": 1.1,
        "payout": 178.6,
-       "change52w": null,
+       "change52w": 16.1,
        "beta": 0.81,
        "debtEquity": 99,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:29:28.625Z"
+      "asOf": "2026-12-09T09:04:46.160Z"
      },
      {
       "symbol": "TOST",
@@ -333,9 +333,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 20183940000,
+       "marketCap": 20189750000,
        "revenue": 7152000000,
-       "grossMargin": 27.4,
+       "grossMargin": null,
        "opMargin": 7.3,
        "netMargin": 7.7,
        "fcfMargin": null,
@@ -343,20 +343,20 @@
        "roa": 10.3,
        "revGrowth": 21.3,
        "earnGrowth": 61,
-       "pe": 38.6,
-       "fpe": 19.9,
-       "ps": 2.86,
-       "pb": 8.92,
-       "evEbitda": 32.4,
+       "pe": 38.2,
+       "fpe": 19.6,
+       "ps": 2.82,
+       "pb": 8.81,
+       "evEbitda": 31.9,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -1.8,
        "beta": 1.66,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:29:58.975Z"
+      "asOf": "2026-12-09T09:05:17.206Z"
      },
      {
       "symbol": "FOUR",
@@ -367,7 +367,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3157388360,
+       "marketCap": 3110173676,
        "revenue": 4924000256,
        "grossMargin": 34.8,
        "opMargin": 8.3,
@@ -384,13 +384,13 @@
        "evEbitda": 9.6,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -39.7,
        "beta": 1.42,
        "debtEquity": 351,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:30:29.335Z"
+      "asOf": "2026-12-09T09:05:48.267Z"
      },
      {
       "symbol": "SOFI",
@@ -401,7 +401,7 @@
       "lends": true,
       "foreign": false,
       "metrics": {
-       "marketCap": 16469595272,
+       "marketCap": 16975753046,
        "revenue": 4686398976,
        "grossMargin": null,
        "opMargin": 19.4,
@@ -418,13 +418,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -51.7,
        "beta": 2.28,
        "debtEquity": 35,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:30:59.710Z"
+      "asOf": "2026-12-09T09:06:19.071Z"
      },
      {
       "symbol": "CHYM",
@@ -435,7 +435,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 13866035024,
+       "marketCap": 13877548477,
        "revenue": 2631514112,
        "grossMargin": 90,
        "opMargin": 19.3,
@@ -452,13 +452,13 @@
        "evEbitda": 24,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 36.5,
        "beta": null,
        "debtEquity": 15,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:31:30.106Z"
+      "asOf": "2026-12-09T09:06:50.105Z"
      },
      {
       "symbol": "AFRM",
@@ -469,7 +469,7 @@
       "lends": true,
       "foreign": false,
       "metrics": {
-       "marketCap": 21351097815,
+       "marketCap": 21513824505,
        "revenue": 4589961216,
        "grossMargin": null,
        "opMargin": 11.8,
@@ -486,13 +486,13 @@
        "evEbitda": 33.7,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -10.4,
        "beta": 3.72,
        "debtEquity": 182,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:32:00.477Z"
+      "asOf": "2026-12-09T09:07:21.172Z"
      },
      {
       "symbol": "KLAR",
@@ -503,30 +503,30 @@
       "lends": true,
       "foreign": true,
       "metrics": {
-       "marketCap": 5518880734,
+       "marketCap": 5515077233,
        "revenue": 4144999936,
-       "grossMargin": 74.7,
+       "grossMargin": null,
        "opMargin": 0.1,
        "netMargin": -2.9,
        "fcfMargin": null,
        "roe": -3.1,
        "roa": 0,
        "revGrowth": 11.7,
-       "earnGrowth": 11.7,
+       "earnGrowth": null,
        "pe": null,
-       "fpe": 21.6,
-       "ps": 1.3,
-       "pb": 2.29,
+       "fpe": 22,
+       "ps": 1.33,
+       "pb": 2.33,
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -54.9,
        "beta": null,
        "debtEquity": 69,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:32:31.057Z"
+      "asOf": "2026-12-09T09:07:52.229Z"
      },
      {
       "symbol": "JKHY",
@@ -537,7 +537,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 12087897138,
+       "marketCap": 11305382804,
        "revenue": 2601147904,
        "grossMargin": null,
        "opMargin": 25.6,
@@ -552,15 +552,15 @@
        "ps": 4.65,
        "pb": 5.77,
        "evEbitda": 16.7,
-       "divYield": 1.4,
+       "divYield": 1.5,
        "payout": 33.1,
-       "change52w": null,
+       "change52w": -12.2,
        "beta": 0.5,
        "debtEquity": 6,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:33:01.418Z"
+      "asOf": "2026-12-09T09:08:23.277Z"
      }
     ],
     "coverage": {
@@ -636,7 +636,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T10:42:07.863Z",
+    "asOf": "2026-12-09T09:17:40.385Z",
     "companies": [
      {
       "symbol": "NVDA",
@@ -647,7 +647,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3160117890000,
+       "marketCap": 3135729420000,
        "revenue": 361808003072,
        "grossMargin": null,
        "opMargin": 66.1,
@@ -664,13 +664,13 @@
        "evEbitda": 12.7,
        "divYield": 0.8,
        "payout": 3.5,
-       "change52w": null,
+       "change52w": -29.3,
        "beta": 2.32,
        "debtEquity": 14,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:33:31.999Z"
+      "asOf": "2026-12-09T09:08:54.114Z"
      },
      {
       "symbol": "AVGO",
@@ -681,7 +681,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1480875456720,
+       "marketCap": 1489563506037,
        "revenue": 89103998976,
        "grossMargin": null,
        "opMargin": 48.8,
@@ -698,13 +698,13 @@
        "evEbitda": 29,
        "divYield": 0.8,
        "payout": 32.4,
-       "change52w": null,
+       "change52w": -24.4,
        "beta": 1.5,
        "debtEquity": 60,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:34:02.452Z"
+      "asOf": "2026-12-09T09:09:25.156Z"
      },
      {
       "symbol": "AMD",
@@ -715,9 +715,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 709510060489,
+       "marketCap": 693406255913,
        "revenue": 45435998208,
-       "grossMargin": 53.9,
+       "grossMargin": null,
        "opMargin": 17.8,
        "netMargin": 16.8,
        "fcfMargin": null,
@@ -725,20 +725,20 @@
        "roa": 5.9,
        "revGrowth": 44.7,
        "earnGrowth": 95.3,
-       "pe": 96.4,
-       "fpe": 25.6,
-       "ps": 16.43,
-       "pb": 10.82,
-       "evEbitda": 65.8,
+       "pe": 89.5,
+       "fpe": 23.8,
+       "ps": 15.26,
+       "pb": 10.05,
+       "evEbitda": 61.1,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 89.2,
        "beta": 2.57,
        "debtEquity": 13,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:34:32.807Z"
+      "asOf": "2026-12-09T09:09:56.233Z"
      },
      {
       "symbol": "QCOM",
@@ -749,7 +749,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 166845089300,
+       "marketCap": 167669000000,
        "revenue": 43120001024,
        "grossMargin": null,
        "opMargin": 20.8,
@@ -764,15 +764,15 @@
        "ps": 3.87,
        "pb": 5.5,
        "evEbitda": 16.5,
-       "divYield": 2.4,
+       "divYield": 2.3,
        "payout": 28.5,
-       "change52w": null,
+       "change52w": -14,
        "beta": 1.73,
        "debtEquity": 53,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:35:03.168Z"
+      "asOf": "2026-12-09T09:10:27.269Z"
      },
      {
       "symbol": "MRVL",
@@ -783,7 +783,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 132035781379,
+       "marketCap": 132107761620,
        "revenue": 10531000320,
        "grossMargin": null,
        "opMargin": 18,
@@ -800,13 +800,13 @@
        "evEbitda": 41.3,
        "divYield": 0.2,
        "payout": 15,
-       "change52w": null,
+       "change52w": 58.7,
        "beta": 2.4,
        "debtEquity": 28,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:35:33.514Z"
+      "asOf": "2026-12-09T09:10:58.317Z"
      },
      {
       "symbol": "ARM",
@@ -817,9 +817,9 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 164619510700,
+       "marketCap": 164170089300,
        "revenue": 5464000000,
-       "grossMargin": 97.1,
+       "grossMargin": null,
        "opMargin": 17,
        "netMargin": 17.1,
        "fcfMargin": null,
@@ -827,20 +827,20 @@
        "roa": 5.5,
        "revGrowth": 27.1,
        "earnGrowth": -45.4,
-       "pe": 185.5,
-       "fpe": 52.2,
-       "ps": 31.6,
-       "pb": 19,
-       "evEbitda": 150.4,
+       "pe": 166.8,
+       "fpe": 49.6,
+       "ps": 30.05,
+       "pb": 18.07,
+       "evEbitda": 142.8,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 8.4,
        "beta": 3.98,
        "debtEquity": 6,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:36:03.852Z"
+      "asOf": "2026-12-09T09:11:29.404Z"
      },
      {
       "symbol": "TSM",
@@ -851,9 +851,9 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 1767549944490,
-       "revenue": 149531282815,
-       "grossMargin": 66.4,
+       "marketCap": 1751160793558,
+       "revenue": 149976316394,
+       "grossMargin": null,
        "opMargin": 58,
        "netMargin": 51.1,
        "fcfMargin": null,
@@ -861,20 +861,20 @@
        "roa": 20.6,
        "revGrowth": 50.9,
        "earnGrowth": 68.7,
-       "pe": 23.2,
-       "fpe": 15.3,
-       "ps": 0.38,
-       "pb": 68.84,
-       "evEbitda": 3.3,
+       "pe": 22.1,
+       "fpe": 14.4,
+       "ps": 0.35,
+       "pb": 64.85,
+       "evEbitda": 3.1,
        "divYield": 1.3,
        "payout": 24.5,
-       "change52w": null,
+       "change52w": 8.9,
        "beta": 1.24,
        "debtEquity": 15,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:36:34.215Z"
+      "asOf": "2026-12-09T09:12:00.231Z"
      },
      {
       "symbol": "INTC",
@@ -885,7 +885,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 295726600000,
+       "marketCap": 294185250000,
        "revenue": 59891998720,
        "grossMargin": 43,
        "opMargin": 10.3,
@@ -902,13 +902,13 @@
        "evEbitda": 16.9,
        "divYield": 0.9,
        "payout": 0,
-       "change52w": null,
+       "change52w": 35.7,
        "beta": 2.44,
        "debtEquity": 38,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:37:04.589Z"
+      "asOf": "2026-12-09T09:12:31.390Z"
      },
      {
       "symbol": "MU",
@@ -919,9 +919,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 769621656331,
+       "marketCap": 754901580990,
        "revenue": 133188001792,
-       "grossMargin": 86.8,
+       "grossMargin": null,
        "opMargin": 74.6,
        "netMargin": 63.8,
        "fcfMargin": null,
@@ -929,20 +929,20 @@
        "roa": 44.6,
        "revGrowth": 379.3,
        "earnGrowth": 1077.8,
-       "pe": 9.8,
-       "fpe": 3.6,
-       "ps": 6.2,
-       "pb": 5.94,
-       "evEbitda": 7.2,
+       "pe": 9.1,
+       "fpe": 3.3,
+       "ps": 5.67,
+       "pb": 5.44,
+       "evEbitda": 6.6,
        "divYield": 0.1,
        "payout": 0.7,
-       "change52w": null,
+       "change52w": 152.2,
        "beta": 2.46,
        "debtEquity": 4,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:37:34.953Z"
+      "asOf": "2026-12-09T09:13:02.334Z"
      },
      {
       "symbol": "TXN",
@@ -953,7 +953,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 250656335381,
+       "marketCap": 252355957307,
        "revenue": 20765999104,
        "grossMargin": null,
        "opMargin": 41.1,
@@ -970,13 +970,13 @@
        "evEbitda": 23.9,
        "divYield": 2.2,
        "payout": 73.7,
-       "change52w": null,
+       "change52w": 52,
        "beta": 1.39,
        "debtEquity": 71,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:38:05.335Z"
+      "asOf": "2026-12-09T09:13:33.408Z"
      },
      {
       "symbol": "GFS",
@@ -987,30 +987,30 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 20285559684,
+       "marketCap": 20787263551,
        "revenue": 7149000192,
-       "grossMargin": 30.1,
+       "grossMargin": null,
        "opMargin": 11.7,
        "netMargin": 2.8,
        "fcfMargin": null,
        "roe": 1.7,
        "roa": 3.1,
        "revGrowth": 12.5,
-       "earnGrowth": 12.5,
-       "pe": 110.3,
-       "fpe": 14.9,
-       "ps": 3.01,
-       "pb": 1.8,
-       "evEbitda": 10.3,
+       "earnGrowth": null,
+       "pe": 105.9,
+       "fpe": 14.3,
+       "ps": 2.89,
+       "pb": 1.73,
+       "evEbitda": 9.7,
        "divYield": 1.3,
        "payout": 68.6,
-       "change52w": null,
+       "change52w": -7.7,
        "beta": 1.86,
        "debtEquity": 14,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:38:35.679Z"
+      "asOf": "2026-12-09T09:14:04.478Z"
      },
      {
       "symbol": "ASML",
@@ -1021,9 +1021,9 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 513981518928,
-       "revenue": 42743879648,
-       "grossMargin": 57.4,
+       "marketCap": 512439847960,
+       "revenue": 42912036758,
+       "grossMargin": null,
        "opMargin": 38.6,
        "netMargin": 34.1,
        "fcfMargin": null,
@@ -1031,20 +1031,20 @@
        "roa": 18.3,
        "revGrowth": 55.2,
        "earnGrowth": 133.5,
-       "pe": 32.6,
-       "fpe": 20.9,
-       "ps": 12.92,
+       "pe": 32.7,
+       "fpe": 21,
+       "ps": 12.98,
        "pb": null,
        "evEbitda": null,
        "divYield": 0.6,
        "payout": 22.3,
-       "change52w": null,
+       "change52w": 20.9,
        "beta": 1.37,
        "debtEquity": 9,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:39:06.041Z"
+      "asOf": "2026-12-09T09:14:35.077Z"
      },
      {
       "symbol": "AMAT",
@@ -1055,7 +1055,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 247650016475,
+       "marketCap": 251078359016,
        "revenue": 34446000128,
        "grossMargin": null,
        "opMargin": 32.9,
@@ -1072,13 +1072,13 @@
        "evEbitda": 20.5,
        "divYield": 0.7,
        "payout": 16.5,
-       "change52w": null,
+       "change52w": 15,
        "beta": 1.71,
        "debtEquity": 25,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:39:36.383Z"
+      "asOf": "2026-12-09T09:15:06.194Z"
      },
      {
       "symbol": "LRCX",
@@ -1089,9 +1089,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 237867141819,
+       "marketCap": 236055843870,
        "revenue": 26127935488,
-       "grossMargin": 52.3,
+       "grossMargin": null,
        "opMargin": 37,
        "netMargin": 32.3,
        "fcfMargin": null,
@@ -1099,20 +1099,20 @@
        "roa": 25,
        "revGrowth": 54.4,
        "earnGrowth": 75.5,
-       "pe": 29.3,
-       "fpe": 16,
-       "ps": 9.39,
-       "pb": 17.65,
-       "evEbitda": 23.9,
+       "pe": 28,
+       "fpe": 15.3,
+       "ps": 8.98,
+       "pb": 16.87,
+       "evEbitda": 23.1,
        "divYield": 0.7,
        "payout": 16.5,
-       "change52w": null,
+       "change52w": 12.3,
        "beta": 2.05,
        "debtEquity": 27,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:40:06.747Z"
+      "asOf": "2026-12-09T09:15:37.268Z"
      },
      {
       "symbol": "KLAC",
@@ -1123,7 +1123,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 182649261108,
+       "marketCap": 182036894823,
        "revenue": 14505794560,
        "grossMargin": null,
        "opMargin": 42.6,
@@ -1140,13 +1140,13 @@
        "evEbitda": 28,
        "divYield": 0.7,
        "payout": 21,
-       "change52w": null,
+       "change52w": 12.8,
        "beta": 1.51,
        "debtEquity": 92,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:40:37.114Z"
+      "asOf": "2026-12-09T09:16:08.306Z"
      },
      {
       "symbol": "SNPS",
@@ -1157,7 +1157,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 76635492819,
+       "marketCap": 80450980357,
        "revenue": 9416465408,
        "grossMargin": 72.6,
        "opMargin": 11,
@@ -1174,13 +1174,13 @@
        "evEbitda": 41,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -11.8,
        "beta": 1.2,
        "debtEquity": 35,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:41:07.481Z"
+      "asOf": "2026-12-09T09:16:39.362Z"
      },
      {
       "symbol": "CDNS",
@@ -1191,7 +1191,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 79608325803,
+       "marketCap": 84234353000,
        "revenue": 6132096000,
        "grossMargin": null,
        "opMargin": 29.9,
@@ -1208,13 +1208,13 @@
        "evEbitda": 36.4,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -9.2,
        "beta": 1.11,
        "debtEquity": 41,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:41:37.863Z"
+      "asOf": "2026-12-09T09:17:10.384Z"
      }
     ],
     "coverage": {
@@ -1293,7 +1293,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T10:50:42.512Z",
+    "asOf": "2026-12-09T09:26:22.399Z",
     "companies": [
      {
       "symbol": "MSFT",
@@ -1304,9 +1304,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3405430109972,
+       "marketCap": 3541403657957,
        "revenue": 346444988416,
-       "grossMargin": 67.8,
+       "grossMargin": null,
        "opMargin": 47.1,
        "netMargin": 41.2,
        "fcfMargin": null,
@@ -1314,20 +1314,20 @@
        "roa": 14.4,
        "revGrowth": 18.8,
        "earnGrowth": 32,
-       "pe": 23.5,
-       "fpe": 18.6,
-       "ps": 9.65,
-       "pb": 7.1,
-       "evEbitda": 16.6,
-       "divYield": 0.9,
+       "pe": 24.7,
+       "fpe": 19.6,
+       "ps": 10.15,
+       "pb": 7.47,
+       "evEbitda": 16.9,
+       "divYield": 0.8,
        "payout": 19,
-       "change52w": null,
+       "change52w": -0.4,
        "beta": 1.06,
        "debtEquity": 28,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:42:08.225Z"
+      "asOf": "2026-12-09T09:17:41.233Z"
      },
      {
       "symbol": "AMZN",
@@ -1338,7 +1338,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 2760161575858,
+       "marketCap": 2805252362594,
        "revenue": 797455024128,
        "grossMargin": 53.2,
        "opMargin": 13.1,
@@ -1355,13 +1355,13 @@
        "evEbitda": 16,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 11.9,
        "beta": 1.46,
        "debtEquity": 50,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:42:38.569Z"
+      "asOf": "2026-12-09T09:18:12.028Z"
      },
      {
       "symbol": "GOOGL",
@@ -1372,9 +1372,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3537598500000,
+       "marketCap": 3498257577059,
        "revenue": 471097999360,
-       "grossMargin": 59.7,
+       "grossMargin": null,
        "opMargin": 33.3,
        "netMargin": 50,
        "fcfMargin": null,
@@ -1382,20 +1382,20 @@
        "roa": 12.7,
        "revGrowth": 24.7,
        "earnGrowth": -24.3,
-       "pe": 14.9,
-       "fpe": 18.7,
-       "ps": 7.45,
-       "pb": 5.32,
-       "evEbitda": 18.4,
+       "pe": 14.8,
+       "fpe": 18.5,
+       "ps": 7.43,
+       "pb": 5.3,
+       "evEbitda": 18.3,
        "divYield": 0.3,
        "payout": 4.5,
-       "change52w": null,
+       "change52w": -11.1,
        "beta": 1.2,
        "debtEquity": 22,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:43:08.922Z"
+      "asOf": "2026-12-09T09:18:42.383Z"
      },
      {
       "symbol": "META",
@@ -1406,7 +1406,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1663090508076,
+       "marketCap": 1688704096556,
        "revenue": 241605001216,
        "grossMargin": null,
        "opMargin": 37.8,
@@ -1423,13 +1423,13 @@
        "evEbitda": 14.6,
        "divYield": 0.3,
        "payout": 7.2,
-       "change52w": null,
+       "change52w": 1.6,
        "beta": 1.26,
        "debtEquity": 42,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:43:39.273Z"
+      "asOf": "2026-12-09T09:19:13.180Z"
      },
      {
       "symbol": "ORCL",
@@ -1440,7 +1440,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 295558722760,
+       "marketCap": 302978867910,
        "revenue": 71776002048,
        "grossMargin": null,
        "opMargin": 34.3,
@@ -1457,13 +1457,13 @@
        "evEbitda": 12.3,
        "divYield": 2.1,
        "payout": 31.4,
-       "change52w": null,
+       "change52w": -56.4,
        "beta": 1.81,
        "debtEquity": 252,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:44:09.638Z"
+      "asOf": "2026-12-09T09:19:44.235Z"
      },
      {
       "symbol": "NVDA",
@@ -1474,7 +1474,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3160117890000,
+       "marketCap": 3135729420000,
        "revenue": 361808003072,
        "grossMargin": null,
        "opMargin": 66.1,
@@ -1491,13 +1491,13 @@
        "evEbitda": 12.7,
        "divYield": 0.8,
        "payout": 3.5,
-       "change52w": null,
+       "change52w": -29.3,
        "beta": 2.32,
        "debtEquity": 14,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:44:39.639Z"
+      "asOf": "2026-12-09T09:20:14.235Z"
      },
      {
       "symbol": "AMD",
@@ -1508,9 +1508,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 709510060489,
+       "marketCap": 693406255913,
        "revenue": 45435998208,
-       "grossMargin": 53.9,
+       "grossMargin": null,
        "opMargin": 17.8,
        "netMargin": 16.8,
        "fcfMargin": null,
@@ -1518,20 +1518,20 @@
        "roa": 5.9,
        "revGrowth": 44.7,
        "earnGrowth": 95.3,
-       "pe": 96.4,
-       "fpe": 25.6,
-       "ps": 16.43,
-       "pb": 10.82,
-       "evEbitda": 65.8,
+       "pe": 89.5,
+       "fpe": 23.8,
+       "ps": 15.26,
+       "pb": 10.05,
+       "evEbitda": 61.1,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 89.2,
        "beta": 2.57,
        "debtEquity": 13,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:45:09.639Z"
+      "asOf": "2026-12-09T09:20:44.238Z"
      },
      {
       "symbol": "AVGO",
@@ -1542,7 +1542,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1480875456720,
+       "marketCap": 1489563506037,
        "revenue": 89103998976,
        "grossMargin": null,
        "opMargin": 48.8,
@@ -1559,13 +1559,13 @@
        "evEbitda": 29,
        "divYield": 0.8,
        "payout": 32.4,
-       "change52w": null,
+       "change52w": -24.4,
        "beta": 1.5,
        "debtEquity": 60,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:45:39.640Z"
+      "asOf": "2026-12-09T09:21:14.239Z"
      },
      {
       "symbol": "MU",
@@ -1576,9 +1576,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 769621656331,
+       "marketCap": 754901580990,
        "revenue": 133188001792,
-       "grossMargin": 86.8,
+       "grossMargin": null,
        "opMargin": 74.6,
        "netMargin": 63.8,
        "fcfMargin": null,
@@ -1586,20 +1586,20 @@
        "roa": 44.6,
        "revGrowth": 379.3,
        "earnGrowth": 1077.8,
-       "pe": 9.8,
-       "fpe": 3.6,
-       "ps": 6.2,
-       "pb": 5.94,
-       "evEbitda": 7.2,
+       "pe": 9.1,
+       "fpe": 3.3,
+       "ps": 5.67,
+       "pb": 5.44,
+       "evEbitda": 6.6,
        "divYield": 0.1,
        "payout": 0.7,
-       "change52w": null,
+       "change52w": 152.2,
        "beta": 2.46,
        "debtEquity": 4,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:46:09.641Z"
+      "asOf": "2026-12-09T09:21:44.240Z"
      },
      {
       "symbol": "VRT",
@@ -1610,7 +1610,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 67297009778,
+       "marketCap": 68868060146,
        "revenue": 13116600320,
        "grossMargin": null,
        "opMargin": 21.1,
@@ -1627,13 +1627,13 @@
        "evEbitda": 21,
        "divYield": 0.2,
        "payout": 4.7,
-       "change52w": null,
+       "change52w": -1.6,
        "beta": 2.16,
        "debtEquity": 61,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:46:39.996Z"
+      "asOf": "2026-12-09T09:22:15.333Z"
      },
      {
       "symbol": "ETN",
@@ -1644,7 +1644,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 127509581115,
+       "marketCap": 127824265726,
        "revenue": 31984001024,
        "grossMargin": null,
        "opMargin": 17.7,
@@ -1661,13 +1661,13 @@
        "evEbitda": 20.9,
        "divYield": 1.3,
        "payout": 43.4,
-       "change52w": null,
+       "change52w": -6.9,
        "beta": 1.17,
        "debtEquity": 100,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:47:10.395Z"
+      "asOf": "2026-12-09T09:22:46.385Z"
      },
      {
       "symbol": "CEG",
@@ -1678,9 +1678,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 85521736427,
+       "marketCap": 84428233980,
        "revenue": 34250000384,
-       "grossMargin": 33.1,
+       "grossMargin": null,
        "opMargin": 17.9,
        "netMargin": 12.8,
        "fcfMargin": null,
@@ -1688,20 +1688,20 @@
        "roa": 4.9,
        "revGrowth": 45.4,
        "earnGrowth": 97.3,
-       "pe": 19.9,
-       "fpe": 18.5,
-       "ps": 2.55,
-       "pb": 2.67,
-       "evEbitda": 11.6,
+       "pe": 19.3,
+       "fpe": 17.9,
+       "ps": 2.47,
+       "pb": 2.58,
+       "evEbitda": 11.5,
        "divYield": 0.7,
        "payout": 13.4,
-       "change52w": null,
+       "change52w": -33.7,
        "beta": 1.15,
        "debtEquity": 71,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:47:40.751Z"
+      "asOf": "2026-12-09T09:23:17.426Z"
      },
      {
       "symbol": "VST",
@@ -1712,7 +1712,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 43853190384,
+       "marketCap": 44477674225,
        "revenue": 20587999232,
        "grossMargin": 49.4,
        "opMargin": 23,
@@ -1729,13 +1729,13 @@
        "evEbitda": 8.3,
        "divYield": 0.7,
        "payout": 12.4,
-       "change52w": null,
+       "change52w": -20.7,
        "beta": 1.4,
        "debtEquity": 337,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:48:11.115Z"
+      "asOf": "2026-12-09T09:23:48.458Z"
      },
      {
       "symbol": "PLTR",
@@ -1746,7 +1746,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 427830371483,
+       "marketCap": 444359524155,
        "revenue": 7288260096,
        "grossMargin": null,
        "opMargin": 45.6,
@@ -1763,13 +1763,13 @@
        "evEbitda": 124.5,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -1.9,
        "beta": 1.64,
        "debtEquity": 2,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:48:41.459Z"
+      "asOf": "2026-12-09T09:24:19.235Z"
      },
      {
       "symbol": "NOW",
@@ -1780,7 +1780,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 86655690330,
+       "marketCap": 89437307890,
        "revenue": 15431000064,
        "grossMargin": null,
        "opMargin": 12.8,
@@ -1797,13 +1797,13 @@
        "evEbitda": 28,
        "divYield": 1.5,
        "payout": 0,
-       "change52w": null,
+       "change52w": -49.5,
        "beta": 1.02,
        "debtEquity": 64,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:49:11.795Z"
+      "asOf": "2026-12-09T09:24:50.283Z"
      },
      {
       "symbol": "CRM",
@@ -1814,7 +1814,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 143447167960,
+       "marketCap": 145970480000,
        "revenue": 45309001728,
        "grossMargin": null,
        "opMargin": 21.5,
@@ -1831,13 +1831,13 @@
        "evEbitda": 13.6,
        "divYield": 1,
        "payout": 15.5,
-       "change52w": null,
+       "change52w": -30.6,
        "beta": 1.27,
        "debtEquity": 103,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:49:42.145Z"
+      "asOf": "2026-12-09T09:25:21.312Z"
      },
      {
       "symbol": "SNOW",
@@ -1848,7 +1848,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 100637185999,
+       "marketCap": 106247335999,
        "revenue": 5957112832,
        "grossMargin": 67,
        "opMargin": -19,
@@ -1865,13 +1865,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": 37.7,
        "beta": 1.32,
        "debtEquity": 486,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:50:12.512Z"
+      "asOf": "2026-12-09T09:25:52.399Z"
      }
     ],
     "coverage": {
@@ -1949,7 +1949,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T10:59:48.933Z",
+    "asOf": "2026-12-09T09:35:41.197Z",
     "companies": [
      {
       "symbol": "KO",
@@ -1960,7 +1960,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 414445270953,
+       "marketCap": 417499634517,
        "revenue": 51053998080,
        "grossMargin": 63.2,
        "opMargin": 32.2,
@@ -1977,13 +1977,13 @@
        "evEbitda": 25.2,
        "divYield": 2.2,
        "payout": 62,
-       "change52w": null,
+       "change52w": 38.2,
        "beta": 0.26,
        "debtEquity": 107,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:50:42.861Z"
+      "asOf": "2026-12-09T09:26:23.443Z"
      },
      {
       "symbol": "PEP",
@@ -1994,7 +1994,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 187581297686,
+       "marketCap": 186831817340,
        "revenue": 98241003520,
        "grossMargin": null,
        "opMargin": 16,
@@ -2011,13 +2011,13 @@
        "evEbitda": 11.9,
        "divYield": 4.3,
        "payout": 73,
-       "change52w": null,
+       "change52w": -8.4,
        "beta": 0.31,
        "debtEquity": 231,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:51:13.210Z"
+      "asOf": "2026-12-09T09:26:54.468Z"
      },
      {
       "symbol": "KDP",
@@ -2028,9 +2028,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 49652450291,
+       "marketCap": 49381203438,
        "revenue": 23128000512,
-       "grossMargin": 48,
+       "grossMargin": null,
        "opMargin": 18.3,
        "netMargin": 7.1,
        "fcfMargin": null,
@@ -2038,20 +2038,20 @@
        "roa": 3.7,
        "revGrowth": 70.6,
        "earnGrowth": 33.2,
-       "pe": 31.7,
-       "fpe": 13.9,
-       "ps": 2.17,
-       "pb": 1.88,
-       "evEbitda": 16.3,
-       "divYield": 2.6,
+       "pe": 31.4,
+       "fpe": 13.7,
+       "ps": 2.14,
+       "pb": 1.85,
+       "evEbitda": 16.2,
+       "divYield": 2.7,
        "payout": 82.9,
-       "change52w": null,
+       "change52w": 17.1,
        "beta": 0.37,
        "debtEquity": 95,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:51:43.568Z"
+      "asOf": "2026-12-09T09:27:25.498Z"
      },
      {
       "symbol": "MNST",
@@ -2062,9 +2062,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 88459963755,
+       "marketCap": 85954348495,
        "revenue": 9584870400,
-       "grossMargin": 54.7,
+       "grossMargin": null,
        "opMargin": 29.8,
        "netMargin": 22.7,
        "fcfMargin": null,
@@ -2072,20 +2072,20 @@
        "roa": 16.6,
        "revGrowth": 16.7,
        "earnGrowth": 8.4,
-       "pe": 41,
-       "fpe": 34.7,
-       "ps": 9.22,
-       "pb": 8.98,
-       "evEbitda": 28.5,
+       "pe": 39.9,
+       "fpe": 33.8,
+       "ps": 8.97,
+       "pb": 8.73,
+       "evEbitda": 27.6,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 18.9,
        "beta": 0.55,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:52:13.951Z"
+      "asOf": "2026-12-09T09:27:56.551Z"
      },
      {
       "symbol": "PG",
@@ -2096,7 +2096,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 409714526188,
+       "marketCap": 410433043598,
        "revenue": 87921999872,
        "grossMargin": 49.8,
        "opMargin": 24.9,
@@ -2113,13 +2113,13 @@
        "evEbitda": 17.2,
        "divYield": 2.5,
        "payout": 64.6,
-       "change52w": null,
+       "change52w": 26.6,
        "beta": 0.33,
        "debtEquity": 70,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:52:44.306Z"
+      "asOf": "2026-12-09T09:28:27.582Z"
      },
      {
       "symbol": "CL",
@@ -2130,7 +2130,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 78450705427,
+       "marketCap": 78736879197,
        "revenue": 21284999168,
        "grossMargin": null,
        "opMargin": 20.7,
@@ -2147,13 +2147,13 @@
        "evEbitda": 16.8,
        "divYield": 2.1,
        "payout": 81.7,
-       "change52w": null,
+       "change52w": 27.4,
        "beta": 0.29,
        "debtEquity": 1206,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:53:14.642Z"
+      "asOf": "2026-12-09T09:28:58.642Z"
      },
      {
       "symbol": "KMB",
@@ -2164,7 +2164,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 67136079351,
+       "marketCap": 66405805727,
        "revenue": 16565999616,
        "grossMargin": null,
        "opMargin": 17.3,
@@ -2181,13 +2181,13 @@
        "evEbitda": 11.7,
        "divYield": 4.7,
        "payout": 97.3,
-       "change52w": null,
+       "change52w": 4.9,
        "beta": 0.27,
        "debtEquity": 212,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:53:45.017Z"
+      "asOf": "2026-12-09T09:29:29.683Z"
      },
      {
       "symbol": "CLX",
@@ -2198,7 +2198,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 13770824503,
+       "marketCap": 13736903232,
        "revenue": 7196000256,
        "grossMargin": null,
        "opMargin": 14.3,
@@ -2211,17 +2211,17 @@
        "pe": 21,
        "fpe": 18.4,
        "ps": 1.91,
-       "pb": 114.28,
+       "pb": 114,
        "evEbitda": 14.9,
        "divYield": 4.4,
        "payout": 89.4,
-       "change52w": null,
+       "change52w": 10.6,
        "beta": 0.48,
        "debtEquity": 4623,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:54:15.371Z"
+      "asOf": "2026-12-09T09:30:00.882Z"
      },
      {
       "symbol": "CHD",
@@ -2232,7 +2232,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 26808520466,
+       "marketCap": 26631496427,
        "revenue": 6245600256,
        "grossMargin": null,
        "opMargin": 18.6,
@@ -2249,13 +2249,13 @@
        "evEbitda": 20.7,
        "divYield": 1.1,
        "payout": 37.4,
-       "change52w": null,
+       "change52w": 35.4,
        "beta": 0.43,
        "debtEquity": 53,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:54:45.753Z"
+      "asOf": "2026-12-09T09:30:32.238Z"
      },
      {
       "symbol": "MDLZ",
@@ -2266,7 +2266,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 84051668365,
+       "marketCap": 84823832308,
        "revenue": 39898001408,
        "grossMargin": null,
        "opMargin": 14.6,
@@ -2283,13 +2283,13 @@
        "evEbitda": 14.5,
        "divYield": 3.1,
        "payout": 63.7,
-       "change52w": null,
+       "change52w": 24.3,
        "beta": 0.34,
        "debtEquity": 84,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:55:16.107Z"
+      "asOf": "2026-12-09T09:31:03.360Z"
      },
      {
       "symbol": "GIS",
@@ -2300,7 +2300,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 17751613180,
+       "marketCap": 17494963351,
        "revenue": 18296600576,
        "grossMargin": null,
        "opMargin": 15.6,
@@ -2315,15 +2315,15 @@
        "ps": 0.97,
        "pb": 2.38,
        "evEbitda": 9.1,
-       "divYield": 7.3,
+       "divYield": 7.5,
        "payout": 59.4,
-       "change52w": null,
+       "change52w": -28.4,
        "beta": -0.01,
        "debtEquity": 182,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:55:46.455Z"
+      "asOf": "2026-12-09T09:31:34.403Z"
      },
      {
       "symbol": "HSY",
@@ -2334,7 +2334,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 36610587660,
+       "marketCap": 36891960204,
        "revenue": 12258003968,
        "grossMargin": null,
        "opMargin": 21.2,
@@ -2351,13 +2351,13 @@
        "evEbitda": 13.2,
        "divYield": 3.2,
        "payout": 64.8,
-       "change52w": null,
+       "change52w": 1.9,
        "beta": 0.04,
        "debtEquity": 111,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:56:16.796Z"
+      "asOf": "2026-12-09T09:32:05.446Z"
      },
      {
       "symbol": "KHC",
@@ -2368,7 +2368,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 30400727333,
+       "marketCap": 29998225491,
        "revenue": 24778000384,
        "grossMargin": null,
        "opMargin": 17.7,
@@ -2383,15 +2383,15 @@
        "ps": 1.23,
        "pb": 0.85,
        "evEbitda": 8.6,
-       "divYield": 6.2,
+       "divYield": 6.3,
        "payout": 73.1,
-       "change52w": null,
+       "change52w": 4.1,
        "beta": 0.09,
        "debtEquity": 50,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:56:47.149Z"
+      "asOf": "2026-12-09T09:32:36.462Z"
      },
      {
       "symbol": "PM",
@@ -2402,7 +2402,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 294492394543,
+       "marketCap": 293978038185,
        "revenue": 43137998848,
        "grossMargin": 68.7,
        "opMargin": 41.9,
@@ -2419,13 +2419,13 @@
        "evEbitda": 16.9,
        "divYield": 3.4,
        "payout": 87.7,
-       "change52w": null,
+       "change52w": 25.9,
        "beta": 0.39,
        "debtEquity": -8,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:57:17.501Z"
+      "asOf": "2026-12-09T09:33:07.509Z"
      },
      {
       "symbol": "MO",
@@ -2436,7 +2436,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 131777472406,
+       "marketCap": 131328344439,
        "revenue": 20633999360,
        "grossMargin": null,
        "opMargin": 61.2,
@@ -2453,13 +2453,13 @@
        "evEbitda": 11.9,
        "divYield": 5.6,
        "payout": 88.4,
-       "change52w": null,
+       "change52w": 34.5,
        "beta": 0.47,
        "debtEquity": -11,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:57:47.854Z"
+      "asOf": "2026-12-09T09:33:38.520Z"
      },
      {
       "symbol": "WMT",
@@ -2470,7 +2470,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 995510035576,
+       "marketCap": 1000181932816,
        "revenue": 745178988544,
        "grossMargin": null,
        "opMargin": 4.1,
@@ -2487,13 +2487,13 @@
        "evEbitda": 23.4,
        "divYield": 0.8,
        "payout": 37.3,
-       "change52w": null,
+       "change52w": 11.6,
        "beta": 0.51,
        "debtEquity": 77,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:58:18.223Z"
+      "asOf": "2026-12-09T09:34:09.545Z"
      },
      {
       "symbol": "COST",
@@ -2504,7 +2504,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 485993242066,
+       "marketCap": 481176430473,
        "revenue": 303154003968,
        "grossMargin": null,
        "opMargin": 3.8,
@@ -2519,15 +2519,15 @@
        "ps": 1.6,
        "pb": 13.58,
        "evEbitda": 33.5,
-       "divYield": 10.9,
+       "divYield": 11.1,
        "payout": 26.7,
-       "change52w": null,
+       "change52w": 21.4,
        "beta": 0.82,
        "debtEquity": 28,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:58:48.568Z"
+      "asOf": "2026-12-09T09:34:40.126Z"
      },
      {
       "symbol": "KR",
@@ -2538,7 +2538,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 40996559999,
+       "marketCap": 40524330000,
        "revenue": 150340993024,
        "grossMargin": null,
        "opMargin": 4.9,
@@ -2555,13 +2555,13 @@
        "evEbitda": 6.1,
        "divYield": 2.2,
        "payout": 77.8,
-       "change52w": null,
+       "change52w": 13.5,
        "beta": 0.35,
        "debtEquity": 450,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:59:18.934Z"
+      "asOf": "2026-12-09T09:35:11.197Z"
      }
     ],
     "coverage": {
@@ -2632,7 +2632,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:04:22.124Z",
+    "asOf": "2026-12-09T09:40:20.229Z",
     "companies": [
      {
       "symbol": "LLY",
@@ -2643,7 +2643,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1272464942214,
+       "marketCap": 1268509977269,
        "revenue": 86461997056,
        "grossMargin": 83.9,
        "opMargin": 51.3,
@@ -2660,13 +2660,13 @@
        "evEbitda": 28.2,
        "divYield": 0.5,
        "payout": 21.7,
-       "change52w": null,
+       "change52w": 37.8,
        "beta": 0.4,
        "debtEquity": 123,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T10:59:49.304Z"
+      "asOf": "2026-12-09T09:35:41.773Z"
      },
      {
       "symbol": "NVO",
@@ -2677,7 +2677,7 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 180214558410,
+       "marketCap": 179465683443,
        "revenue": 48526056279,
        "grossMargin": null,
        "opMargin": 50.8,
@@ -2694,13 +2694,13 @@
        "evEbitda": 1.5,
        "divYield": 2.8,
        "payout": 45.4,
-       "change52w": null,
+       "change52w": -16.9,
        "beta": 0.35,
        "debtEquity": 62,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:00:19.656Z"
+      "asOf": "2026-12-09T09:36:12.870Z"
      },
      {
       "symbol": "AMGN",
@@ -2711,7 +2711,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 260319069086,
+       "marketCap": 260243336068,
        "revenue": 38903001088,
        "grossMargin": null,
        "opMargin": 34.1,
@@ -2728,13 +2728,13 @@
        "evEbitda": 17.1,
        "divYield": 2.1,
        "payout": 57.6,
-       "change52w": null,
+       "change52w": 52.6,
        "beta": 0.42,
        "debtEquity": 376,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:00:50.021Z"
+      "asOf": "2026-12-09T09:36:43.928Z"
      },
      {
       "symbol": "PFE",
@@ -2745,7 +2745,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 164839769958,
+       "marketCap": 163756797749,
        "revenue": 63623999488,
        "grossMargin": null,
        "opMargin": 29.1,
@@ -2762,13 +2762,13 @@
        "evEbitda": 8.6,
        "divYield": 6,
        "payout": 245.7,
-       "change52w": null,
+       "change52w": 11.4,
        "beta": 0.31,
        "debtEquity": 71,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:01:20.376Z"
+      "asOf": "2026-12-09T09:37:14.990Z"
      },
      {
       "symbol": "AZN",
@@ -2779,7 +2779,7 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 293590031323,
+       "marketCap": 291821977251,
        "revenue": 62384001024,
        "grossMargin": 81.8,
        "opMargin": 25.8,
@@ -2796,13 +2796,13 @@
        "evEbitda": 15,
        "divYield": 2.3,
        "payout": 45.4,
-       "change52w": null,
+       "change52w": 2.8,
        "beta": 0.16,
        "debtEquity": 66,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:01:50.724Z"
+      "asOf": "2026-12-09T09:37:46.026Z"
      },
      {
       "symbol": "VKTX",
@@ -2813,7 +2813,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 4084535586,
+       "marketCap": 3941710861,
        "revenue": 0,
        "grossMargin": null,
        "opMargin": 0,
@@ -2830,13 +2830,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": -17.6,
        "beta": 0.7,
        "debtEquity": 43,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:02:21.063Z"
+      "asOf": "2026-12-09T09:38:17.079Z"
      },
      {
       "symbol": "GPCR",
@@ -2847,7 +2847,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1343035059,
+       "marketCap": 1325137471,
        "revenue": 0,
        "grossMargin": null,
        "opMargin": 0,
@@ -2864,13 +2864,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": -73.2,
        "beta": -1.03,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:02:51.410Z"
+      "asOf": "2026-12-09T09:38:48.114Z"
      },
      {
       "symbol": "ALT",
@@ -2881,7 +2881,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 302586596,
+       "marketCap": 275344073,
        "revenue": 26000,
        "grossMargin": null,
        "opMargin": -436842.3,
@@ -2898,13 +2898,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -73.9,
        "beta": 0.23,
        "debtEquity": 8,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:03:21.775Z"
+      "asOf": "2026-12-09T09:39:19.177Z"
      },
      {
       "symbol": "HIMS",
@@ -2915,7 +2915,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3396635994,
+       "marketCap": 3338032889,
        "revenue": 2869509120,
        "grossMargin": 57.2,
        "opMargin": -6.4,
@@ -2932,13 +2932,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -62.4,
        "beta": 2.64,
        "debtEquity": 439,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:03:52.124Z"
+      "asOf": "2026-12-09T09:39:50.229Z"
      }
     ],
     "coverage": {
@@ -2998,7 +2998,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:10:26.382Z",
+    "asOf": "2026-12-09T09:46:33.300Z",
     "companies": [
      {
       "symbol": "PANW",
@@ -3009,9 +3009,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 373669948210,
+       "marketCap": 386781301790,
        "revenue": 12451000320,
-       "grossMargin": 68,
+       "grossMargin": null,
        "opMargin": 4.9,
        "netMargin": 3.7,
        "fcfMargin": null,
@@ -3019,20 +3019,20 @@
        "roa": 1.1,
        "revGrowth": 39.2,
        "earnGrowth": 44.3,
-       "pe": 818.6,
-       "fpe": 94.8,
-       "ps": 30.77,
-       "pb": 13.33,
-       "evEbitda": 235.5,
+       "pe": 798.5,
+       "fpe": 95.7,
+       "ps": 31.06,
+       "pb": 13.46,
+       "evEbitda": 237.8,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 144.1,
        "beta": 0.93,
        "debtEquity": 9,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:04:22.471Z"
+      "asOf": "2026-12-09T09:40:21.285Z"
      },
      {
       "symbol": "CRWD",
@@ -3043,7 +3043,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 252980528009,
+       "marketCap": 265100353402,
        "revenue": 5745319936,
        "grossMargin": null,
        "opMargin": -1.3,
@@ -3060,13 +3060,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 98,
        "beta": 1.17,
        "debtEquity": 14,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:04:52.809Z"
+      "asOf": "2026-12-09T09:40:52.298Z"
      },
      {
       "symbol": "FTNT",
@@ -3077,9 +3077,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 123717773286,
+       "marketCap": 135598029798,
        "revenue": 7880900096,
-       "grossMargin": 79,
+       "grossMargin": null,
        "opMargin": 32.9,
        "netMargin": 29,
        "fcfMargin": null,
@@ -3087,20 +3087,20 @@
        "roa": 15.2,
        "revGrowth": 20.5,
        "earnGrowth": 34.1,
-       "pe": 58.3,
-       "fpe": 45.7,
-       "ps": 16.62,
-       "pb": 58.27,
-       "evEbitda": 46,
+       "pe": 60.3,
+       "fpe": 47.3,
+       "ps": 17.21,
+       "pb": 60.33,
+       "evEbitda": 47.7,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 126.2,
        "beta": 1.01,
        "debtEquity": 25,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:05:23.177Z"
+      "asOf": "2026-12-09T09:41:23.357Z"
      },
      {
       "symbol": "CHKP",
@@ -3111,7 +3111,7 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 18157576750,
+       "marketCap": 18527182066,
        "revenue": 2756699904,
        "grossMargin": null,
        "opMargin": 28.3,
@@ -3128,13 +3128,13 @@
        "evEbitda": 21.9,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -8.1,
        "beta": 0.38,
        "debtEquity": 75,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:05:53.531Z"
+      "asOf": "2026-12-09T09:41:54.407Z"
      },
      {
       "symbol": "ZS",
@@ -3145,7 +3145,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 44946648874,
+       "marketCap": 47164024464,
        "revenue": 3513736960,
        "grossMargin": null,
        "opMargin": -2.9,
@@ -3162,13 +3162,13 @@
        "evEbitda": 697.9,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": 18.1,
        "beta": 0.8,
        "debtEquity": 67,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:06:23.867Z"
+      "asOf": "2026-12-09T09:42:25.493Z"
      },
      {
       "symbol": "NET",
@@ -3179,7 +3179,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 129845510402,
+       "marketCap": 134755487880,
        "revenue": 2732836096,
        "grossMargin": null,
        "opMargin": -7.9,
@@ -3196,13 +3196,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": 76.1,
        "beta": 1.3,
        "debtEquity": 321,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:06:54.220Z"
+      "asOf": "2026-12-09T09:42:56.570Z"
      },
      {
       "symbol": "AKAM",
@@ -3213,7 +3213,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 15464252143,
+       "marketCap": 16387318863,
        "revenue": 4390164992,
        "grossMargin": null,
        "opMargin": 10.5,
@@ -3230,13 +3230,13 @@
        "evEbitda": 20.7,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 31.4,
        "beta": 0.65,
        "debtEquity": 184,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:07:24.590Z"
+      "asOf": "2026-12-09T09:43:27.636Z"
      },
      {
       "symbol": "OKTA",
@@ -3247,7 +3247,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 36522140324,
+       "marketCap": 39099369106,
        "revenue": 3164999936,
        "grossMargin": 79.6,
        "opMargin": 10,
@@ -3264,13 +3264,13 @@
        "evEbitda": 96.3,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 148.7,
        "beta": 0.7,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:07:54.957Z"
+      "asOf": "2026-12-09T09:43:58.710Z"
      },
      {
       "symbol": "S",
@@ -3281,7 +3281,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 11177652594,
+       "marketCap": 11684150818,
        "revenue": 1154466944,
        "grossMargin": null,
        "opMargin": -22.3,
@@ -3298,13 +3298,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": 121,
        "beta": 0.55,
        "debtEquity": 119,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:08:25.322Z"
+      "asOf": "2026-12-09T09:44:29.748Z"
      },
      {
       "symbol": "QLYS",
@@ -3315,7 +3315,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 8108060611,
+       "marketCap": 8774482060,
        "revenue": 721144000,
        "grossMargin": 83.3,
        "opMargin": 34.5,
@@ -3332,13 +3332,13 @@
        "evEbitda": 30.8,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 65.6,
        "beta": 0.56,
        "debtEquity": 8,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:08:55.681Z"
+      "asOf": "2026-12-09T09:45:00.825Z"
      },
      {
       "symbol": "TENB",
@@ -3349,7 +3349,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 5664313166,
+       "marketCap": 6013368627,
        "revenue": 1067486016,
        "grossMargin": 77.8,
        "opMargin": 5.7,
@@ -3366,13 +3366,13 @@
        "evEbitda": 110.6,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 114.6,
        "beta": 0.89,
        "debtEquity": -32,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:09:26.027Z"
+      "asOf": "2026-12-09T09:45:32.217Z"
      },
      {
       "symbol": "RPD",
@@ -3383,9 +3383,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1198005224,
+       "marketCap": 1326167110,
        "revenue": 850366016,
-       "grossMargin": 69.6,
+       "grossMargin": null,
        "opMargin": 3.1,
        "netMargin": 1.6,
        "fcfMargin": null,
@@ -3393,20 +3393,20 @@
        "roa": 1,
        "revGrowth": -2.5,
        "earnGrowth": -64.2,
-       "pe": 88.6,
-       "fpe": 10.2,
-       "ps": 1.5,
-       "pb": 5.77,
-       "evEbitda": 21.3,
+       "pe": 92.1,
+       "fpe": 10.6,
+       "ps": 1.56,
+       "pb": 6,
+       "evEbitda": 22,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 15.9,
        "beta": 0.87,
        "debtEquity": 434,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:09:56.381Z"
+      "asOf": "2026-12-09T09:46:03.300Z"
      }
     ],
     "coverage": {
@@ -3486,7 +3486,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:18:00.561Z",
+    "asOf": "2026-12-09T09:54:14.703Z",
     "companies": [
      {
       "symbol": "CEG",
@@ -3497,9 +3497,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 85521736427,
+       "marketCap": 84428233980,
        "revenue": 34250000384,
-       "grossMargin": 33.1,
+       "grossMargin": null,
        "opMargin": 17.9,
        "netMargin": 12.8,
        "fcfMargin": null,
@@ -3507,20 +3507,20 @@
        "roa": 4.9,
        "revGrowth": 45.4,
        "earnGrowth": 97.3,
-       "pe": 19.9,
-       "fpe": 18.5,
-       "ps": 2.55,
-       "pb": 2.67,
-       "evEbitda": 11.6,
+       "pe": 19.3,
+       "fpe": 17.9,
+       "ps": 2.47,
+       "pb": 2.58,
+       "evEbitda": 11.5,
        "divYield": 0.7,
        "payout": 13.4,
-       "change52w": null,
+       "change52w": -33.7,
        "beta": 1.15,
        "debtEquity": 71,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:10:26.383Z"
+      "asOf": "2026-12-09T09:46:33.302Z"
      },
      {
       "symbol": "VST",
@@ -3531,7 +3531,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 43853190384,
+       "marketCap": 44477674225,
        "revenue": 20587999232,
        "grossMargin": 49.4,
        "opMargin": 23,
@@ -3548,13 +3548,13 @@
        "evEbitda": 8.3,
        "divYield": 0.7,
        "payout": 12.4,
-       "change52w": null,
+       "change52w": -20.7,
        "beta": 1.4,
        "debtEquity": 337,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:10:56.383Z"
+      "asOf": "2026-12-09T09:47:03.304Z"
      },
      {
       "symbol": "NRG",
@@ -3565,9 +3565,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 20727000123,
+       "marketCap": 20386765649,
        "revenue": 34956001280,
-       "grossMargin": 23.5,
+       "grossMargin": null,
        "opMargin": 7.9,
        "netMargin": 3.6,
        "fcfMargin": null,
@@ -3575,20 +3575,20 @@
        "roa": 5.4,
        "revGrowth": 24,
        "earnGrowth": 269.1,
-       "pe": 17.4,
-       "fpe": 10.3,
-       "ps": 0.6,
-       "pb": 4.52,
-       "evEbitda": 10.8,
-       "divYield": 1.9,
+       "pe": 17,
+       "fpe": 10,
+       "ps": 0.58,
+       "pb": 4.41,
+       "evEbitda": 10.7,
+       "divYield": 2,
        "payout": 32.6,
-       "change52w": null,
+       "change52w": -42.3,
        "beta": 1.19,
        "debtEquity": 439,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:11:26.737Z"
+      "asOf": "2026-12-09T09:47:34.351Z"
      },
      {
       "symbol": "TLN",
@@ -3599,7 +3599,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 16043453471,
+       "marketCap": 15902061207,
        "revenue": 4480999936,
        "grossMargin": 45.7,
        "opMargin": 3.3,
@@ -3616,13 +3616,13 @@
        "evEbitda": 38.3,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 2,
        "beta": 1.49,
        "debtEquity": 597,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:11:57.083Z"
+      "asOf": "2026-12-09T09:48:05.404Z"
      },
      {
       "symbol": "NEE",
@@ -3633,7 +3633,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 182528543347,
+       "marketCap": 179088963524,
        "revenue": 28824999936,
        "grossMargin": null,
        "opMargin": 30,
@@ -3650,13 +3650,13 @@
        "evEbitda": 22.7,
        "divYield": 2.9,
        "payout": 43.9,
-       "change52w": null,
+       "change52w": 5.1,
        "beta": 0.59,
        "debtEquity": 153,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:12:27.433Z"
+      "asOf": "2026-12-09T09:48:36.414Z"
      },
      {
       "symbol": "DUK",
@@ -3667,7 +3667,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 102991665831,
+       "marketCap": 101884483168,
        "revenue": 33365000192,
        "grossMargin": 53.6,
        "opMargin": 27.8,
@@ -3684,13 +3684,13 @@
        "evEbitda": 11.9,
        "divYield": 3.3,
        "payout": 62.8,
-       "change52w": null,
+       "change52w": 14.6,
        "beta": 0.3,
        "debtEquity": 163,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:12:57.794Z"
+      "asOf": "2026-12-09T09:49:07.467Z"
      },
      {
       "symbol": "SO",
@@ -3701,7 +3701,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 111210213490,
+       "marketCap": 110965718673,
        "revenue": 31199000576,
        "grossMargin": null,
        "opMargin": 27.4,
@@ -3718,13 +3718,13 @@
        "evEbitda": 12.7,
        "divYield": 3.2,
        "payout": 68.5,
-       "change52w": null,
+       "change52w": 13.4,
        "beta": 0.28,
        "debtEquity": 168,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:13:28.148Z"
+      "asOf": "2026-12-09T09:49:38.491Z"
      },
      {
       "symbol": "D",
@@ -3735,7 +3735,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 60531737487,
+       "marketCap": 59625784427,
        "revenue": 19209000960,
        "grossMargin": null,
        "opMargin": 31.2,
@@ -3752,13 +3752,13 @@
        "evEbitda": 13.7,
        "divYield": 3.9,
        "payout": 88.1,
-       "change52w": null,
+       "change52w": 16.8,
        "beta": 0.57,
        "debtEquity": 162,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:13:58.527Z"
+      "asOf": "2026-12-09T09:50:09.577Z"
      },
      {
       "symbol": "GEV",
@@ -3769,7 +3769,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 193590094320,
+       "marketCap": 195741921513,
        "revenue": 44039999488,
        "grossMargin": 24.6,
        "opMargin": 8.2,
@@ -3786,13 +3786,13 @@
        "evEbitda": 38.9,
        "divYield": 0.3,
        "payout": 4.6,
-       "change52w": null,
+       "change52w": 2.3,
        "beta": 1.19,
        "debtEquity": 30,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:14:28.888Z"
+      "asOf": "2026-12-09T09:50:40.574Z"
      },
      {
       "symbol": "ETN",
@@ -3803,7 +3803,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 127509581115,
+       "marketCap": 127824265726,
        "revenue": 31984001024,
        "grossMargin": null,
        "opMargin": 17.7,
@@ -3820,13 +3820,13 @@
        "evEbitda": 20.9,
        "divYield": 1.3,
        "payout": 43.4,
-       "change52w": null,
+       "change52w": -6.9,
        "beta": 1.17,
        "debtEquity": 100,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:14:58.889Z"
+      "asOf": "2026-12-09T09:51:10.575Z"
      },
      {
       "symbol": "VRT",
@@ -3837,7 +3837,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 67297009778,
+       "marketCap": 68868060146,
        "revenue": 13116600320,
        "grossMargin": null,
        "opMargin": 21.1,
@@ -3854,13 +3854,13 @@
        "evEbitda": 21,
        "divYield": 0.2,
        "payout": 4.7,
-       "change52w": null,
+       "change52w": -1.6,
        "beta": 2.16,
        "debtEquity": 61,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:15:28.888Z"
+      "asOf": "2026-12-09T09:51:40.576Z"
      },
      {
       "symbol": "PWR",
@@ -3871,7 +3871,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 93825151420,
+       "marketCap": 93578039094,
        "revenue": 37288607744,
        "grossMargin": null,
        "opMargin": 7.1,
@@ -3888,13 +3888,13 @@
        "evEbitda": 26.5,
        "divYield": 0.1,
        "payout": 4,
-       "change52w": null,
+       "change52w": 34.4,
        "beta": 1.29,
        "debtEquity": 71,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:15:59.237Z"
+      "asOf": "2026-12-09T09:52:11.628Z"
      },
      {
       "symbol": "OKLO",
@@ -3905,30 +3905,30 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 3616763262,
+       "marketCap": 3726125434,
        "revenue": 3071000,
-       "grossMargin": 41.5,
+       "grossMargin": null,
        "opMargin": -8587.1,
        "netMargin": 0,
        "fcfMargin": null,
        "roe": -6.8,
        "roa": -6.6,
-       "revGrowth": 53.8,
+       "revGrowth": null,
        "earnGrowth": null,
        "pe": null,
        "fpe": null,
        "ps": null,
-       "pb": 1.06,
+       "pb": 1.02,
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": -81,
        "beta": 1.36,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:16:29.591Z"
+      "asOf": "2026-12-09T09:52:42.653Z"
      },
      {
       "symbol": "SMR",
@@ -3939,7 +3939,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1330241061,
+       "marketCap": 1322029697,
        "revenue": 2729000,
        "grossMargin": 47.3,
        "opMargin": 9099.5,
@@ -3954,15 +3954,15 @@
        "ps": 535.59,
        "pb": 0.72,
        "evEbitda": 1.9,
-       "divYield": 153.8,
+       "divYield": 155,
        "payout": null,
-       "change52w": null,
+       "change52w": -84.2,
        "beta": 2.52,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:16:59.968Z"
+      "asOf": "2026-12-09T09:53:13.675Z"
      },
      {
       "symbol": "CCJ",
@@ -3973,7 +3973,7 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 28322709188,
+       "marketCap": 28475146167,
        "revenue": 2440888642,
        "grossMargin": null,
        "opMargin": 12.9,
@@ -3990,13 +3990,13 @@
        "evEbitda": 36.6,
        "divYield": 1,
        "payout": 26.4,
-       "change52w": null,
+       "change52w": -30.3,
        "beta": 1.17,
        "debtEquity": 14,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:17:30.561Z"
+      "asOf": "2026-12-09T09:53:44.703Z"
      }
     ],
     "coverage": {
@@ -4051,7 +4051,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:24:35.702Z",
+    "asOf": "2026-12-09T10:00:58.642Z",
     "companies": [
      {
       "symbol": "LMT",
@@ -4062,9 +4062,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 142816306323,
+       "marketCap": 143918203076,
        "revenue": 79116001280,
-       "grossMargin": 11.8,
+       "grossMargin": null,
        "opMargin": 10.8,
        "netMargin": 8.2,
        "fcfMargin": null,
@@ -4072,20 +4072,20 @@
        "roa": 8.6,
        "revGrowth": 11.3,
        "earnGrowth": 14,
-       "pe": 22.3,
-       "fpe": 18.8,
-       "ps": 1.83,
-       "pb": 14.33,
-       "evEbitda": 16.2,
+       "pe": 21.9,
+       "fpe": 18.5,
+       "ps": 1.8,
+       "pb": 14.11,
+       "evEbitda": 16,
        "divYield": 2.3,
        "payout": 49,
-       "change52w": null,
+       "change52w": 33.1,
        "beta": 0.1,
        "debtEquity": 204,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:18:00.926Z"
+      "asOf": "2026-12-09T09:54:15.738Z"
      },
      {
       "symbol": "RTX",
@@ -4096,7 +4096,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 274152341731,
+       "marketCap": 274732601167,
        "revenue": 95986999296,
        "grossMargin": null,
        "opMargin": 13.1,
@@ -4113,13 +4113,13 @@
        "evEbitda": 18,
        "divYield": 1.4,
        "payout": 45.9,
-       "change52w": null,
+       "change52w": 16.5,
        "beta": 0.29,
        "debtEquity": 55,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:18:31.327Z"
+      "asOf": "2026-12-09T09:54:46.784Z"
      },
      {
       "symbol": "NOC",
@@ -4130,7 +4130,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 81699870814,
+       "marketCap": 81523704171,
        "revenue": 43591000064,
        "grossMargin": null,
        "opMargin": 13.3,
@@ -4147,13 +4147,13 @@
        "evEbitda": 13,
        "divYield": 1.7,
        "payout": 30.2,
-       "change52w": null,
+       "change52w": 3.3,
        "beta": -0.13,
        "debtEquity": 93,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:19:01.746Z"
+      "asOf": "2026-12-09T09:55:17.826Z"
      },
      {
       "symbol": "GD",
@@ -4164,7 +4164,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 100663733374,
+       "marketCap": 101855419931,
        "revenue": 56519999488,
        "grossMargin": 15.4,
        "opMargin": 10.4,
@@ -4181,13 +4181,13 @@
        "evEbitda": 15.6,
        "divYield": 1.7,
        "payout": 36.9,
-       "change52w": null,
+       "change52w": 10.1,
        "beta": 0.31,
        "debtEquity": 33,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:19:32.422Z"
+      "asOf": "2026-12-09T09:55:48.917Z"
      },
      {
       "symbol": "LHX",
@@ -4198,9 +4198,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 49184921759,
+       "marketCap": 48786455915,
        "revenue": 23332999168,
-       "grossMargin": 26.6,
+       "grossMargin": null,
        "opMargin": 13.3,
        "netMargin": 8.8,
        "fcfMargin": null,
@@ -4208,20 +4208,20 @@
        "roa": 4.6,
        "revGrowth": 7.1,
        "earnGrowth": 36.8,
-       "pe": 25.2,
-       "fpe": 19.8,
-       "ps": 2.16,
-       "pb": 2.48,
-       "evEbitda": 14.2,
+       "pe": 24.5,
+       "fpe": 19.3,
+       "ps": 2.1,
+       "pb": 2.42,
+       "evEbitda": 13.9,
        "divYield": 1.9,
        "payout": 46.1,
-       "change52w": null,
+       "change52w": -8.4,
        "beta": 0.46,
        "debtEquity": 52,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:20:02.775Z"
+      "asOf": "2026-12-09T09:56:19.998Z"
      },
      {
       "symbol": "BA",
@@ -4232,7 +4232,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 130746323525,
+       "marketCap": 129898394164,
        "revenue": 94913003520,
        "grossMargin": null,
        "opMargin": -0.3,
@@ -4249,13 +4249,13 @@
        "evEbitda": 78.8,
        "divYield": 5,
        "payout": 0,
-       "change52w": null,
+       "change52w": -17.5,
        "beta": 1.32,
        "debtEquity": 739,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:20:33.138Z"
+      "asOf": "2026-12-09T09:56:51.047Z"
      },
      {
       "symbol": "GE",
@@ -4266,9 +4266,9 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 343703172110,
+       "marketCap": 345873211144,
        "revenue": 52576002048,
-       "grossMargin": 28.3,
+       "grossMargin": null,
        "opMargin": 19.7,
        "netMargin": 17.3,
        "fcfMargin": null,
@@ -4276,20 +4276,20 @@
        "roa": 5.1,
        "revGrowth": 15.9,
        "earnGrowth": 6.1,
-       "pe": 38.5,
-       "fpe": 36.2,
-       "ps": 6.62,
-       "pb": 19.86,
-       "evEbitda": 30.9,
+       "pe": 38,
+       "fpe": 36,
+       "ps": 6.58,
+       "pb": 19.74,
+       "evEbitda": 30.7,
        "divYield": 0.6,
        "payout": 20.2,
-       "change52w": null,
+       "change52w": 18,
        "beta": 1.37,
        "debtEquity": 116,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:21:03.510Z"
+      "asOf": "2026-12-09T09:57:22.076Z"
      },
      {
       "symbol": "HWM",
@@ -4300,7 +4300,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 90459808265,
+       "marketCap": 91068226627,
        "revenue": 9731000320,
        "grossMargin": null,
        "opMargin": 28.1,
@@ -4317,13 +4317,13 @@
        "evEbitda": 30.9,
        "divYield": 0.2,
        "payout": 9.8,
-       "change52w": null,
+       "change52w": 19,
        "beta": 1.25,
        "debtEquity": 80,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:21:33.857Z"
+      "asOf": "2026-12-09T09:57:53.129Z"
      },
      {
       "symbol": "TDG",
@@ -4334,7 +4334,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 65173713403,
+       "marketCap": 65940156884,
        "revenue": 10556999680,
        "grossMargin": null,
        "opMargin": 46.5,
@@ -4351,13 +4351,13 @@
        "evEbitda": 18.3,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -7.3,
        "beta": 0.93,
        "debtEquity": -4,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:22:04.223Z"
+      "asOf": "2026-12-09T09:58:24.196Z"
      },
      {
       "symbol": "RKLB",
@@ -4368,7 +4368,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 36670253270,
+       "marketCap": 38453629508,
        "revenue": 881900032,
        "grossMargin": 33.6,
        "opMargin": -27.6,
@@ -4385,13 +4385,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -0.7,
        "beta": 3.16,
        "debtEquity": 2,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:22:34.585Z"
+      "asOf": "2026-12-09T09:58:55.205Z"
      },
      {
       "symbol": "ASTS",
@@ -4402,30 +4402,30 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 10775575570,
+       "marketCap": 10891786686,
        "revenue": 142880000,
-       "grossMargin": 40.2,
+       "grossMargin": null,
        "opMargin": -393.3,
-       "netMargin": 50.3,
+       "netMargin": 0,
        "fcfMargin": null,
        "roe": -43.2,
        "roa": -7.5,
        "revGrowth": 187.1,
-       "earnGrowth": 187.1,
+       "earnGrowth": null,
        "pe": null,
        "fpe": null,
-       "ps": 78.36,
-       "pb": 4.86,
+       "ps": 73.9,
+       "pb": 4.59,
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": -65.6,
        "beta": 2.94,
        "debtEquity": 190,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:23:04.987Z"
+      "asOf": "2026-12-09T09:59:26.256Z"
      },
      {
       "symbol": "KTOS",
@@ -4436,7 +4436,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 5584192247,
+       "marketCap": 5736693788,
        "revenue": 1646700032,
        "grossMargin": null,
        "opMargin": 0.8,
@@ -4453,13 +4453,13 @@
        "evEbitda": 49.2,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -60.4,
        "beta": 1.24,
        "debtEquity": 7,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:23:35.357Z"
+      "asOf": "2026-12-09T09:59:57.334Z"
      },
      {
       "symbol": "AVAV",
@@ -4470,7 +4470,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 5061233712,
+       "marketCap": 5317878257,
        "revenue": 2002658944,
        "grossMargin": null,
        "opMargin": -0.6,
@@ -4487,13 +4487,13 @@
        "evEbitda": 24.3,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -57.3,
        "beta": 1.46,
        "debtEquity": 19,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:24:05.703Z"
+      "asOf": "2026-12-09T10:00:28.641Z"
      }
     ],
     "coverage": {
@@ -4552,7 +4552,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:28:38.498Z",
+    "asOf": "2026-12-09T10:05:07.179Z",
     "companies": [
      {
       "symbol": "COIN",
@@ -4563,7 +4563,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 26092434843,
+       "marketCap": 26124206454,
        "revenue": 5441357824,
        "grossMargin": null,
        "opMargin": 0.1,
@@ -4580,13 +4580,13 @@
        "evEbitda": 89,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -64.1,
        "beta": 3.41,
        "debtEquity": 49,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:24:36.055Z"
+      "asOf": "2026-12-09T10:00:59.665Z"
      },
      {
       "symbol": "HOOD",
@@ -4597,7 +4597,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 62214938725,
+       "marketCap": 62476084798,
        "revenue": 5081999872,
        "grossMargin": null,
        "opMargin": 45.7,
@@ -4614,13 +4614,13 @@
        "evEbitda": 27.5,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -48.9,
        "beta": 2.57,
        "debtEquity": 224,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:25:06.402Z"
+      "asOf": "2026-12-09T10:01:31.221Z"
      },
      {
       "symbol": "MSTR",
@@ -4631,7 +4631,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 27701143543,
+       "marketCap": 27415915847,
        "revenue": 495083008,
        "grossMargin": null,
        "opMargin": -1100.1,
@@ -4648,13 +4648,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -65.1,
        "beta": 3.71,
        "debtEquity": 10,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:25:36.754Z"
+      "asOf": "2026-12-09T10:02:01.966Z"
      },
      {
       "symbol": "CRCL",
@@ -4665,7 +4665,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 11691124949,
+       "marketCap": 11909195087,
        "revenue": 3030567936,
        "grossMargin": null,
        "opMargin": 11.3,
@@ -4682,13 +4682,13 @@
        "evEbitda": 27.2,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -47.5,
        "beta": null,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:26:07.093Z"
+      "asOf": "2026-12-09T10:02:32.993Z"
      },
      {
       "symbol": "MARA",
@@ -4699,11 +4699,11 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1840180414,
+       "marketCap": 1836306350,
        "revenue": 716041984,
-       "grossMargin": 70.7,
+       "grossMargin": null,
        "opMargin": -335.5,
-       "netMargin": 80.3,
+       "netMargin": 0,
        "fcfMargin": null,
        "roe": -77.4,
        "roa": -20.2,
@@ -4711,18 +4711,18 @@
        "earnGrowth": 415.2,
        "pe": 3.4,
        "fpe": null,
-       "ps": 2.75,
-       "pb": 0.83,
+       "ps": 2.56,
+       "pb": 0.78,
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -60.2,
        "beta": 5.24,
        "debtEquity": 126,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:26:37.451Z"
+      "asOf": "2026-12-09T10:03:04.042Z"
      },
      {
       "symbol": "RIOT",
@@ -4733,7 +4733,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 6580726746,
+       "marketCap": 6434404999,
        "revenue": 675710976,
        "grossMargin": null,
        "opMargin": -193.9,
@@ -4750,13 +4750,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 10.1,
        "beta": 3.78,
        "debtEquity": 32,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:27:07.802Z"
+      "asOf": "2026-12-09T10:03:35.097Z"
      },
      {
       "symbol": "CLSK",
@@ -4767,30 +4767,30 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 1232211093,
+       "marketCap": 1230908545,
        "revenue": 576534016,
-       "grossMargin": 17.9,
+       "grossMargin": null,
        "opMargin": -118.6,
        "netMargin": -171.2,
        "fcfMargin": null,
        "roe": -66.7,
        "roa": -10.1,
        "revGrowth": -45.9,
-       "earnGrowth": -30.5,
+       "earnGrowth": null,
        "pe": 10.1,
        "fpe": null,
-       "ps": 2.25,
-       "pb": 1.65,
+       "ps": 2.14,
+       "pb": 1.57,
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -67.5,
        "beta": 3.72,
        "debtEquity": 520,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:27:38.147Z"
+      "asOf": "2026-12-09T10:04:06.134Z"
      },
      {
       "symbol": "IREN",
@@ -4801,7 +4801,7 @@
       "lends": false,
       "foreign": true,
       "metrics": {
-       "marketCap": 5631222445,
+       "marketCap": 5665171036,
        "revenue": 695006976,
        "grossMargin": 65.4,
        "opMargin": -72.9,
@@ -4818,13 +4818,13 @@
        "evEbitda": null,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -69.6,
        "beta": 4.43,
        "debtEquity": 200,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:28:08.499Z"
+      "asOf": "2026-12-09T10:04:37.179Z"
      }
     ],
     "coverage": {
@@ -4879,7 +4879,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:34:42.736Z",
+    "asOf": "2026-12-09T10:11:19.796Z",
     "companies": [
      {
       "symbol": "HDFCBANK.NSE",
@@ -4907,13 +4907,13 @@
        "evEbitda": null,
        "divYield": 6,
        "payout": 24,
-       "change52w": null,
+       "change52w": -12.5,
        "beta": 0.34,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:28:38.833Z"
+      "asOf": "2026-12-09T10:05:08.073Z"
      },
      {
       "symbol": "ICICIBANK.NSE",
@@ -4941,13 +4941,13 @@
        "evEbitda": null,
        "divYield": 2.9,
        "payout": 14.7,
-       "change52w": null,
+       "change52w": 21.6,
        "beta": 0.16,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:29:09.226Z"
+      "asOf": "2026-12-09T10:05:39.151Z"
      },
      {
       "symbol": "KOTAKBANK.NSE",
@@ -4958,7 +4958,7 @@
       "lends": true,
       "foreign": false,
       "metrics": {
-       "marketCap": 5166466568204,
+       "marketCap": 5161492115414,
        "revenue": 747077304320,
        "grossMargin": null,
        "opMargin": 29.6,
@@ -4975,13 +4975,13 @@
        "evEbitda": null,
        "divYield": 0.5,
        "payout": 3,
-       "change52w": null,
+       "change52w": 21.2,
        "beta": 0.24,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:29:39.591Z"
+      "asOf": "2026-12-09T10:06:10.228Z"
      },
      {
       "symbol": "AXISBANK.NSE",
@@ -5009,13 +5009,13 @@
        "evEbitda": null,
        "divYield": 0.1,
        "payout": 1,
-       "change52w": null,
+       "change52w": 11.2,
        "beta": 0.36,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:30:09.940Z"
+      "asOf": "2026-12-09T10:06:41.301Z"
      },
      {
       "symbol": "INDUSINDBK.NSE",
@@ -5035,21 +5035,21 @@
        "roe": 4.5,
        "roa": 0.5,
        "revGrowth": 63.1,
-       "earnGrowth": 0.3,
-       "pe": 23.9,
-       "fpe": 11,
-       "ps": 3.74,
-       "pb": 1.05,
+       "earnGrowth": null,
+       "pe": 25,
+       "fpe": 11.5,
+       "ps": 3.92,
+       "pb": 1.1,
        "evEbitda": null,
        "divYield": 0.6,
        "payout": 3.9,
-       "change52w": null,
+       "change52w": 16.7,
        "beta": 0.47,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:30:40.295Z"
+      "asOf": "2026-12-09T10:07:12.373Z"
      },
      {
       "symbol": "IDFCFIRSTB.NSE",
@@ -5077,13 +5077,13 @@
        "evEbitda": null,
        "divYield": 0.3,
        "payout": 7.3,
-       "change52w": null,
+       "change52w": 3.3,
        "beta": 0.55,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:31:10.645Z"
+      "asOf": "2026-12-09T10:07:43.426Z"
      },
      {
       "symbol": "SBIN.NSE",
@@ -5111,13 +5111,13 @@
        "evEbitda": null,
        "divYield": 6.2,
        "payout": 17.7,
-       "change52w": null,
+       "change52w": 17.6,
        "beta": 0.34,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:31:40.989Z"
+      "asOf": "2026-12-09T10:08:14.489Z"
      },
      {
       "symbol": "BANKBARODA.NSE",
@@ -5145,13 +5145,13 @@
        "evEbitda": null,
        "divYield": 2.9,
        "payout": 22.2,
-       "change52w": null,
+       "change52w": 3,
        "beta": 0.35,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:32:11.336Z"
+      "asOf": "2026-12-09T10:08:45.550Z"
      },
      {
       "symbol": "PNB.NSE",
@@ -5179,13 +5179,13 @@
        "evEbitda": null,
        "divYield": 2,
        "payout": 15.1,
-       "change52w": null,
+       "change52w": 30.8,
        "beta": 0.4,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:32:41.689Z"
+      "asOf": "2026-12-09T10:09:16.616Z"
      },
      {
       "symbol": "CANBK.NSE",
@@ -5207,19 +5207,19 @@
        "revGrowth": -13,
        "earnGrowth": 11,
        "pe": 5.9,
-       "fpe": 5.5,
-       "ps": 2.72,
-       "pb": 0.93,
+       "fpe": 5.6,
+       "ps": 2.75,
+       "pb": 0.94,
        "evEbitda": null,
-       "divYield": 3.2,
+       "divYield": 3.1,
        "payout": 17.1,
-       "change52w": null,
+       "change52w": -6.7,
        "beta": 0.48,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:33:12.039Z"
+      "asOf": "2026-12-09T10:09:47.667Z"
      },
      {
       "symbol": "UNIONBANK.NSE",
@@ -5240,20 +5240,20 @@
        "roa": 1.4,
        "revGrowth": 15.6,
        "earnGrowth": 30.6,
-       "pe": 7.3,
-       "fpe": 7.3,
-       "ps": 3.01,
-       "pb": 1.12,
+       "pe": 7.4,
+       "fpe": 7.4,
+       "ps": 3.07,
+       "pb": 1.14,
        "evEbitda": null,
        "divYield": 2.4,
        "payout": 17.4,
-       "change52w": null,
+       "change52w": 42.3,
        "beta": 0.8,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:33:42.385Z"
+      "asOf": "2026-12-09T10:10:18.726Z"
      },
      {
       "symbol": "AUBANK.NSE",
@@ -5281,13 +5281,13 @@
        "evEbitda": null,
        "divYield": 0.1,
        "payout": 2.4,
-       "change52w": null,
+       "change52w": -2.7,
        "beta": 0.57,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:34:12.735Z"
+      "asOf": "2026-12-09T10:10:49.795Z"
      }
     ],
     "coverage": {
@@ -5347,7 +5347,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:40:46.986Z",
+    "asOf": "2026-12-09T10:17:33.021Z",
     "companies": [
      {
       "symbol": "HAL.NSE",
@@ -5375,13 +5375,13 @@
        "evEbitda": 37.8,
        "divYield": 0.4,
        "payout": 31.4,
-       "change52w": null,
+       "change52w": 26.6,
        "beta": 0.45,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:34:43.102Z"
+      "asOf": "2026-12-09T10:11:20.841Z"
      },
      {
       "symbol": "BDL.NSE",
@@ -5409,13 +5409,13 @@
        "evEbitda": 135.1,
        "divYield": 0.1,
        "payout": 36.8,
-       "change52w": null,
+       "change52w": -19.5,
        "beta": 0.36,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:35:13.446Z"
+      "asOf": "2026-12-09T10:11:51.902Z"
      },
      {
       "symbol": "BEL.NSE",
@@ -5426,7 +5426,7 @@
       "lends": false,
       "foreign": false,
       "metrics": {
-       "marketCap": 2979465923798,
+       "marketCap": 2991526985768,
        "revenue": 302529806336,
        "grossMargin": null,
        "opMargin": 26.3,
@@ -5443,13 +5443,13 @@
        "evEbitda": 34.9,
        "divYield": 0.3,
        "payout": 28.6,
-       "change52w": null,
+       "change52w": 6.5,
        "beta": 0.32,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:35:43.785Z"
+      "asOf": "2026-12-09T10:12:22.972Z"
      },
      {
       "symbol": "BEML.NSE",
@@ -5477,13 +5477,13 @@
        "evEbitda": 60,
        "divYield": 1,
        "payout": 86.8,
-       "change52w": null,
+       "change52w": 46.3,
        "beta": 0.7,
        "debtEquity": 22,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:36:14.149Z"
+      "asOf": "2026-12-09T10:12:54.059Z"
      },
      {
       "symbol": "MAZDOCK.NSE",
@@ -5511,13 +5511,13 @@
        "evEbitda": 35.7,
        "divYield": 0.5,
        "payout": 32.1,
-       "change52w": null,
+       "change52w": -20.3,
        "beta": 0.72,
        "debtEquity": 8,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:36:44.490Z"
+      "asOf": "2026-12-09T10:13:25.090Z"
      },
      {
       "symbol": "COCHINSHIP.NSE",
@@ -5543,15 +5543,15 @@
        "ps": 5.82,
        "pb": 4.97,
        "evEbitda": 30.9,
-       "divYield": 1.1,
+       "divYield": 1,
        "payout": 37.8,
-       "change52w": null,
+       "change52w": -29.2,
        "beta": 0.66,
        "debtEquity": 39,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:37:14.854Z"
+      "asOf": "2026-12-09T10:13:56.110Z"
      },
      {
       "symbol": "GRSE.NSE",
@@ -5579,13 +5579,13 @@
        "evEbitda": 25.6,
        "divYield": 0.6,
        "payout": 27.4,
-       "change52w": null,
+       "change52w": -6,
        "beta": 0.72,
        "debtEquity": 1,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:37:45.189Z"
+      "asOf": "2026-12-09T10:14:27.151Z"
      },
      {
       "symbol": "IRFC.NSE",
@@ -5598,7 +5598,7 @@
       "metrics": {
        "marketCap": 1044827054700,
        "revenue": 75951996928,
-       "grossMargin": 24.7,
+       "grossMargin": null,
        "opMargin": 97.1,
        "netMargin": 97.1,
        "fcfMargin": null,
@@ -5606,20 +5606,20 @@
        "roa": 1.4,
        "revGrowth": 10.1,
        "earnGrowth": 10.2,
-       "pe": 14.1,
-       "fpe": 10.9,
-       "ps": 13.69,
+       "pe": 14.2,
+       "fpe": 11,
+       "ps": 13.76,
        "pb": 1.72,
        "evEbitda": 28.3,
        "divYield": 2.9,
        "payout": 37.2,
-       "change52w": null,
+       "change52w": -28.9,
        "beta": 0.32,
        "debtEquity": 715,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:38:15.537Z"
+      "asOf": "2026-12-09T10:14:58.181Z"
      },
      {
       "symbol": "RVNL.NSE",
@@ -5647,13 +5647,13 @@
        "evEbitda": 44.8,
        "divYield": 0.8,
        "payout": 38.8,
-       "change52w": null,
+       "change52w": -39.3,
        "beta": 0.85,
        "debtEquity": 43,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:38:45.898Z"
+      "asOf": "2026-12-09T10:15:29.232Z"
      },
      {
       "symbol": "IRCON.NSE",
@@ -5681,13 +5681,13 @@
        "evEbitda": 12.5,
        "divYield": 1.3,
        "payout": 36.6,
-       "change52w": null,
+       "change52w": -28,
        "beta": 0.68,
        "debtEquity": 87,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:39:16.255Z"
+      "asOf": "2026-12-09T10:16:00.373Z"
      },
      {
       "symbol": "IRCTC.NSE",
@@ -5715,13 +5715,13 @@
        "evEbitda": 19.6,
        "divYield": 0.2,
        "payout": 54.8,
-       "change52w": null,
+       "change52w": -33.7,
        "beta": 0.27,
        "debtEquity": 2,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:39:46.624Z"
+      "asOf": "2026-12-09T10:16:31.768Z"
      },
      {
       "symbol": "RAILTEL.NSE",
@@ -5734,7 +5734,7 @@
       "metrics": {
        "marketCap": 77018798911,
        "revenue": 46217199616,
-       "grossMargin": 22,
+       "grossMargin": null,
        "opMargin": 10.2,
        "netMargin": 7.3,
        "fcfMargin": null,
@@ -5742,20 +5742,20 @@
        "roa": 5.3,
        "revGrowth": 20.5,
        "earnGrowth": -9.9,
-       "pe": 22.8,
-       "fpe": 16.4,
+       "pe": 22.7,
+       "fpe": 16.3,
        "ps": 1.67,
-       "pb": 3.27,
+       "pb": 3.26,
        "evEbitda": 11.3,
-       "divYield": 1.7,
+       "divYield": 1.6,
        "payout": 30.8,
-       "change52w": null,
+       "change52w": -23.1,
        "beta": 0.76,
        "debtEquity": 3,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:40:16.986Z"
+      "asOf": "2026-12-09T10:17:03.020Z"
      }
     ],
     "coverage": {
@@ -5819,7 +5819,7 @@
     ]
    },
    "data": {
-    "asOf": "2026-12-08T11:44:49.812Z",
+    "asOf": "2026-12-09T10:21:41.327Z",
     "companies": [
      {
       "symbol": "ETERNAL.NSE",
@@ -5832,7 +5832,7 @@
       "metrics": {
        "marketCap": 3495326493606,
        "revenue": 779560026112,
-       "grossMargin": 39.5,
+       "grossMargin": null,
        "opMargin": 0.2,
        "netMargin": 0.6,
        "fcfMargin": null,
@@ -5840,20 +5840,20 @@
        "roa": 0.2,
        "revGrowth": 77.6,
        "earnGrowth": 92.3,
-       "pe": 700.8,
-       "fpe": 119,
-       "ps": 4.39,
-       "pb": 10.6,
-       "evEbitda": 244.7,
+       "pe": 759,
+       "fpe": 128.9,
+       "ps": 4.75,
+       "pb": 11.48,
+       "evEbitda": 249.9,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 42.2,
        "beta": 0.23,
        "debtEquity": 18,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:40:47.330Z"
+      "asOf": "2026-12-09T10:17:34.059Z"
      },
      {
       "symbol": "SWIGGY.NSE",
@@ -5866,7 +5866,7 @@
       "metrics": {
        "marketCap": 458212132417,
        "revenue": 269140000768,
-       "grossMargin": 54.5,
+       "grossMargin": null,
        "opMargin": -15.4,
        "netMargin": -13.3,
        "fcfMargin": null,
@@ -5876,18 +5876,18 @@
        "earnGrowth": null,
        "pe": null,
        "fpe": null,
-       "ps": 1.73,
-       "pb": 2.79,
+       "ps": 1.7,
+       "pb": 2.75,
        "evEbitda": null,
        "divYield": 0,
        "payout": null,
-       "change52w": null,
+       "change52w": -53.7,
        "beta": 0.58,
        "debtEquity": 15,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:41:17.677Z"
+      "asOf": "2026-12-09T10:18:05.128Z"
      },
      {
       "symbol": "NYKAA.NSE",
@@ -5915,13 +5915,13 @@
        "evEbitda": 142.1,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 54.2,
        "beta": 0.29,
        "debtEquity": 89,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:41:48.029Z"
+      "asOf": "2026-12-09T10:18:36.168Z"
      },
      {
       "symbol": "FIRSTCRY.NSE",
@@ -5934,28 +5934,28 @@
       "metrics": {
        "marketCap": 81030474728,
        "revenue": 90883547136,
-       "grossMargin": 35.1,
+       "grossMargin": null,
        "opMargin": -0.9,
        "netMargin": -1.1,
        "fcfMargin": null,
        "roe": -2.7,
        "roa": -0.5,
        "revGrowth": 14.1,
-       "earnGrowth": 14.1,
+       "earnGrowth": null,
        "pe": null,
-       "fpe": 52.1,
-       "ps": 0.92,
-       "pb": 1.66,
-       "evEbitda": 73.9,
+       "fpe": 50,
+       "ps": 0.88,
+       "pb": 1.6,
+       "evEbitda": 71.6,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -41.7,
        "beta": 0.37,
        "debtEquity": 33,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:42:18.392Z"
+      "asOf": "2026-12-09T10:19:07.212Z"
      },
      {
       "symbol": "PAYTM.NSE",
@@ -5983,13 +5983,13 @@
        "evEbitda": 119.6,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 35.2,
        "beta": -0.25,
        "debtEquity": 2,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:42:48.732Z"
+      "asOf": "2026-12-09T10:19:38.263Z"
      },
      {
       "symbol": "POLICYBZR.NSE",
@@ -6017,13 +6017,13 @@
        "evEbitda": 86.9,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": -36.4,
        "beta": 0.42,
        "debtEquity": 5,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:43:19.097Z"
+      "asOf": "2026-12-09T10:20:09.361Z"
      },
      {
       "symbol": "DELHIVERY.NSE",
@@ -6036,28 +6036,28 @@
       "metrics": {
        "marketCap": 348640376402,
        "revenue": 116520960000,
-       "grossMargin": 7.4,
+       "grossMargin": null,
        "opMargin": 0.1,
        "netMargin": 1.6,
        "fcfMargin": null,
        "roe": 1.9,
        "roa": 0.1,
        "revGrowth": 19.8,
-       "earnGrowth": 33.7,
-       "pe": 190,
-       "fpe": 44.2,
-       "ps": 2.96,
-       "pb": 3.52,
-       "evEbitda": 80.6,
+       "earnGrowth": null,
+       "pe": 190.6,
+       "fpe": 44.7,
+       "ps": 2.99,
+       "pb": 3.57,
+       "evEbitda": 81.6,
        "divYield": 0,
        "payout": 0,
-       "change52w": null,
+       "change52w": 15.4,
        "beta": 0.16,
        "debtEquity": 15,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:43:49.455Z"
+      "asOf": "2026-12-09T10:20:40.430Z"
      },
      {
       "symbol": "NAUKRI.NSE",
@@ -6070,7 +6070,7 @@
       "metrics": {
        "marketCap": 788883603280,
        "revenue": 34730430464,
-       "grossMargin": 58.5,
+       "grossMargin": null,
        "opMargin": 34.4,
        "netMargin": 50.8,
        "fcfMargin": null,
@@ -6078,20 +6078,20 @@
        "roa": 1.3,
        "revGrowth": 12.2,
        "earnGrowth": 51.6,
-       "pe": 44.4,
-       "fpe": 51.2,
-       "ps": 22.53,
-       "pb": 1.69,
-       "evEbitda": 62.7,
+       "pe": 44.8,
+       "fpe": 51.6,
+       "ps": 22.71,
+       "pb": 1.71,
+       "evEbitda": 63.2,
        "divYield": 0.5,
        "payout": 30.9,
-       "change52w": null,
+       "change52w": -3.3,
        "beta": 0.31,
        "debtEquity": 0,
        "rule40": null
       },
       "stale": false,
-      "asOf": "2026-12-08T11:44:19.812Z"
+      "asOf": "2026-12-09T10:21:11.326Z"
      }
     ],
     "coverage": {
