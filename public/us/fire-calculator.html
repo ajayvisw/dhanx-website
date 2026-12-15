@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIRE Calculator: Find the Year Work Becomes Optional | Dhan-X</title>
+<meta name="description" content="Free FIRE calculator in US dollars. Find the portfolio you need to retire early and the age you could get there. No account needed.">
+<!-- Paid-search landing page (Google Ads, US). Kept out of the index and the
+     sitemap on purpose: /calculators/financial-independence is the page meant
+     to rank, and this one exists for ads. -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://dhan-x.com/us/fire-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/us/lp.css?v=1">
+<!-- Google tag (gtag.js) -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5T7KS3ST');</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-F8YY70JNNB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-F8YY70JNNB');
+</script>
+</head>
+<body data-lp="fire_calculator_lp"><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5T7KS3ST" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><img src="/images/dhanx-logo-nav.png" alt="Dhan-X"></a>
+    <a class="btn small" data-cta href="https://app.dhan-x.com/signup.html">Sign up</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>FIRE calculator: find the year work becomes optional</h1>
+    <p class="lead">Enter your numbers in US dollars. See the portfolio you need to retire early and the age you could get there. Free, and no account needed.</p>
+    <div class="badges">
+      <span class="badge"><b>Free</b> calculator</span>
+      <span class="badge"><b>No account</b> needed</span>
+      <span class="badge">Results in <b>today's dollars</b></span>
+    </div>
+
+    <div class="calc">
+      <form class="panel" id="fire-form" novalidate>
+        <h2>Your numbers</h2>
+        <p class="hint">The numbers below are an example. Replace them with your own.</p>
+        <label for="age">Your age</label>
+        <div class="field"><input id="age" type="number" inputmode="numeric" min="16" max="90" value="32"><span class="u">years</span></div>
+        <label for="saved">Invested so far</label>
+        <div class="field pre"><span class="p">$</span><input id="saved" type="number" inputmode="numeric" min="0" step="1000" value="85000"></div>
+        <label for="saving">How much you invest each year</label>
+        <div class="field pre"><span class="p">$</span><input id="saving" type="number" inputmode="numeric" min="0" step="1000" value="24000"></div>
+        <label for="spend">Yearly spending once you stop working</label>
+        <div class="field pre"><span class="p">$</span><input id="spend" type="number" inputmode="numeric" min="0" step="1000" value="60000"></div>
+        <p class="hint">In today's dollars.</p>
+        <label for="ret">Expected return after inflation</label>
+        <div class="field"><input id="ret" type="number" inputmode="decimal" min="0" max="15" step="0.5" value="5"><span class="u">% a year</span></div>
+        <label for="swr">Withdrawal rate</label>
+        <div class="field"><input id="swr" type="number" inputmode="decimal" min="1" max="10" step="0.25" value="4"><span class="u">%</span></div>
+        <p class="hint">4% is the common rule of thumb. Lower is more cautious.</p>
+        <button class="btn" type="submit">Calculate my FIRE number</button>
+      </form>
+
+      <div class="panel result" aria-live="polite">
+        <h2>Your result</h2>
+        <div id="placeholder" class="placeholder" style="margin-top:10px">Enter your numbers to see your result.</div>
+        <div id="out" hidden>
+          <div class="stat" style="margin-top:12px"><div class="k">Your FIRE number</div><div class="v" id="r-target">&nbsp;</div></div>
+          <div class="stat"><div class="k">Age you could reach it</div><div class="v sm" id="r-age">&nbsp;</div></div>
+          <p class="msg" id="r-msg"></p>
+          <div class="save">
+            <p><b>Turn this number into a plan.</b> Save it, add life events like college or a house, and track your real portfolio against it.</p>
+            <a class="btn" data-cta href="https://app.dhan-x.com/signup.html">Save my plan, try Pro free</a>
+            <p class="note">30 days of Dhan-X Pro free. No card needed to start.</p>
+          </div>
+        </div>
+        <p class="fine">A simple estimate from the numbers you enter. It assumes a steady return, which real markets do not deliver. It is not investment advice.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>How the FIRE number works</h2>
+    <p class="sub">FIRE stands for financial independence, retire early. It is the point where your investments can pay for your life and work becomes optional.</p>
+    <div class="cards">
+      <div class="card"><h3>Your FIRE number</h3><p>Yearly spending divided by your withdrawal rate. At 4%, spending $60,000 a year needs a $1,500,000 portfolio.</p></div>
+      <div class="card"><h3>The withdrawal rate matters most</h3><p>At 3% instead of 4%, the same $60,000 a year needs $2,000,000. That one point can add years of work.</p></div>
+      <div class="card"><h3>Real returns, not headlines</h3><p>Using returns after inflation keeps every number in today's dollars, so the target means what it says.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Go beyond a single number</h2>
+    <p class="sub">A rule of thumb ignores real life. The full Dhan-X FIRE calculator shows a year-by-year projection and handles inflation, one-off costs like college or a home, Social Security and lower spending later in life.</p>
+    <div class="cta-row">
+      <a class="btn" data-cta href="https://app.dhan-x.com/signup.html">Save my plan, try Pro free</a>
+      <a class="btn ghost" data-cta data-event="fire_calc_opened" href="https://app.dhan-x.com/fi-calculator.html">Open the full calculator</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Track your progress toward FIRE</h2>
+    <p class="sub">Your FIRE number only helps if you can see how close you are. With Dhan-X Pro you can:</p>
+    <div class="cards">
+      <div class="card"><h3>See your real net worth</h3><p>Connect your US brokerage accounts with read-only access and add property, loans and other assets.</p></div>
+      <div class="card"><h3>Measure real returns</h3><p>See what your portfolio actually earned, measured with XIRR, and compare it with the return your plan assumes.</p></div>
+      <div class="card"><h3>Save and revisit your plan</h3><p>Keep your FIRE plan and update it as your income, savings and goals change.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <p class="sub">Quick answers about the calculator.</p>
+    <details open><summary>Do I need an account to use it?</summary><p>No. The calculator on this page and the full calculator both work without an account. Create one only if you want to save your plan and track your portfolio.</p></details>
+    <details><summary>What is the 4% rule?</summary><p>A rule of thumb that you can withdraw about 4% of your portfolio in the first year of retirement and raise it with inflation after that. It is a starting point, not a guarantee, and many people planning a long early retirement use 3% to 3.5%.</p></details>
+    <details><summary>What return should I enter?</summary><p>A yearly return after inflation. A lower number is more cautious. Try a few values to see how much the answer moves.</p></details>
+    <details><summary>What does Dhan-X Pro cost?</summary><p>It is free for 30 days with no card needed, then $9.99 a month or $99 a year. The calculators stay free for everyone.</p></details>
+    <details><summary>Is my data safe?</summary><p>The calculator on this page runs in your browser and sends nothing anywhere. In your account, data is encrypted at rest with AES-256, and Dhan-X never stores your brokerage passwords.</p></details>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <h2>Turn your FIRE number into a plan</h2>
+    <p>Try Dhan-X Pro free for 30 days. No card needed to start.</p>
+    <a class="btn" data-cta href="https://app.dhan-x.com/signup.html">Start free</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Dhan-X is not registered with the SEC, SEBI or any other regulator, and does not provide investment advice. This calculator is for education and planning only. It uses the numbers you enter and simple assumptions, and it is not a prediction.</p>
+    <p><a href="https://app.dhan-x.com/privacy.html">Privacy</a> &middot; <a href="https://app.dhan-x.com/terms-of-service.html">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a></p>
+    <p>&copy; 2026 Dhan-X, a product of 2UNDER2 VENTURES LLC.</p>
+  </div>
+</footer>
+
+<script src="/us/lp.js?v=1"></script>
+<script>
+/* The calculator. Everything runs in the browser: nothing the visitor types
+ * is sent anywhere, including to analytics. GTM gets one 'fire_calc_used'
+ * event per page view, with no numbers in it. */
+(function () {
+  var form = document.getElementById('fire-form');
+  var MAX_YEARS = 70;
+  var used = false;
+  var money = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+  var num = function (id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : NaN; };
+
+  /* Annual steps: the portfolio grows at the real return, then this year's
+   * saving is added. Returns whole years until it reaches the target, 0 if
+   * it already has, or null if it does not within MAX_YEARS. */
+  function yearsToTarget(saved, saving, r, target) {
+    var p = saved;
+    if (p >= target) return 0;
+    for (var y = 1; y <= MAX_YEARS; y++) {
+      p = p * (1 + r) + saving;
+      if (p >= target) return y;
+    }
+    return null;
+  }
+
+  /* silent: draw the result without counting it as a use. The page opens
+   * with the example worked out, so the visitor sees an answer at once. */
+  function run(e, silent) {
+    if (e) e.preventDefault();
+    var age = num('age'), saved = num('saved'), saving = num('saving'),
+        spend = num('spend'), ret = num('ret'), swr = num('swr');
+    var msg = document.getElementById('r-msg');
+    document.getElementById('placeholder').hidden = true;
+    document.getElementById('out').hidden = false;
+
+    if ([age, saved, saving, spend, ret, swr].some(isNaN) || swr <= 0 || spend <= 0 || saved < 0 || saving < 0) {
+      document.getElementById('r-target').textContent = '—';
+      document.getElementById('r-age').textContent = '—';
+      msg.textContent = 'Please fill in every field with a positive number.';
+      return;
+    }
+
+    var target = spend / (swr / 100);
+    var years = yearsToTarget(saved, saving, ret / 100, target);
+    document.getElementById('r-target').textContent = money(target);
+
+    if (years === 0) {
+      document.getElementById('r-age').textContent = 'Now';
+      msg.textContent = 'At these numbers your portfolio already covers your spending.';
+    } else if (years === null) {
+      document.getElementById('r-age').textContent = 'Not within ' + MAX_YEARS + ' years';
+      msg.textContent = 'Try saving more each year, spending a little less, or checking your return.';
+    } else {
+      var year = new Date().getFullYear() + years;
+      document.getElementById('r-age').textContent = Math.round(age + years) + ' (in ' + year + ')';
+      msg.textContent = 'That is ' + years + (years === 1 ? ' year' : ' years') +
+        ' away, in today’s dollars. You have ' + Math.min(100, Math.round(saved / target * 100)) + '% of it today.';
+    }
+
+    if (!used && !silent) {
+      used = true;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'fire_calc_used', page: 'fire_calculator_lp' });
+    }
+  }
+
+  form.addEventListener('submit', run);
+  form.addEventListener('input', function () { run(); });
+  run(null, true);
+})();
+</script>
+</body>
+</html>
