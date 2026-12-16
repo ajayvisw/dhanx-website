@@ -13,8 +13,9 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/us/lp.css?v=1">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/theme.css?v=2">
+<link rel="stylesheet" href="/us/lp.css?v=2">
 <!-- Google tag (gtag.js) -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5T7KS3ST');</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-F8YY70JNNB"></script>
 <script>
@@ -26,21 +27,33 @@
 </head>
 <body data-lp="fire_calculator_lp"><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5T7KS3ST" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="/"><img src="/images/dhanx-logo-nav.png" alt="Dhan-X"></a>
-    <a class="btn small" data-cta href="https://app.dhan-x.com/signup.html">Sign up</a>
+<nav>
+  <a href="/" class="nav-logo">
+    <img src="/images/dhanx-logo-nav.png" alt="Dhan-X">
+  </a>
+  <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links" id="nav-links">
+    <a class="nav-link" href="/calculators/">Free calculators</a>
+    <a class="nav-link" href="/stocks/">Stocks</a>
+    <a class="nav-link" href="/#pricing">Pricing</a>
+    <a class="nav-link" href="/blog">Blogs &amp; Media</a>
+    <a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a>
+    <a class="nav-link" href="/about">About</a>
+    <a class="nav-cta" href="https://app.dhan-x.com/signup.html" data-cta>Sign up free</a>
   </div>
-</header>
+</nav>
+<main class="lp">
 
-<div class="hero">
+<div class="lp-hero">
   <div class="wrap">
     <h1>FIRE calculator: find the year work becomes optional</h1>
     <p class="lead">Enter your numbers in US dollars. See the portfolio you need to retire early and the age you could get there. Free, and no account needed.</p>
     <div class="badges">
-      <span class="badge"><b>Free</b> calculator</span>
-      <span class="badge"><b>No account</b> needed</span>
-      <span class="badge">Results in <b>today's dollars</b></span>
+      <span class="lp-pill"><b>Free</b> calculator</span>
+      <span class="lp-pill"><b>No account</b> needed</span>
+      <span class="lp-pill">Results in <b>today's dollars</b></span>
     </div>
 
     <div class="calc">
@@ -68,8 +81,8 @@
         <h2>Your result</h2>
         <div id="placeholder" class="placeholder" style="margin-top:10px">Enter your numbers to see your result.</div>
         <div id="out" hidden>
-          <div class="stat" style="margin-top:12px"><div class="k">Your FIRE number</div><div class="v" id="r-target">&nbsp;</div></div>
-          <div class="stat"><div class="k">Age you could reach it</div><div class="v sm" id="r-age">&nbsp;</div></div>
+          <div class="lp-stat" style="margin-top:12px"><div class="k">Your FIRE number</div><div class="v" id="r-target">&nbsp;</div></div>
+          <div class="lp-stat"><div class="k">Age you could reach it</div><div class="v sm" id="r-age">&nbsp;</div></div>
           <p class="msg" id="r-msg"></p>
           <div class="save">
             <p><b>Turn this number into a plan.</b> Save it, add life events like college or a house, and track your real portfolio against it.</p>
@@ -88,9 +101,9 @@
     <h2>How the FIRE number works</h2>
     <p class="sub">FIRE stands for financial independence, retire early. It is the point where your investments can pay for your life and work becomes optional.</p>
     <div class="cards">
-      <div class="card"><h3>Your FIRE number</h3><p>Yearly spending divided by your withdrawal rate. At 4%, spending $60,000 a year needs a $1,500,000 portfolio.</p></div>
-      <div class="card"><h3>The withdrawal rate matters most</h3><p>At 3% instead of 4%, the same $60,000 a year needs $2,000,000. That one point can add years of work.</p></div>
-      <div class="card"><h3>Real returns, not headlines</h3><p>Using returns after inflation keeps every number in today's dollars, so the target means what it says.</p></div>
+      <div class="lp-card"><h3>Your FIRE number</h3><p>Yearly spending divided by your withdrawal rate. At 4%, spending $60,000 a year needs a $1,500,000 portfolio.</p></div>
+      <div class="lp-card"><h3>The withdrawal rate matters most</h3><p>At 3% instead of 4%, the same $60,000 a year needs $2,000,000. That one point can add years of work.</p></div>
+      <div class="lp-card"><h3>Real returns, not headlines</h3><p>Using returns after inflation keeps every number in today's dollars, so the target means what it says.</p></div>
     </div>
   </div>
 </section>
@@ -111,9 +124,9 @@
     <h2>Track your progress toward FIRE</h2>
     <p class="sub">Your FIRE number only helps if you can see how close you are. With Dhan-X Pro you can:</p>
     <div class="cards">
-      <div class="card"><h3>See your real net worth</h3><p>Connect your US brokerage accounts with read-only access and add property, loans and other assets.</p></div>
-      <div class="card"><h3>Measure real returns</h3><p>See what your portfolio actually earned, measured with XIRR, and compare it with the return your plan assumes.</p></div>
-      <div class="card"><h3>Save and revisit your plan</h3><p>Keep your FIRE plan and update it as your income, savings and goals change.</p></div>
+      <div class="lp-card"><h3>See your real net worth</h3><p>Connect your US brokerage accounts with read-only access and add property, loans and other assets.</p></div>
+      <div class="lp-card"><h3>Measure real returns</h3><p>See what your portfolio actually earned, measured with XIRR, and compare it with the return your plan assumes.</p></div>
+      <div class="lp-card"><h3>Save and revisit your plan</h3><p>Keep your FIRE plan and update it as your income, savings and goals change.</p></div>
     </div>
   </div>
 </section>
@@ -138,14 +151,55 @@
   </div>
 </div>
 
+<div class="fineprint"><div class="wrap">
+ <p>This calculator is for education and planning only. It uses the numbers you enter and simple assumptions, and it is not a prediction.</p>
+ <p><a href="https://app.dhan-x.com/privacy.html">Privacy</a> &middot; <a href="https://app.dhan-x.com/terms-of-service.html">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a></p>
+</div></div>
+</main>
 <footer>
-  <div class="wrap">
-    <p>Dhan-X is not registered with the SEC, SEBI or any other regulator, and does not provide investment advice. This calculator is for education and planning only. It uses the numbers you enter and simple assumptions, and it is not a prediction.</p>
-    <p><a href="https://app.dhan-x.com/privacy.html">Privacy</a> &middot; <a href="https://app.dhan-x.com/terms-of-service.html">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a></p>
-    <p>&copy; 2026 Dhan-X, a product of 2UNDER2 VENTURES LLC.</p>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="/images/dhanx-logo-transparent.png" alt="Dhan-X">
+      <p>Your personal finance coach — for every account, every market, every decision.</p>
+      <p class="footer-tagline">Your Wealth Deserves the X Factor</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="/calculators/">Free calculators</a>
+      <a href="/features">Features</a>
+      <a href="/pricing">Pricing</a>
+      <a href="https://app.dhan-x.com/signup.html" data-cta>Sign up free</a>
+    </div>
+    <div class="footer-col">
+      <h4>Calculators</h4>
+      <a href="/calculators/rent-vs-buy">Rent vs Buy Calculator</a>
+      <a href="/calculators/financial-independence">FIRE &amp; Financial Independence Calculator</a>
+      <a href="/calculators/property-xirr">Property XIRR Calculator</a>
+      <a href="/calculators/real-estate-vs-equities">Real Estate vs Equities Calculator</a>
+      <a href="/calculators/budget-planner">Budget Planner</a>
+      <a href="/calculators/real-estate">Free Real Estate Calculators</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="/about">About</a>
+      <a href="/buffett-munger-quotes">Buffett &amp; Munger quotes</a>
+      <a href="/blog">Blogs &amp; Media</a>
+    </div>
+  </div>
+  <div class="site-disclaimer">
+    <strong>Dhan-X is not a regulated financial entity.</strong> We are a financial planning
+    and analytics tool, and we are not registered with SEBI, the SEC, or any other financial
+    regulator as an investment adviser, research analyst, broker or broker-dealer. You cannot
+    buy, sell or hold investments through Dhan-X, and nothing here is investment advice.
+    <a href="/disclaimer">Read the full disclaimer</a>.
+  </div>
+  <div class="footer-bottom">
+    <p>&#169; 2026 Dhan-X, a product of 2UNDER2 VENTURES LLC. All rights reserved.</p>
+    <p>dhan-x.com</p>
   </div>
 </footer>
 
+<script src="/js/main.js"></script>
 <script src="/us/lp.js?v=1"></script>
 <script>
 /* The calculator. Everything runs in the browser: nothing the visitor types
