@@ -4,6 +4,10 @@
  *    sign-up page, so the visit and the sign-up stay attributed to the ad.
  * 2. Reports CTA clicks to the dataLayer for GTM. Only the button text and
  *    the page name are sent: nothing the visitor typed, and no personal data.
+ * 3. Loads a YouTube video only when its play button is clicked, so nothing
+ *    from YouTube loads (or sets cookies) for visitors who never press play.
+ *    Markup: <div class="vid" data-video-id="..." data-video-title="...">
+ *    with a <button> inside. Sends one 'video_play' event.
  *
  * The page names itself with <body data-lp="...">.
  */
@@ -25,6 +29,22 @@
         cta_text: a.textContent.trim(),
         page: page
       });
+    });
+  });
+
+  document.querySelectorAll('.vid[data-video-id]').forEach(function (box) {
+    var btn = box.querySelector('button');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var id = box.getAttribute('data-video-id');
+      var title = box.getAttribute('data-video-title') || 'Dhan-X video';
+      window.dataLayer.push({ event: 'video_play', video_title: title, page: page });
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+      f.title = title;
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
     });
   });
 })();
