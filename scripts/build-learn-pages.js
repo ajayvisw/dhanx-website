@@ -89,7 +89,7 @@ function faqPairs(html) {
 // guide.css styles these cards via .guide-related-card, and carries a comment
 // explaining that an <a> without that class inherits the site's link colour and
 // renders as bright blue underlined text on this background. Keep the class.
-const NAV = `<nav><a href="/" class="nav-logo"><img src="/images/dhanx-logo-nav.png" alt="Dhan-X"></a><div class="nav-links"><a class="nav-link" href="/calculators/">Free calculators</a><a class="nav-link" href="/stocks/">Stocks</a><a class="nav-link" href="/#pricing">Pricing</a><a class="nav-link" href="/blog">Blogs &amp; Media</a><a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a><a class="nav-link" href="/about">About</a><a class="nav-cta" href="https://app.dhan-x.com">Sign up free</a></div></nav>`;
+const NAV = `<nav><a href="/" class="nav-logo"><img src="/images/dhanx-logo-nav.png" alt="Dhan-X"></a><div class="nav-links"><a class="nav-link" href="/calculators/">Free calculators</a><a class="nav-link" href="/stocks/">Stocks</a><a class="nav-link" href="/#pricing">Pricing</a><a class="nav-link" href="/blog">Blogs &amp; Media</a><a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a><a class="nav-link" href="/about">About</a><a class="nav-cta" href="https://app.dhan-x.com/signup.html">Sign up free</a></div></nav>`;
 
 const DISCLAIMER = `<div class="site-disclaimer"><strong>Dhan-X is not a regulated financial entity.</strong> We are not registered with SEBI, the SEC, or any other financial regulator as an investment adviser, research analyst, broker or broker-dealer. You cannot buy, sell or hold investments through Dhan-X. Nothing here is investment, tax or legal advice. <a href="/disclaimer">Full disclaimer</a>.</div>`;
 

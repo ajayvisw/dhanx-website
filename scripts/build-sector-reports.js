@@ -113,7 +113,7 @@ function head(p) {
     <a class="nav-link" href="/blog">Blogs &amp; Media</a>
     <a class="nav-link" href="/buffett-munger-quotes">Inspiring quotes</a>
     <a class="nav-link" href="/about">About</a>
-    <a class="nav-cta" href="${APP}">Sign up free</a>
+    <a class="nav-cta" href="${APP}/signup.html">Sign up free</a>
   </div>
 </nav>
 `;
@@ -180,7 +180,7 @@ const LEGAL = `
 const CTA = `
   <section class="sr-panel sr-cta">
     <p>Want the same view of the stocks you own? Dhan-X Pro scores any listed company out of 10, tracks your watchlist and alerts you to big moves. Your first 30 days are free, with no card needed to start.</p>
-    <a class="sr-btn" href="${APP}">Start 30 days of Pro free</a>
+    <a class="sr-btn" href="${APP}/signup.html">Start 30 days of Pro free</a>
   </section>`;
 
 // ── one report ──────────────────────────────────────────────────────────────
