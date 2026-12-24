@@ -29,8 +29,14 @@
   // /scripts/sync-youtube.py both answered 200. .assetsignore does not help
   // — it is not honoured when the assets directory is the repo root, which
   // was verified against wrangler 4.156.0 before taking this route.
+  // src/worker.js runs ONLY for the PostHog relay path below
+  // (run_worker_first); every other request is served from public/ by the
+  // asset handler exactly as before, _redirects included.
+  "main": "src/worker.js",
   "assets": {
-    "directory": "public"
+    "directory": "public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/r7q", "/r7q/*"]
   },
   "compatibility_flags": [
     "nodejs_compat"
