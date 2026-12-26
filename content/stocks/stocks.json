@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:16:18.741Z",
+ "generatedAt": "2026-12-25T23:16:26.614Z",
  "pages": [
   {
    "ok": true,
@@ -228,9 +228,9 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 4976254936938,
-   "pe": 38,
-   "forwardPe": 32.3,
+   "marketCap": 5023339497261,
+   "pe": 38.5,
+   "forwardPe": 32.7,
    "roe": 142.3,
    "debtToEquity": 0.84,
    "dividendYield": 0.31,
@@ -266,7 +266,7 @@
     "fcf": 136056000000,
     "fcfLabel": "FY2026",
     "capex": -9041000000,
-    "fcfYield": 2.73
+    "fcfYield": 2.71
    }
   },
   {
@@ -496,9 +496,9 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 3417608920513,
-   "pe": 23.9,
-   "forwardPe": 18.9,
+   "marketCap": 3465285163799,
+   "pe": 24.4,
+   "forwardPe": 19.3,
    "roe": 34.2,
    "debtToEquity": 0.28,
    "dividendYield": 0.84,
@@ -537,7 +537,7 @@
     "fcf": 59957000000,
     "fcfLabel": "last 12 months",
     "capex": -135921000000,
-    "fcfYield": 1.75
+    "fcfYield": 1.73
    }
   },
   {
@@ -558,8 +558,8 @@
    "asOf": "2026-12-24",
    "low52": 118.25,
    "high52": 243.37,
-   "ytdPct": -23.6,
-   "oneYearPct": -24.4,
+   "ytdPct": -24,
+   "oneYearPct": -24.8,
    "weekly": [
     [
      "2025-12-26",
@@ -763,16 +763,16 @@
     ],
     [
      "2026-12-24",
-     142.56
+     141.83
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 3379440000000,
+   "marketCap": 3403920000000,
    "pe": 15.1,
    "forwardPe": 8.5,
    "roe": 117.4,
    "debtToEquity": 0.15,
-   "dividendYield": 0.7,
+   "dividendYield": 0.71,
    "dividendRate": 1,
    "fin": {
     "currency": "USD",
@@ -805,10 +805,10 @@
     "netCagr": 201.8,
     "netMargin": 55.6,
     "opMargin": 60.4,
-    "fcf": 127006000000,
+    "fcf": 148723000000,
     "fcfLabel": "last 12 months",
-    "capex": -7354000000,
-    "fcfYield": 3.76
+    "capex": -10140000000,
+    "fcfYield": 4.37
    }
   },
   {
@@ -1038,9 +1038,9 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 3554195522940,
-   "pe": 14.7,
-   "forwardPe": 18.5,
+   "marketCap": 3555424922940,
+   "pe": 14.9,
+   "forwardPe": 18.8,
    "roe": 44.3,
    "debtToEquity": 0.22,
    "dividendYield": 0.3,
@@ -1309,7 +1309,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 2954581802600,
+   "marketCap": 2965070546756,
    "pe": 22.1,
    "forwardPe": 25,
    "roe": 27.4,
@@ -1580,7 +1580,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 1866618411078,
+   "marketCap": 1883668642485,
    "pe": 24.9,
    "forwardPe": 20.5,
    "roe": 32.3,
@@ -1621,7 +1621,7 @@
     "fcf": 28649000000,
     "fcfLabel": "last 12 months",
     "capex": -104438000000,
-    "fcfYield": 1.53
+    "fcfYield": 1.52
    }
   },
   {
@@ -1851,8 +1851,8 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 1557465642402,
-   "pe": 412.1,
+   "marketCap": 1555489267382,
+   "pe": 437.2,
    "forwardPe": 181.8,
    "roe": 3.8,
    "debtToEquity": 0.18,
@@ -2394,8 +2394,8 @@
    ],
    "yearStartIndex": 1,
    "marketCap": 796252063720,
-   "pe": 101.6,
-   "forwardPe": 27,
+   "pe": 102.8,
+   "forwardPe": 27.3,
    "roe": 12,
    "debtToEquity": 0.13,
    "dividendYield": 0,
@@ -2664,7 +2664,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 269374979236,
+   "marketCap": 269333915977,
    "pe": 18.4,
    "forwardPe": 17,
    "roe": 53.5,
@@ -2935,7 +2935,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 1905697008139,
+   "marketCap": 1905840479589,
    "pe": 42.9,
    "forwardPe": 13,
    "roe": 46.9,
@@ -2994,8 +2994,8 @@
    "asOf": "2026-12-24",
    "low52": 296.23,
    "high52": 487.47,
-   "ytdPct": 15.5,
-   "oneYearPct": 17.5,
+   "ytdPct": 14.6,
+   "oneYearPct": 16.5,
    "weekly": [
     [
      "2025-12-26",
@@ -3199,13 +3199,13 @@
     ],
     [
      "2026-12-24",
-     351.04
+     348.11
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 1805981761240,
-   "pe": 22.5,
-   "forwardPe": 14.8,
+   "marketCap": 1805463062076,
+   "pe": 22.6,
+   "forwardPe": 14.9,
    "roe": 41.9,
    "debtToEquity": 0.15,
    "dividendYield": 1.22,
@@ -3244,7 +3244,7 @@
     "fcf": 1457584283000,
     "fcfLabel": "last 12 months",
     "capex": -1670041204000,
-    "fcfYield": 2.44
+    "fcfYield": 2.45
    }
   },
   {
@@ -3474,7 +3474,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 1249663458042,
+   "marketCap": 1248877449662,
    "pe": 16.2,
    "forwardPe": 25.7,
    "roe": 10.6,
@@ -3745,7 +3745,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 405002595328,
+   "marketCap": 404679952653,
    "pe": 27.4,
    "forwardPe": 26.4,
    "roe": 40.6,
@@ -4074,7 +4074,7 @@
    "changePct": 1.51,
    "asOf": "2026-12-24",
    "low52": 293.89,
-   "high52": 447.45,
+   "high52": 447.54,
    "ytdPct": 27.6,
    "oneYearPct": 26,
    "weekly": [
@@ -4284,7 +4284,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 834087458500,
+   "marketCap": 834106101492,
    "pe": 35.8,
    "forwardPe": 25.7,
    "roe": 63.5,
@@ -4552,7 +4552,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 596877602745,
+   "marketCap": 597182505674,
    "pe": 35.2,
    "forwardPe": 29,
    "roe": 2.3,
@@ -4593,7 +4593,7 @@
     "fcf": 15430000000,
     "fcfLabel": "last 12 months",
     "capex": -652000000,
-    "fcfYield": 2.59
+    "fcfYield": 2.58
    }
   },
   {
@@ -4823,7 +4823,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 827780040050,
+   "marketCap": 827222362053,
    "pe": 12.9,
    "forwardPe": 12.1,
    "roe": 18,
@@ -5365,7 +5365,7 @@
     ]
    ],
    "yearStartIndex": 1,
-   "marketCap": 987274826882,
+   "marketCap": 987512380979,
    "pe": 46.9,
    "forwardPe": 38.2,
    "roe": 20.6,
@@ -5403,10 +5403,10 @@
     "netCagr": 23.3,
     "netMargin": 3.1,
     "opMargin": 4.2,
-    "fcf": 13509000000,
+    "fcf": 12913000000,
     "fcfLabel": "last 12 months",
-    "capex": -29414000000,
-    "fcfYield": 1.37
+    "capex": -30636000000,
+    "fcfYield": 1.31
    }
   },
   {
@@ -6179,8 +6179,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 4388890147922,
-   "pe": 14.9,
-   "forwardPe": 14,
+   "pe": 14.4,
+   "forwardPe": 13.6,
    "roe": 30,
    "debtToEquity": 0.09,
    "dividendYield": 4.81,
@@ -6219,7 +6219,7 @@
     "fcf": 3631000000,
     "fcfLabel": "last 12 months",
     "capex": -318000000,
-    "fcfYield": 7.69
+    "fcfYield": 7.68
    }
   },
   {
@@ -6450,8 +6450,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 12104529667080,
-   "pe": 39.4,
-   "forwardPe": 23.8,
+   "pe": 38.7,
+   "forwardPe": 23.4,
    "roe": 21.4,
    "debtToEquity": 1,
    "dividendYield": 4.96,
@@ -6992,8 +6992,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 3773035926090,
-   "pe": 21.4,
-   "forwardPe": 18,
+   "pe": 20.6,
+   "forwardPe": 17.4,
    "roe": 24.6,
    "debtToEquity": 0.08,
    "dividendYield": 3.45,
@@ -8615,8 +8615,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 6813404040250,
-   "pe": 30.7,
-   "forwardPe": 21.1,
+   "pe": 30.9,
+   "forwardPe": 21.3,
    "roe": 19,
    "debtToEquity": 3.42,
    "dividendYield": 2.24,
@@ -9699,8 +9699,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 4237803711960,
-   "pe": 60.6,
-   "forwardPe": 54.2,
+   "pe": 60.3,
+   "forwardPe": 53.9,
    "roe": 45.3,
    "debtToEquity": 2.19,
    "dividendYield": 1.25,
@@ -9970,8 +9970,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 4159860456594,
-   "pe": 31.8,
-   "forwardPe": 24.8,
+   "pe": 30.9,
+   "forwardPe": 24.1,
    "roe": 12.9,
    "debtToEquity": 0.08,
    "dividendYield": 4.24,
@@ -10241,8 +10241,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 1975664687806,
-   "pe": 16.9,
-   "forwardPe": 8.2,
+   "pe": 17,
+   "forwardPe": 8.1,
    "roe": 11.7,
    "debtToEquity": 0.97,
    "dividendYield": 10.12,
@@ -10512,8 +10512,8 @@
    ],
    "yearStartIndex": 2,
    "marketCap": 3750980981624,
-   "pe": 750.8,
-   "forwardPe": 127.9,
+   "pe": 768.2,
+   "forwardPe": 130.8,
    "roe": 1.6,
    "debtToEquity": 0.18,
    "dividendYield": 0,
